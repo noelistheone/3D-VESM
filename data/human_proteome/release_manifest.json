@@ -1,0 +1,278 @@
+{
+  "release_name": "3D-VESM Full Human Proteome Missense Pathogenicity & ClinGen SVI PP3/BP4 Lookup Table (Zenodo Release v1.0)",
+  "generated_at_utc": "2026-12-22T04:00:15Z",
+  "proteome_stats": {
+    "n_swissprot": 20430,
+    "n_extra_afdb": 262,
+    "n_proteins_total": 20692,
+    "tot_res": 11486287,
+    "tot_std_aa20_res": 11486251,
+    "tot_missense_variants": 218238769,
+    "tot_tiles": 25155,
+    "n_unique_windows": 25071,
+    "n_cached_windows": 11764,
+    "n_todo_windows": 13307,
+    "exported_variants": 218238769,
+    "exported_proteins": 20692,
+    "mean_valid_3d_pct_across_proteins": 99.21
+  },
+  "file_sizes_and_sha256": {
+    "3D_VESM_human_proteome_missense_Zenodo.csv.gz": {
+      "bytes": 3305028853,
+      "uncompressed_bytes": 14418540777,
+      "sha256": "b586a16efd5963e2cf2c1d5d52fb20050fa7aa7bf779b132969323e47d5ece93"
+    },
+    "3D_VESM_ClinGen_SVI_PP3_BP4_QuickRef.csv": {
+      "bytes": 1859,
+      "sha256": "3c68637ffd86c7eede5841d00cdd699ba92009239d00685d4075e40307b1107e"
+    },
+    "3D_VESM_human_gene_summary_Zenodo.csv": {
+      "bytes": 2403140,
+      "sha256": "1939f85bd68f1b2520cea7deeefd354b1164e172fd651edb7c18fde485f85442"
+    }
+  },
+  "benchmark_parity_gates": {
+    "3D_VESM_3B": {
+      "n_matched": 27468,
+      "n_total": 27468,
+      "wt_match_count": 27466,
+      "n_exact_seq_short_le1022": 15032,
+      "pearson_r_exact_seq_short_le1022": 0.9999888930788694,
+      "n_short_le1022": 15482,
+      "pearson_r_short_le1022": 0.9994631738312681,
+      "pearson_r_all": 0.9987318460392591,
+      "bcv_overall_auroc_got": 0.934131982463452,
+      "bcv_overall_auroc_ref": 0.9346362986022747
+    },
+    "3D_VESM_35M": {
+      "n_matched": 27468,
+      "n_total": 27468,
+      "wt_match_count": 27466,
+      "n_exact_seq_short_le1022": 15032,
+      "pearson_r_exact_seq_short_le1022": 0.9999933427579032,
+      "n_short_le1022": 15482,
+      "pearson_r_short_le1022": 0.9994905854295622,
+      "pearson_r_all": 0.9986909323711763,
+      "bcv_overall_auroc_got": 0.9294837575165109,
+      "bcv_overall_auroc_ref": 0.93004315979775
+    }
+  },
+  "calibration_3D_VESM_3B": {
+    "platt_clin_val": {
+      "mu_v": -1.713228023706849,
+      "sd_v": 6.083779893167302,
+      "a": 2.2222356346839414,
+      "b": -2.8950095502539175,
+      "n_clin_val": 2167
+    },
+    "cuts_bcv_local_oddspath": [
+      -5.51953125,
+      -0.7783203125,
+      0.79296875,
+      4.57421875,
+      6.24609375,
+      8.90625
+    ],
+    "cuts_clinvar_ref": [
+      -4.37890625,
+      -0.490234375,
+      1.0595703125,
+      4.61328125,
+      6.25390625,
+      9.1328125
+    ],
+    "cuts_clin_val_ref": [
+      -7.484375,
+      -0.65869140625,
+      0.404296875,
+      3.673828125,
+      5.65234375,
+      8.9375
+    ]
+  },
+  "calibration_3D_VESM_35M": {
+    "platt_clin_val": {
+      "mu_v": -0.7149950369855584,
+      "sd_v": 5.638613682670765,
+      "a": 2.1919307472306313,
+      "b": -2.875395407944381,
+      "n_clin_val": 2167
+    },
+    "cuts_bcv_local_oddspath": [
+      -4.890625,
+      -0.2413330078125,
+      1.748046875,
+      5.38671875,
+      7.04296875,
+      9.296875
+    ],
+    "cuts_clinvar_ref": [
+      -3.40625,
+      0.231689453125,
+      2.00390625,
+      5.265625,
+      6.76171875,
+      9.4140625
+    ],
+    "cuts_clin_val_ref": [
+      -6.8984375,
+      -1.3798828125,
+      0.84375,
+      4.49609375,
+      6.3046875,
+      9.015625
+    ]
+  },
+  "proteome_svi_counts_3B": {
+    "BP4_Strong": 13764868,
+    "BP4_Moderate": 58585275,
+    "BP4_Supporting": 20494721,
+    "Indeterminate_VUS": 44261069,
+    "PP3_Supporting": 16498984,
+    "PP3_Moderate": 22278517,
+    "PP3_Strong": 42355335
+  },
+  "proteome_svi_counts_35M": {
+    "BP4_Strong": 11614038,
+    "BP4_Moderate": 57309753,
+    "BP4_Supporting": 27586666,
+    "Indeterminate_VUS": 44549179,
+    "PP3_Supporting": 16797288,
+    "PP3_Moderate": 19581264,
+    "PP3_Strong": 40800581
+  },
+  "spot_checks": [
+    {
+      "uniprot_id": "P04637",
+      "gene_symbol": "TP53",
+      "protein_variant": "P72R",
+      "risk_score_3b": -2.0215,
+      "risk_score_35m": -1.6699,
+      "pathogenicity_prob": 0.0471,
+      "clingen_oddspath": 0.144,
+      "clingen_svi_class": "BP4_Moderate",
+      "af2_plddt": 48.2
+    },
+    {
+      "uniprot_id": "P04637",
+      "gene_symbol": "TP53",
+      "protein_variant": "R175H",
+      "risk_score_3b": 8.6562,
+      "risk_score_35m": 9.5156,
+      "pathogenicity_prob": 0.7094,
+      "clingen_oddspath": 14.714,
+      "clingen_svi_class": "PP3_Moderate",
+      "af2_plddt": 96.6
+    },
+    {
+      "uniprot_id": "P04637",
+      "gene_symbol": "TP53",
+      "protein_variant": "R248Q",
+      "risk_score_3b": 10.1406,
+      "risk_score_35m": 9.7266,
+      "pathogenicity_prob": 0.8077,
+      "clingen_oddspath": 25.213,
+      "clingen_svi_class": "PP3_Strong",
+      "af2_plddt": 97.2
+    },
+    {
+      "uniprot_id": "P04637",
+      "gene_symbol": "TP53",
+      "protein_variant": "R273H",
+      "risk_score_3b": 9.5547,
+      "risk_score_35m": 8.9453,
+      "pathogenicity_prob": 0.7722,
+      "clingen_oddspath": 23.579,
+      "clingen_svi_class": "PP3_Strong",
+      "af2_plddt": 98.6
+    },
+    {
+      "uniprot_id": "P28329",
+      "gene_symbol": "CHAT",
+      "protein_variant": "Q38H",
+      "risk_score_3b": -4.7188,
+      "risk_score_35m": -4.4102,
+      "pathogenicity_prob": 0.0181,
+      "clingen_oddspath": 0.078,
+      "clingen_svi_class": "BP4_Moderate",
+      "af2_plddt": 28.1
+    },
+    {
+      "uniprot_id": "P28329",
+      "gene_symbol": "CHAT",
+      "protein_variant": "V212D",
+      "risk_score_3b": 11.0,
+      "risk_score_35m": 12.5234,
+      "pathogenicity_prob": 0.8518,
+      "clingen_oddspath": 36.581,
+      "clingen_svi_class": "PP3_Strong",
+      "af2_plddt": 98.6
+    },
+    {
+      "uniprot_id": "P28329",
+      "gene_symbol": "CHAT",
+      "protein_variant": "R420C",
+      "risk_score_3b": 8.75,
+      "risk_score_35m": 9.2031,
+      "pathogenicity_prob": 0.7164,
+      "clingen_oddspath": 15.808,
+      "clingen_svi_class": "PP3_Moderate",
+      "af2_plddt": 98.9
+    },
+    {
+      "uniprot_id": "P38398",
+      "gene_symbol": "BRCA1",
+      "protein_variant": "C61G",
+      "risk_score_3b": 17.2969,
+      "risk_score_35m": 16.2031,
+      "pathogenicity_prob": 0.9829,
+      "clingen_oddspath": 113.944,
+      "clingen_svi_class": "PP3_Strong",
+      "af2_plddt": 88.1
+    },
+    {
+      "uniprot_id": "P38398",
+      "gene_symbol": "BRCA1",
+      "protein_variant": "M1775R",
+      "risk_score_3b": 10.4531,
+      "risk_score_35m": 10.3984,
+      "pathogenicity_prob": 0.8248,
+      "clingen_oddspath": 32.932,
+      "clingen_svi_class": "PP3_Strong",
+      "af2_plddt": 90.4
+    },
+    {
+      "uniprot_id": "P40692",
+      "gene_symbol": "MLH1",
+      "protein_variant": "D132H",
+      "risk_score_3b": 7.4062,
+      "risk_score_35m": 8.4375,
+      "pathogenicity_prob": 0.6073,
+      "clingen_oddspath": 7.304,
+      "clingen_svi_class": "PP3_Moderate",
+      "af2_plddt": 88.7
+    },
+    {
+      "uniprot_id": "P40692",
+      "gene_symbol": "MLH1",
+      "protein_variant": "L564R",
+      "risk_score_3b": 12.6484,
+      "risk_score_35m": 12.2578,
+      "pathogenicity_prob": 0.913,
+      "clingen_oddspath": 84.914,
+      "clingen_svi_class": "PP3_Strong",
+      "af2_plddt": 94.2
+    },
+    {
+      "uniprot_id": "P40692",
+      "gene_symbol": "MLH1",
+      "protein_variant": "I655V",
+      "risk_score_3b": -4.7109,
+      "risk_score_35m": -3.9863,
+      "pathogenicity_prob": 0.0182,
+      "clingen_oddspath": 0.078,
+      "clingen_svi_class": "BP4_Moderate",
+      "af2_plddt": 92.9
+    }
+  ]
+}

@@ -1,0 +1,3643 @@
+{
+  "gate_and_routing_by_regime": {
+    "Buried_Core": {
+      "w_prosst": {
+        "mean": 0.3352704022825462,
+        "std": 0.005471306966240673,
+        "median": 0.3349643647670746
+      },
+      "w_saprot650": {
+        "mean": 0.3353602090097095,
+        "std": 0.004561854177820122,
+        "median": 0.3348184823989868
+      },
+      "w_saprot13b": {
+        "mean": 0.329369388610363,
+        "std": 0.0046582020098479325,
+        "median": 0.32983171939849854
+      },
+      "delta_evo": {
+        "mean": -0.33280119839732997,
+        "std": 0.060635365169491064,
+        "median": -0.3247062563896179
+      },
+      "alpha_z": {
+        "mean": 0.9639593439542536,
+        "std": 0.7392372171399509,
+        "median": 0.8510064482688904
+      },
+      "g_prosst": {
+        "mean": -0.6864709875055375,
+        "std": 0.1345519644693823,
+        "median": -0.665093719959259
+      },
+      "g_saprot650": {
+        "mean": 1.5258357983826014,
+        "std": 0.3600228551313897,
+        "median": 1.4835994243621826
+      },
+      "g_saprot13b": {
+        "mean": 1.4448606404940685,
+        "std": 0.33666837764869356,
+        "median": 1.4007389545440674
+      },
+      "gz_prosst": {
+        "mean": 0.6749621935201057,
+        "std": 0.03248442524722092,
+        "median": 0.6833289861679077
+      },
+      "gz_saprot650": {
+        "mean": -0.45489869710809605,
+        "std": 0.3332399053454278,
+        "median": -0.3942798674106598
+      },
+      "gz_saprot13b": {
+        "mean": 0.029740987616508893,
+        "std": 0.23804739232746477,
+        "median": 0.07625662535429001
+      },
+      "eta_i": {
+        "mean": 1.776963644563192,
+        "std": 0.18545144496012095,
+        "median": 1.770042061805725
+      }
+    },
+    "Folded_Surface": {
+      "w_prosst": {
+        "mean": 0.33459169388678556,
+        "std": 0.00732955365794515,
+        "median": 0.33371713757514954
+      },
+      "w_saprot650": {
+        "mean": 0.3339114179342077,
+        "std": 0.005432638692210012,
+        "median": 0.3336830884218216
+      },
+      "w_saprot13b": {
+        "mean": 0.331496888101948,
+        "std": 0.005056097916151542,
+        "median": 0.3323463052511215
+      },
+      "delta_evo": {
+        "mean": -0.3733286826746189,
+        "std": 0.06254481712811644,
+        "median": -0.37292858958244324
+      },
+      "alpha_z": {
+        "mean": 1.4998375117040101,
+        "std": 0.7477991461813923,
+        "median": 1.521539330482483
+      },
+      "g_prosst": {
+        "mean": -0.725797387394397,
+        "std": 0.14512242451001744,
+        "median": -0.7122642695903778
+      },
+      "g_saprot650": {
+        "mean": 1.71227047052755,
+        "std": 0.3675120559179055,
+        "median": 1.7121352553367615
+      },
+      "g_saprot13b": {
+        "mean": 1.6163888321358568,
+        "std": 0.34823907586433384,
+        "median": 1.6106682419776917
+      },
+      "gz_prosst": {
+        "mean": 0.6525028909074362,
+        "std": 0.049202599240481405,
+        "median": 0.6671824157238007
+      },
+      "gz_saprot650": {
+        "mean": -0.6771440052809885,
+        "std": 0.34834617098354975,
+        "median": -0.6595823466777802
+      },
+      "gz_saprot13b": {
+        "mean": -0.14691426075607353,
+        "std": 0.251885185671615,
+        "median": -0.1305459812283516
+      },
+      "eta_i": {
+        "mean": 1.6830402677274325,
+        "std": 0.1806879157525659,
+        "median": 1.6679922342300415
+      }
+    },
+    "IDR_LowConf": {
+      "w_prosst": {
+        "mean": 0.332878492213793,
+        "std": 0.005246879519776046,
+        "median": 0.33301982283592224
+      },
+      "w_saprot650": {
+        "mean": 0.3343380628004579,
+        "std": 0.005198196833407829,
+        "median": 0.3335297554731369
+      },
+      "w_saprot13b": {
+        "mean": 0.33278345550157035,
+        "std": 0.003100966501935829,
+        "median": 0.33304065465927124
+      },
+      "delta_evo": {
+        "mean": -0.4481611820160487,
+        "std": 0.07172146762932084,
+        "median": -0.46013692021369934
+      },
+      "alpha_z": {
+        "mean": 2.390287256903678,
+        "std": 0.7623200386094893,
+        "median": 2.5794081687927246
+      },
+      "g_prosst": {
+        "mean": -0.40896968062290606,
+        "std": 0.21198675740053205,
+        "median": -0.4672330468893051
+      },
+      "g_saprot650": {
+        "mean": 1.0238059653572211,
+        "std": 0.5227006825363951,
+        "median": 1.205308198928833
+      },
+      "g_saprot13b": {
+        "mean": 0.9717860611480491,
+        "std": 0.4984500432544606,
+        "median": 1.140062928199768
+      },
+      "gz_prosst": {
+        "mean": 0.3162043112445034,
+        "std": 0.15051271622647658,
+        "median": 0.3669441044330597
+      },
+      "gz_saprot650": {
+        "mean": -0.5400364814833318,
+        "std": 0.3303821427258061,
+        "median": -0.6188448369503021
+      },
+      "gz_saprot13b": {
+        "mean": -0.22898338357369277,
+        "std": 0.19259431648690573,
+        "median": -0.24834372103214264
+      },
+      "eta_i": {
+        "mean": 1.6322915277269627,
+        "std": 0.16470592715683094,
+        "median": 1.6384414434432983
+      }
+    },
+    "All": {
+      "w_prosst": {
+        "mean": 0.33414815929150565,
+        "std": 0.005962278999084698,
+        "median": 0.33378535509109497
+      },
+      "w_saprot650": {
+        "mean": 0.33464322126985935,
+        "std": 0.005085923432463456,
+        "median": 0.3339996039867401
+      },
+      "w_saprot13b": {
+        "mean": 0.3312086236578978,
+        "std": 0.004414460802664062,
+        "median": 0.33225318789482117
+      },
+      "delta_evo": {
+        "mean": -0.3877573056336188,
+        "std": 0.08377134880618016,
+        "median": -0.3843030631542206
+      },
+      "alpha_z": {
+        "mean": 1.6505681294378993,
+        "std": 0.9866929361767893,
+        "median": 1.6662315130233765
+      },
+      "g_prosst": {
+        "mean": -0.582004487357163,
+        "std": 0.22418900110073373,
+        "median": -0.5972039699554443
+      },
+      "g_saprot650": {
+        "mean": 1.3603249180076102,
+        "std": 0.5206220053843774,
+        "median": 1.376418948173523
+      },
+      "g_saprot13b": {
+        "mean": 1.2880163656847174,
+        "std": 0.4920211286276817,
+        "median": 1.3059660196304321
+      },
+      "gz_prosst": {
+        "mean": 0.5251055954863657,
+        "std": 0.19978154547897897,
+        "median": 0.6326669454574585
+      },
+      "gz_saprot650": {
+        "mean": -0.5345999660928527,
+        "std": 0.34500651110600233,
+        "median": -0.5468331575393677
+      },
+      "gz_saprot13b": {
+        "mean": -0.11102735511684898,
+        "std": 0.25245725575146083,
+        "median": -0.09547565132379532
+      },
+      "eta_i": {
+        "mean": 1.6992823286692085,
+        "std": 0.18781531219008896,
+        "median": 1.6929702758789062
+      }
+    }
+  },
+  "gate_biophysical_correlations": {
+    "w_prosst": {
+      "rho_burial_b": 0.30353068648031295,
+      "rho_conf_q": 0.3067125840334459,
+      "rho_log_len": -0.19156867053654558
+    },
+    "w_saprot650": {
+      "rho_burial_b": 0.23750466090987857,
+      "rho_conf_q": 0.18458776188506285,
+      "rho_log_len": -0.023992379394230594
+    },
+    "w_saprot13b": {
+      "rho_burial_b": -0.4400164204230355,
+      "rho_conf_q": -0.40092535924078665,
+      "rho_log_len": 0.1864980583478178
+    },
+    "delta_evo": {
+      "rho_burial_b": 0.6412086474510652,
+      "rho_conf_q": 0.6572563667399864,
+      "rho_log_len": -0.3191060145591266
+    },
+    "alpha_z": {
+      "rho_burial_b": -0.6693120273256402,
+      "rho_conf_q": -0.6813766978538687,
+      "rho_log_len": 0.31064270241267244
+    },
+    "g_prosst": {
+      "rho_burial_b": -0.5540714897721019,
+      "rho_conf_q": -0.6210799232808415,
+      "rho_log_len": 0.03645938888298334
+    },
+    "g_saprot650": {
+      "rho_burial_b": 0.35270177002818875,
+      "rho_conf_q": 0.44757277822666364,
+      "rho_log_len": -0.013631503475419244
+    },
+    "g_saprot13b": {
+      "rho_burial_b": 0.3507951499728738,
+      "rho_conf_q": 0.44441580001902,
+      "rho_log_len": -0.009425909934432082
+    },
+    "eta_i": {
+      "rho_burial_b": 0.34585614399556563,
+      "rho_conf_q": 0.18417144724844958,
+      "rho_log_len": 0.4067754664191402
+    }
+  },
+  "se3_spatial_attention": {
+    "28": {
+      "self": 0.06429832689464092,
+      "local_seq_1_5": 0.42416713303989834,
+      "med_seq_6_23": 0.1911586198541853,
+      "long_3d_ge24": 0.3203759313457542,
+      "mean_dist_A": 7.250420331954956,
+      "per_head_long_3d": [
+        0.36833985240923034,
+        0.3649453161491288,
+        0.28976912192172477,
+        0.28848920174770887,
+        0.3393227511809932,
+        0.30343908742070197,
+        0.292823262926605,
+        0.31587884997328125
+      ]
+    },
+    "30": {
+      "self": 0.06012329372266929,
+      "local_seq_1_5": 0.4311184803644816,
+      "med_seq_6_23": 0.19798503236638176,
+      "long_3d_ge24": 0.3107731986376974,
+      "mean_dist_A": 7.236717086368137,
+      "per_head_long_3d": [
+        0.2941913805074162,
+        0.3444118865662151,
+        0.3324737904800309,
+        0.30923226964142586,
+        0.3022121338380708,
+        0.3210781200064553,
+        0.2750088491373592,
+        0.30757715321249435
+      ]
+    },
+    "32": {
+      "self": 0.051243044891291195,
+      "local_seq_1_5": 0.47008315589692856,
+      "med_seq_6_23": 0.17901240272654428,
+      "long_3d_ge24": 0.2996614069574409,
+      "mean_dist_A": 7.207962142096625,
+      "per_head_long_3d": [
+        0.3187728768835465,
+        0.3403407404406203,
+        0.2897046801944574,
+        0.25299708785282243,
+        0.3683611599935426,
+        0.26243697098559804,
+        0.30855216508110367,
+        0.2561255630519655
+      ]
+    },
+    "34": {
+      "self": 0.047526703609360586,
+      "local_seq_1_5": 0.4645014938380983,
+      "med_seq_6_23": 0.18615723335080678,
+      "long_3d_ge24": 0.3018145765695307,
+      "mean_dist_A": 7.312229612138537,
+      "per_head_long_3d": [
+        0.3630758220950762,
+        0.25747524168756275,
+        0.3028981297380394,
+        0.287168791765968,
+        0.32185535642007984,
+        0.34519479249914486,
+        0.248267465747065,
+        0.28858100146883064
+      ]
+    },
+    "36": {
+      "self": 0.06280963346362115,
+      "local_seq_1_5": 0.48633053799470266,
+      "med_seq_6_23": 0.17296681809756492,
+      "long_3d_ge24": 0.27789301855696574,
+      "mean_dist_A": 7.057894595464071,
+      "per_head_long_3d": [
+        0.3000987527685033,
+        0.30833159933487575,
+        0.250055707556506,
+        0.26864846323927244,
+        0.30130501360529,
+        0.23143580274449455,
+        0.275646683283978,
+        0.2876221265229914
+      ]
+    }
+  },
+  "layerwise_cka": {
+    "1": {
+      "cka_vesm_vs_s3d": 0.058049678802490234,
+      "cka_3dvesm_vs_s3d": 0.058049678802490234,
+      "cka_3dvesm_vs_vesm": 1.0
+    },
+    "9": {
+      "cka_vesm_vs_s3d": 0.04093990474939346,
+      "cka_3dvesm_vs_s3d": 0.04093990474939346,
+      "cka_3dvesm_vs_vesm": 1.0
+    },
+    "18": {
+      "cka_vesm_vs_s3d": 0.06631232053041458,
+      "cka_3dvesm_vs_s3d": 0.06631232053041458,
+      "cka_3dvesm_vs_vesm": 1.0
+    },
+    "27": {
+      "cka_vesm_vs_s3d": 0.09824513643980026,
+      "cka_3dvesm_vs_s3d": 0.09824513643980026,
+      "cka_3dvesm_vs_vesm": 1.0
+    },
+    "28": {
+      "cka_vesm_vs_s3d": 0.10395636409521103,
+      "cka_3dvesm_vs_s3d": 0.1098913848400116,
+      "cka_3dvesm_vs_vesm": 0.9985822439193726
+    },
+    "30": {
+      "cka_vesm_vs_s3d": 0.12898293137550354,
+      "cka_3dvesm_vs_s3d": 0.14229336380958557,
+      "cka_3dvesm_vs_vesm": 0.9955944418907166
+    },
+    "32": {
+      "cka_vesm_vs_s3d": 0.17571210861206055,
+      "cka_3dvesm_vs_s3d": 0.21080470085144043,
+      "cka_3dvesm_vs_vesm": 0.9895188212394714
+    },
+    "34": {
+      "cka_vesm_vs_s3d": 0.19359329342842102,
+      "cka_3dvesm_vs_s3d": 0.30372485518455505,
+      "cka_3dvesm_vs_vesm": 0.968682050704956
+    },
+    "36": {
+      "cka_vesm_vs_s3d": 0.26275911927223206,
+      "cka_3dvesm_vs_s3d": 0.33556896448135376,
+      "cka_3dvesm_vs_vesm": 0.9276222586631775
+    }
+  },
+  "case_studies": [
+    {
+      "uniprot": "P28329",
+      "gene": "CHAT",
+      "seq_len": 748,
+      "n_variants": 32,
+      "auroc_vesm_3b": 0.91406,
+      "auroc_3dvesm_3b": 0.98828,
+      "auroc_gain": 0.07422,
+      "variants": [
+        {
+          "mutation": "R420C",
+          "pos1": 420,
+          "label": 1,
+          "risk_3dvesm": 8.7578,
+          "risk_vesm": 10.8536,
+          "rank_3dvesm": 6,
+          "rank_vesm": 7,
+          "plddt": 98.9,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 351,
+              "partner_aa": "G",
+              "sep": 69,
+              "dist_A": 5.88,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 354,
+              "partner_aa": "T",
+              "sep": 66,
+              "dist_A": 6.71,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 439,
+              "partner_aa": "V",
+              "sep": 19,
+              "dist_A": 7.09,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "Q38H",
+          "pos1": 38,
+          "label": 0,
+          "risk_3dvesm": -4.7148,
+          "risk_vesm": 2.4253,
+          "rank_3dvesm": 28,
+          "rank_vesm": 30,
+          "plddt": 28.1,
+          "burial_b": 0.25,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 357,
+              "partner_aa": "G",
+              "sep": 319,
+              "dist_A": 11.39,
+              "attn": 0.2172
+            },
+            {
+              "partner_pos1": 213,
+              "partner_aa": "N",
+              "sep": 175,
+              "dist_A": 11.08,
+              "attn": 0.1252
+            },
+            {
+              "partner_pos1": 206,
+              "partner_aa": "N",
+              "sep": 168,
+              "dist_A": 10.74,
+              "attn": 0.1252
+            }
+          ]
+        },
+        {
+          "mutation": "V212D",
+          "pos1": 212,
+          "label": 1,
+          "risk_3dvesm": 11.0,
+          "risk_vesm": 14.7151,
+          "rank_3dvesm": 3,
+          "rank_vesm": 2,
+          "plddt": 98.6,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 671,
+              "partner_aa": "G",
+              "sep": 459,
+              "dist_A": 4.89,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 505,
+              "partner_aa": "I",
+              "sep": 293,
+              "dist_A": 5.43,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 506,
+              "partner_aa": "V",
+              "sep": 294,
+              "dist_A": 8.5,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "A557T",
+          "pos1": 557,
+          "label": 1,
+          "risk_3dvesm": 6.3516,
+          "risk_vesm": 9.7718,
+          "rank_3dvesm": 9,
+          "rank_vesm": 11,
+          "plddt": 98.1,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 569,
+              "partner_aa": "N",
+              "sep": 12,
+              "dist_A": 6.47,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 613,
+              "partner_aa": "M",
+              "sep": 56,
+              "dist_A": 8.69,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 570,
+              "partner_aa": "I",
+              "sep": 13,
+              "dist_A": 4.84,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "P639L",
+          "pos1": 639,
+          "label": 1,
+          "risk_3dvesm": 7.875,
+          "risk_vesm": 10.5127,
+          "rank_3dvesm": 8,
+          "rank_vesm": 8,
+          "plddt": 96.8,
+          "burial_b": 0.938,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 176,
+              "partner_aa": "G",
+              "sep": 463,
+              "dist_A": 8.01,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 165,
+              "partner_aa": "I",
+              "sep": 474,
+              "dist_A": 8.76,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 175,
+              "partner_aa": "L",
+              "sep": 464,
+              "dist_A": 5.9,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "S237R",
+          "pos1": 237,
+          "label": 0,
+          "risk_3dvesm": -3.3496,
+          "risk_vesm": 6.3655,
+          "rank_3dvesm": 25,
+          "rank_vesm": 22,
+          "plddt": 96.8,
+          "burial_b": 0.812,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 326,
+              "partner_aa": "E",
+              "sep": 89,
+              "dist_A": 5.44,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 464,
+              "partner_aa": "S",
+              "sep": 227,
+              "dist_A": 4.63,
+              "attn": 0.2461
+            },
+            {
+              "partner_pos1": 462,
+              "partner_aa": "T",
+              "sep": 225,
+              "dist_A": 9.1,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "V304I",
+          "pos1": 304,
+          "label": 0,
+          "risk_3dvesm": -6.0781,
+          "risk_vesm": 4.4734,
+          "rank_3dvesm": 30,
+          "rank_vesm": 27,
+          "plddt": 98.4,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 316,
+              "partner_aa": "D",
+              "sep": 12,
+              "dist_A": 8.54,
+              "attn": 0.1321
+            },
+            {
+              "partner_pos1": 243,
+              "partner_aa": "L",
+              "sep": 61,
+              "dist_A": 8.7,
+              "attn": 0.1063
+            },
+            {
+              "partner_pos1": 387,
+              "partner_aa": "L",
+              "sep": 83,
+              "dist_A": 7.17,
+              "attn": 0.046
+            }
+          ]
+        },
+        {
+          "mutation": "T354M",
+          "pos1": 354,
+          "label": 1,
+          "risk_3dvesm": 9.4141,
+          "risk_vesm": 12.3337,
+          "rank_3dvesm": 5,
+          "rank_vesm": 4,
+          "plddt": 98.9,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 424,
+              "partner_aa": "K",
+              "sep": 70,
+              "dist_A": 8.41,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 498,
+              "partner_aa": "S",
+              "sep": 144,
+              "dist_A": 8.44,
+              "attn": 0.0001
+            },
+            {
+              "partner_pos1": 283,
+              "partner_aa": "P",
+              "sep": 71,
+              "dist_A": 7.83,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "M119I",
+          "pos1": 119,
+          "label": 1,
+          "risk_3dvesm": 1.3398,
+          "risk_vesm": 4.3879,
+          "rank_3dvesm": 17,
+          "rank_vesm": 28,
+          "plddt": 36.9,
+          "burial_b": 0.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 256,
+              "partner_aa": "T",
+              "sep": 137,
+              "dist_A": 13.5,
+              "attn": 0.1946
+            },
+            {
+              "partner_pos1": 267,
+              "partner_aa": "P",
+              "sep": 148,
+              "dist_A": 12.99,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "P211A",
+          "pos1": 211,
+          "label": 1,
+          "risk_3dvesm": 3.7559,
+          "risk_vesm": 9.7186,
+          "rank_3dvesm": 15,
+          "rank_vesm": 12,
+          "plddt": 98.8,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 505,
+              "partner_aa": "I",
+              "sep": 294,
+              "dist_A": 5.78,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 422,
+              "partner_aa": "Y",
+              "sep": 211,
+              "dist_A": 5.99,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 410,
+              "partner_aa": "G",
+              "sep": 199,
+              "dist_A": 8.1,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "S694C",
+          "pos1": 694,
+          "label": 1,
+          "risk_3dvesm": 5.8906,
+          "risk_vesm": 9.9853,
+          "rank_3dvesm": 11,
+          "rank_vesm": 9,
+          "plddt": 98.9,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 212,
+              "partner_aa": "V",
+              "sep": 482,
+              "dist_A": 7.52,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 672,
+              "partner_aa": "P",
+              "sep": 22,
+              "dist_A": 5.55,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 670,
+              "partner_aa": "Y",
+              "sep": 24,
+              "dist_A": 6.74,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "R323H",
+          "pos1": 323,
+          "label": 0,
+          "risk_3dvesm": -0.5986,
+          "risk_vesm": 7.491,
+          "rank_3dvesm": 20,
+          "rank_vesm": 18,
+          "plddt": 90.4,
+          "burial_b": 0.688,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 247,
+              "partner_aa": "A",
+              "sep": 76,
+              "dist_A": 7.88,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 302,
+              "partner_aa": "E",
+              "sep": 21,
+              "dist_A": 8.57,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 240,
+              "partner_aa": "S",
+              "sep": 83,
+              "dist_A": 8.43,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "T728I",
+          "pos1": 728,
+          "label": 0,
+          "risk_3dvesm": -3.5625,
+          "risk_vesm": 4.5827,
+          "rank_3dvesm": 26,
+          "rank_vesm": 26,
+          "plddt": 41.1,
+          "burial_b": 0.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 594,
+              "partner_aa": "S",
+              "sep": 134,
+              "dist_A": 12.37,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "V461M",
+          "pos1": 461,
+          "label": 0,
+          "risk_3dvesm": -1.6279,
+          "risk_vesm": 5.767,
+          "rank_3dvesm": 23,
+          "rank_vesm": 24,
+          "plddt": 90.9,
+          "burial_b": 0.875,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 241,
+              "partner_aa": "G",
+              "sep": 220,
+              "dist_A": 6.8,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 233,
+              "partner_aa": "R",
+              "sep": 228,
+              "dist_A": 9.59,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 240,
+              "partner_aa": "S",
+              "sep": 221,
+              "dist_A": 8.0,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "T354S",
+          "pos1": 354,
+          "label": 1,
+          "risk_3dvesm": 3.4766,
+          "risk_vesm": 7.4454,
+          "rank_3dvesm": 16,
+          "rank_vesm": 19,
+          "plddt": 98.9,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 424,
+              "partner_aa": "K",
+              "sep": 70,
+              "dist_A": 8.41,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 498,
+              "partner_aa": "S",
+              "sep": 144,
+              "dist_A": 8.44,
+              "attn": 0.0001
+            },
+            {
+              "partner_pos1": 283,
+              "partner_aa": "P",
+              "sep": 71,
+              "dist_A": 7.83,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "R207G",
+          "pos1": 207,
+          "label": 1,
+          "risk_3dvesm": 8.4688,
+          "risk_vesm": 11.0629,
+          "rank_3dvesm": 7,
+          "rank_vesm": 6,
+          "plddt": 98.8,
+          "burial_b": 0.812,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 360,
+              "partner_aa": "E",
+              "sep": 153,
+              "dist_A": 8.89,
+              "attn": 0.2052
+            },
+            {
+              "partner_pos1": 286,
+              "partner_aa": "T",
+              "sep": 79,
+              "dist_A": 7.93,
+              "attn": 0.1698
+            },
+            {
+              "partner_pos1": 284,
+              "partner_aa": "G",
+              "sep": 77,
+              "dist_A": 9.18,
+              "attn": 0.1251
+            }
+          ]
+        },
+        {
+          "mutation": "A120T",
+          "pos1": 120,
+          "label": 0,
+          "risk_3dvesm": -4.1289,
+          "risk_vesm": 3.8594,
+          "rank_3dvesm": 27,
+          "rank_vesm": 29,
+          "plddt": 33.9,
+          "burial_b": 0.0,
+          "top_longrange_contacts": []
+        },
+        {
+          "mutation": "R482G",
+          "pos1": 482,
+          "label": 1,
+          "risk_3dvesm": 5.543,
+          "risk_vesm": 9.6286,
+          "rank_3dvesm": 12,
+          "rank_vesm": 14,
+          "plddt": 98.6,
+          "burial_b": 0.688,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 342,
+              "partner_aa": "N",
+              "sep": 140,
+              "dist_A": 9.53,
+              "attn": 0.2502
+            },
+            {
+              "partner_pos1": 345,
+              "partner_aa": "E",
+              "sep": 137,
+              "dist_A": 6.91,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 314,
+              "partner_aa": "V",
+              "sep": 168,
+              "dist_A": 8.14,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "S498P",
+          "pos1": 498,
+          "label": 1,
+          "risk_3dvesm": 10.7344,
+          "risk_vesm": 11.7478,
+          "rank_3dvesm": 4,
+          "rank_vesm": 5,
+          "plddt": 98.8,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 356,
+              "partner_aa": "D",
+              "sep": 142,
+              "dist_A": 4.18,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 364,
+              "partner_aa": "A",
+              "sep": 134,
+              "dist_A": 7.43,
+              "attn": 0.1248
+            },
+            {
+              "partner_pos1": 355,
+              "partner_aa": "S",
+              "sep": 143,
+              "dist_A": 5.95,
+              "attn": 0.1239
+            }
+          ]
+        },
+        {
+          "mutation": "R222Q",
+          "pos1": 222,
+          "label": 0,
+          "risk_3dvesm": -3.1328,
+          "risk_vesm": 6.3152,
+          "rank_3dvesm": 24,
+          "rank_vesm": 23,
+          "plddt": 95.0,
+          "burial_b": 0.562,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 665,
+              "partner_aa": "E",
+              "sep": 443,
+              "dist_A": 8.7,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 399,
+              "partner_aa": "S",
+              "sep": 177,
+              "dist_A": 9.24,
+              "attn": 0.1258
+            },
+            {
+              "partner_pos1": 434,
+              "partner_aa": "G",
+              "sep": 212,
+              "dist_A": 6.19,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "I165T",
+          "pos1": 165,
+          "label": 0,
+          "risk_3dvesm": 0.4197,
+          "risk_vesm": 7.4243,
+          "rank_3dvesm": 19,
+          "rank_vesm": 20,
+          "plddt": 98.6,
+          "burial_b": 0.75,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 646,
+              "partner_aa": "T",
+              "sep": 481,
+              "dist_A": 8.21,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 640,
+              "partner_aa": "E",
+              "sep": 475,
+              "dist_A": 5.19,
+              "attn": 0.1151
+            },
+            {
+              "partner_pos1": 647,
+              "partner_aa": "Y",
+              "sep": 482,
+              "dist_A": 8.66,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "A631T",
+          "pos1": 631,
+          "label": 1,
+          "risk_3dvesm": 5.0742,
+          "risk_vesm": 8.2368,
+          "rank_3dvesm": 13,
+          "rank_vesm": 16,
+          "plddt": 98.2,
+          "burial_b": 0.875,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 178,
+              "partner_aa": "T",
+              "sep": 453,
+              "dist_A": 9.09,
+              "attn": 0.2807
+            },
+            {
+              "partner_pos1": 176,
+              "partner_aa": "G",
+              "sep": 455,
+              "dist_A": 8.35,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 179,
+              "partner_aa": "L",
+              "sep": 452,
+              "dist_A": 5.77,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "P552S",
+          "pos1": 552,
+          "label": 0,
+          "risk_3dvesm": -0.6201,
+          "risk_vesm": 6.6982,
+          "rank_3dvesm": 21,
+          "rank_vesm": 21,
+          "plddt": 98.8,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 651,
+              "partner_aa": "N",
+              "sep": 99,
+              "dist_A": 7.09,
+              "attn": 0.2518
+            },
+            {
+              "partner_pos1": 149,
+              "partner_aa": "C",
+              "sep": 403,
+              "dist_A": 8.56,
+              "attn": 0.2364
+            },
+            {
+              "partner_pos1": 649,
+              "partner_aa": "M",
+              "sep": 97,
+              "dist_A": 6.35,
+              "attn": 0.1366
+            }
+          ]
+        },
+        {
+          "mutation": "S58R",
+          "pos1": 58,
+          "label": 0,
+          "risk_3dvesm": -6.6602,
+          "risk_vesm": 2.116,
+          "rank_3dvesm": 31,
+          "rank_vesm": 31,
+          "plddt": 39.1,
+          "burial_b": 0.0,
+          "top_longrange_contacts": []
+        },
+        {
+          "mutation": "R484Q",
+          "pos1": 484,
+          "label": 0,
+          "risk_3dvesm": -6.0,
+          "risk_vesm": 5.041,
+          "rank_3dvesm": 29,
+          "rank_vesm": 25,
+          "plddt": 98.2,
+          "burial_b": 0.5,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 376,
+              "partner_aa": "D",
+              "sep": 108,
+              "dist_A": 7.95,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 374,
+              "partner_aa": "N",
+              "sep": 110,
+              "dist_A": 8.32,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 345,
+              "partner_aa": "E",
+              "sep": 139,
+              "dist_A": 9.95,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "D47E",
+          "pos1": 47,
+          "label": 0,
+          "risk_3dvesm": -8.3281,
+          "risk_vesm": 1.4709,
+          "rank_3dvesm": 32,
+          "rank_vesm": 32,
+          "plddt": 31.8,
+          "burial_b": 0.0,
+          "top_longrange_contacts": []
+        },
+        {
+          "mutation": "I336T",
+          "pos1": 336,
+          "label": 1,
+          "risk_3dvesm": 6.293,
+          "risk_vesm": 9.6545,
+          "rank_3dvesm": 10,
+          "rank_vesm": 13,
+          "plddt": 98.7,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 390,
+              "partner_aa": "L",
+              "sep": 54,
+              "dist_A": 7.39,
+              "attn": 0.1249
+            },
+            {
+              "partner_pos1": 306,
+              "partner_aa": "V",
+              "sep": 30,
+              "dist_A": 5.09,
+              "attn": 0.0001
+            },
+            {
+              "partner_pos1": 313,
+              "partner_aa": "F",
+              "sep": 23,
+              "dist_A": 4.8,
+              "attn": 0.0001
+            }
+          ]
+        },
+        {
+          "mutation": "S572W",
+          "pos1": 572,
+          "label": 1,
+          "risk_3dvesm": 13.7891,
+          "risk_vesm": 15.3716,
+          "rank_3dvesm": 1,
+          "rank_vesm": 1,
+          "plddt": 98.8,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 537,
+              "partner_aa": "V",
+              "sep": 35,
+              "dist_A": 7.53,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 555,
+              "partner_aa": "E",
+              "sep": 17,
+              "dist_A": 5.17,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 610,
+              "partner_aa": "Y",
+              "sep": 38,
+              "dist_A": 7.45,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "W421S",
+          "pos1": 421,
+          "label": 1,
+          "risk_3dvesm": 12.7812,
+          "risk_vesm": 14.2739,
+          "rank_3dvesm": 2,
+          "rank_vesm": 3,
+          "plddt": 98.9,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 351,
+              "partner_aa": "G",
+              "sep": 70,
+              "dist_A": 5.35,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 305,
+              "partner_aa": "I",
+              "sep": 116,
+              "dist_A": 6.98,
+              "attn": 0.102
+            },
+            {
+              "partner_pos1": 354,
+              "partner_aa": "T",
+              "sep": 67,
+              "dist_A": 5.28,
+              "attn": 0.0887
+            }
+          ]
+        },
+        {
+          "mutation": "R561Q",
+          "pos1": 561,
+          "label": 0,
+          "risk_3dvesm": -1.252,
+          "risk_vesm": 8.4426,
+          "rank_3dvesm": 22,
+          "rank_vesm": 15,
+          "plddt": 97.4,
+          "burial_b": 0.938,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 616,
+              "partner_aa": "T",
+              "sep": 55,
+              "dist_A": 7.26,
+              "attn": 0.2474
+            },
+            {
+              "partner_pos1": 266,
+              "partner_aa": "Q",
+              "sep": 295,
+              "dist_A": 5.54,
+              "attn": 0.1276
+            },
+            {
+              "partner_pos1": 259,
+              "partner_aa": "A",
+              "sep": 302,
+              "dist_A": 6.51,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "R375W",
+          "pos1": 375,
+          "label": 0,
+          "risk_3dvesm": 4.6172,
+          "risk_vesm": 9.8978,
+          "rank_3dvesm": 14,
+          "rank_vesm": 10,
+          "plddt": 98.4,
+          "burial_b": 0.438,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 486,
+              "partner_aa": "K",
+              "sep": 111,
+              "dist_A": 9.98,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "D400N",
+          "pos1": 400,
+          "label": 0,
+          "risk_3dvesm": 0.626,
+          "risk_vesm": 7.8722,
+          "rank_3dvesm": 18,
+          "rank_vesm": 17,
+          "plddt": 98.2,
+          "burial_b": 0.75,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 515,
+              "partner_aa": "K",
+              "sep": 115,
+              "dist_A": 7.85,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 513,
+              "partner_aa": "V",
+              "sep": 113,
+              "dist_A": 3.97,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 514,
+              "partner_aa": "Y",
+              "sep": 114,
+              "dist_A": 9.3,
+              "attn": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uniprot": "P40692",
+      "gene": "MLH1",
+      "seq_len": 756,
+      "n_variants": 72,
+      "auroc_vesm_3b": 0.90355,
+      "auroc_3dvesm_3b": 0.95216,
+      "auroc_gain": 0.04861,
+      "variants": [
+        {
+          "mutation": "Q701K",
+          "pos1": 701,
+          "label": 0,
+          "risk_3dvesm": -4.0078,
+          "risk_vesm": 4.4912,
+          "rank_3dvesm": 65,
+          "rank_vesm": 65,
+          "plddt": 27.6,
+          "burial_b": 0.0,
+          "top_longrange_contacts": []
+        },
+        {
+          "mutation": "L564R",
+          "pos1": 564,
+          "label": 1,
+          "risk_3dvesm": 12.6719,
+          "risk_vesm": 13.91,
+          "rank_3dvesm": 13,
+          "rank_vesm": 15,
+          "plddt": 94.2,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 681,
+              "partner_aa": "A",
+              "sep": 117,
+              "dist_A": 6.1,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 677,
+              "partner_aa": "S",
+              "sep": 113,
+              "dist_A": 3.96,
+              "attn": 0.01
+            },
+            {
+              "partner_pos1": 680,
+              "partner_aa": "C",
+              "sep": 116,
+              "dist_A": 5.61,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "I655V",
+          "pos1": 655,
+          "label": 0,
+          "risk_3dvesm": -4.75,
+          "risk_vesm": 4.1173,
+          "rank_3dvesm": 68,
+          "rank_vesm": 67,
+          "plddt": 92.9,
+          "burial_b": 0.938,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 682,
+              "partner_aa": "M",
+              "sep": 27,
+              "dist_A": 9.16,
+              "attn": 0.1325
+            },
+            {
+              "partner_pos1": 594,
+              "partner_aa": "E",
+              "sep": 61,
+              "dist_A": 5.47,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 589,
+              "partner_aa": "A",
+              "sep": 66,
+              "dist_A": 5.18,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "D132H",
+          "pos1": 132,
+          "label": 0,
+          "risk_3dvesm": 7.4062,
+          "risk_vesm": 11.3332,
+          "rank_3dvesm": 40,
+          "rank_vesm": 32,
+          "plddt": 88.7,
+          "burial_b": 0.688,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 14,
+              "partner_aa": "T",
+              "sep": 118,
+              "dist_A": 5.96,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 158,
+              "partner_aa": "N",
+              "sep": 26,
+              "dist_A": 8.75,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 110,
+              "partner_aa": "V",
+              "sep": 22,
+              "dist_A": 9.43,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "G101S",
+          "pos1": 101,
+          "label": 1,
+          "risk_3dvesm": 11.9375,
+          "risk_vesm": 13.7467,
+          "rank_3dvesm": 18,
+          "rank_vesm": 16,
+          "plddt": 77.4,
+          "burial_b": 0.75,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 78,
+              "partner_aa": "E",
+              "sep": 23,
+              "dist_A": 8.85,
+              "attn": 0.2847
+            },
+            {
+              "partner_pos1": 81,
+              "partner_aa": "T",
+              "sep": 20,
+              "dist_A": 5.74,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 80,
+              "partner_aa": "F",
+              "sep": 21,
+              "dist_A": 5.63,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "S295N",
+          "pos1": 295,
+          "label": 1,
+          "risk_3dvesm": 5.875,
+          "risk_vesm": 10.7505,
+          "rank_3dvesm": 43,
+          "rank_vesm": 36,
+          "plddt": 95.4,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 243,
+              "partner_aa": "N",
+              "sep": 52,
+              "dist_A": 5.11,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 241,
+              "partner_aa": "K",
+              "sep": 54,
+              "dist_A": 8.71,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 212,
+              "partner_aa": "T",
+              "sep": 83,
+              "dist_A": 9.05,
+              "attn": 0.2495
+            }
+          ]
+        },
+        {
+          "mutation": "Y379C",
+          "pos1": 379,
+          "label": 0,
+          "risk_3dvesm": 2.0195,
+          "risk_vesm": 8.7078,
+          "rank_3dvesm": 52,
+          "rank_vesm": 47,
+          "plddt": 60.2,
+          "burial_b": 0.0,
+          "top_longrange_contacts": []
+        },
+        {
+          "mutation": "F80V",
+          "pos1": 80,
+          "label": 1,
+          "risk_3dvesm": 13.7969,
+          "risk_vesm": 15.8213,
+          "rank_3dvesm": 7,
+          "rank_vesm": 4,
+          "plddt": 84.1,
+          "burial_b": 0.188,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 17,
+              "partner_aa": "N",
+              "sep": 63,
+              "dist_A": 11.61,
+              "attn": 0.375
+            },
+            {
+              "partner_pos1": 101,
+              "partner_aa": "G",
+              "sep": 21,
+              "dist_A": 5.63,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 133,
+              "partner_aa": "G",
+              "sep": 53,
+              "dist_A": 11.65,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "L574P",
+          "pos1": 574,
+          "label": 1,
+          "risk_3dvesm": 10.8281,
+          "risk_vesm": 13.2025,
+          "rank_3dvesm": 28,
+          "rank_vesm": 22,
+          "plddt": 90.3,
+          "burial_b": 0.688,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 492,
+              "partner_aa": "A",
+              "sep": 82,
+              "dist_A": 8.55,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 641,
+              "partner_aa": "L",
+              "sep": 67,
+              "dist_A": 4.34,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 638,
+              "partner_aa": "G",
+              "sep": 64,
+              "dist_A": 6.18,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "R659P",
+          "pos1": 659,
+          "label": 1,
+          "risk_3dvesm": 14.3281,
+          "risk_vesm": 14.7518,
+          "rank_3dvesm": 3,
+          "rank_vesm": 10,
+          "plddt": 93.9,
+          "burial_b": 0.938,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 682,
+              "partner_aa": "M",
+              "sep": 23,
+              "dist_A": 7.66,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 594,
+              "partner_aa": "E",
+              "sep": 65,
+              "dist_A": 9.42,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 589,
+              "partner_aa": "A",
+              "sep": 70,
+              "dist_A": 8.24,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "P648T",
+          "pos1": 648,
+          "label": 1,
+          "risk_3dvesm": 7.9062,
+          "risk_vesm": 10.3275,
+          "rank_3dvesm": 39,
+          "rank_vesm": 39,
+          "plddt": 90.4,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 690,
+              "partner_aa": "Y",
+              "sep": 42,
+              "dist_A": 8.54,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 685,
+              "partner_aa": "S",
+              "sep": 37,
+              "dist_A": 8.39,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 686,
+              "partner_aa": "I",
+              "sep": 38,
+              "dist_A": 9.06,
+              "attn": 0.1248
+            }
+          ]
+        },
+        {
+          "mutation": "A111V",
+          "pos1": 111,
+          "label": 1,
+          "risk_3dvesm": 12.5156,
+          "risk_vesm": 12.97,
+          "rank_3dvesm": 14,
+          "rank_vesm": 26,
+          "plddt": 94.0,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 153,
+              "partner_aa": "E",
+              "sep": 42,
+              "dist_A": 6.38,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 158,
+              "partner_aa": "N",
+              "sep": 47,
+              "dist_A": 8.76,
+              "attn": 0.2459
+            },
+            {
+              "partner_pos1": 155,
+              "partner_aa": "L",
+              "sep": 44,
+              "dist_A": 4.67,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "V213M",
+          "pos1": 213,
+          "label": 0,
+          "risk_3dvesm": -3.2227,
+          "risk_vesm": 7.4609,
+          "rank_3dvesm": 63,
+          "rank_vesm": 57,
+          "plddt": 94.9,
+          "burial_b": 0.688,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 245,
+              "partner_aa": "Y",
+              "sep": 32,
+              "dist_A": 6.78,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 225,
+              "partner_aa": "S",
+              "sep": 12,
+              "dist_A": 5.92,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 293,
+              "partner_aa": "Y",
+              "sep": 80,
+              "dist_A": 9.73,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "G65C",
+          "pos1": 65,
+          "label": 1,
+          "risk_3dvesm": 13.875,
+          "risk_vesm": 14.2349,
+          "rank_3dvesm": 5,
+          "rank_vesm": 12,
+          "plddt": 95.1,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 46,
+              "partner_aa": "S",
+              "sep": 19,
+              "dist_A": 8.55,
+              "attn": 0.375
+            },
+            {
+              "partner_pos1": 43,
+              "partner_aa": "K",
+              "sep": 22,
+              "dist_A": 5.64,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 47,
+              "partner_aa": "I",
+              "sep": 18,
+              "dist_A": 9.07,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "K618T",
+          "pos1": 618,
+          "label": 0,
+          "risk_3dvesm": 8.5938,
+          "risk_vesm": 11.3245,
+          "rank_3dvesm": 37,
+          "rank_vesm": 33,
+          "plddt": 93.5,
+          "burial_b": 0.75,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 666,
+              "partner_aa": "W",
+              "sep": 48,
+              "dist_A": 7.11,
+              "attn": 0.2499
+            },
+            {
+              "partner_pos1": 664,
+              "partner_aa": "V",
+              "sep": 46,
+              "dist_A": 9.15,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 676,
+              "partner_aa": "L",
+              "sep": 58,
+              "dist_A": 9.48,
+              "attn": 0.0001
+            }
+          ]
+        },
+        {
+          "mutation": "I219V",
+          "pos1": 219,
+          "label": 0,
+          "risk_3dvesm": -1.8496,
+          "risk_vesm": 6.2267,
+          "rank_3dvesm": 59,
+          "rank_vesm": 61,
+          "plddt": 93.1,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 182,
+              "partner_aa": "R",
+              "sep": 37,
+              "dist_A": 8.24,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 178,
+              "partner_aa": "E",
+              "sep": 41,
+              "dist_A": 9.17,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 181,
+              "partner_aa": "G",
+              "sep": 38,
+              "dist_A": 4.78,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "L582H",
+          "pos1": 582,
+          "label": 1,
+          "risk_3dvesm": 13.4141,
+          "risk_vesm": 13.5793,
+          "rank_3dvesm": 9,
+          "rank_vesm": 18,
+          "plddt": 94.9,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 616,
+              "partner_aa": "K",
+              "sep": 34,
+              "dist_A": 7.72,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 635,
+              "partner_aa": "N",
+              "sep": 53,
+              "dist_A": 6.61,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 634,
+              "partner_aa": "G",
+              "sep": 52,
+              "dist_A": 5.17,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "C680R",
+          "pos1": 680,
+          "label": 1,
+          "risk_3dvesm": 12.75,
+          "risk_vesm": 14.1799,
+          "rank_3dvesm": 12,
+          "rank_vesm": 13,
+          "plddt": 95.2,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 626,
+              "partner_aa": "F",
+              "sep": 54,
+              "dist_A": 6.79,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 628,
+              "partner_aa": "L",
+              "sep": 52,
+              "dist_A": 8.17,
+              "attn": 0.0
+            },
+            {
+              "partner_pos1": 560,
+              "partner_aa": "F",
+              "sep": 120,
+              "dist_A": 6.85,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "S406N",
+          "pos1": 406,
+          "label": 0,
+          "risk_3dvesm": -4.7266,
+          "risk_vesm": 4.2791,
+          "rank_3dvesm": 67,
+          "rank_vesm": 66,
+          "plddt": 34.9,
+          "burial_b": 0.0,
+          "top_longrange_contacts": []
+        },
+        {
+          "mutation": "P648R",
+          "pos1": 648,
+          "label": 1,
+          "risk_3dvesm": 12.8438,
+          "risk_vesm": 12.8453,
+          "rank_3dvesm": 11,
+          "rank_vesm": 27,
+          "plddt": 90.4,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 690,
+              "partner_aa": "Y",
+              "sep": 42,
+              "dist_A": 8.54,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 685,
+              "partner_aa": "S",
+              "sep": 37,
+              "dist_A": 8.39,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 686,
+              "partner_aa": "I",
+              "sep": 38,
+              "dist_A": 9.06,
+              "attn": 0.1248
+            }
+          ]
+        },
+        {
+          "mutation": "P603R",
+          "pos1": 603,
+          "label": 0,
+          "risk_3dvesm": 5.9492,
+          "risk_vesm": 10.4752,
+          "rank_3dvesm": 41,
+          "rank_vesm": 38,
+          "plddt": 90.1,
+          "burial_b": 0.312,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 587,
+              "partner_aa": "M",
+              "sep": 16,
+              "dist_A": 11.02,
+              "attn": 0.0
+            },
+            {
+              "partner_pos1": 586,
+              "partner_aa": "A",
+              "sep": 17,
+              "dist_A": 12.34,
+              "attn": 0.0
+            },
+            {
+              "partner_pos1": 590,
+              "partner_aa": "L",
+              "sep": 13,
+              "dist_A": 9.78,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "T117R",
+          "pos1": 117,
+          "label": 1,
+          "risk_3dvesm": 13.9062,
+          "risk_vesm": 15.8394,
+          "rank_3dvesm": 4,
+          "rank_vesm": 3,
+          "plddt": 97.6,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 70,
+              "partner_aa": "K",
+              "sep": 47,
+              "dist_A": 8.48,
+              "attn": 0.375
+            },
+            {
+              "partner_pos1": 147,
+              "partner_aa": "G",
+              "sep": 30,
+              "dist_A": 6.17,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 149,
+              "partner_aa": "Q",
+              "sep": 32,
+              "dist_A": 7.22,
+              "attn": 0.1249
+            }
+          ]
+        },
+        {
+          "mutation": "E37K",
+          "pos1": 37,
+          "label": 1,
+          "risk_3dvesm": 13.5938,
+          "risk_vesm": 14.5875,
+          "rank_3dvesm": 8,
+          "rank_vesm": 11,
+          "plddt": 92.2,
+          "burial_b": 0.625,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 98,
+              "partner_aa": "G",
+              "sep": 61,
+              "dist_A": 5.62,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 96,
+              "partner_aa": "T",
+              "sep": 59,
+              "dist_A": 8.42,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 97,
+              "partner_aa": "Y",
+              "sep": 60,
+              "dist_A": 3.54,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "A239V",
+          "pos1": 239,
+          "label": 0,
+          "risk_3dvesm": -2.1699,
+          "risk_vesm": 6.943,
+          "rank_3dvesm": 60,
+          "rank_vesm": 59,
+          "plddt": 86.7,
+          "burial_b": 0.625,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 302,
+              "partner_aa": "N",
+              "sep": 63,
+              "dist_A": 6.26,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 297,
+              "partner_aa": "E",
+              "sep": 58,
+              "dist_A": 9.66,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 299,
+              "partner_aa": "S",
+              "sep": 60,
+              "dist_A": 4.3,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "T347N",
+          "pos1": 347,
+          "label": 0,
+          "risk_3dvesm": 3.8262,
+          "risk_vesm": 9.375,
+          "rank_3dvesm": 45,
+          "rank_vesm": 43,
+          "plddt": 38.1,
+          "burial_b": 0.0,
+          "top_longrange_contacts": []
+        },
+        {
+          "mutation": "A681T",
+          "pos1": 681,
+          "label": 1,
+          "risk_3dvesm": 8.6094,
+          "risk_vesm": 8.3223,
+          "rank_3dvesm": 36,
+          "rank_vesm": 49,
+          "plddt": 95.6,
+          "burial_b": 0.875,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 558,
+              "partner_aa": "E",
+              "sep": 123,
+              "dist_A": 7.43,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 563,
+              "partner_aa": "I",
+              "sep": 118,
+              "dist_A": 8.27,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 557,
+              "partner_aa": "E",
+              "sep": 124,
+              "dist_A": 5.28,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "R265S",
+          "pos1": 265,
+          "label": 1,
+          "risk_3dvesm": 11.9219,
+          "risk_vesm": 13.3965,
+          "rank_3dvesm": 19,
+          "rank_vesm": 20,
+          "plddt": 88.1,
+          "burial_b": 0.75,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 97,
+              "partner_aa": "Y",
+              "sep": 168,
+              "dist_A": 6.5,
+              "attn": 0.1251
+            },
+            {
+              "partner_pos1": 312,
+              "partner_aa": "H",
+              "sep": 47,
+              "dist_A": 8.87,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 37,
+              "partner_aa": "E",
+              "sep": 228,
+              "dist_A": 7.97,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "V716M",
+          "pos1": 716,
+          "label": 0,
+          "risk_3dvesm": -1.5957,
+          "risk_vesm": 7.2593,
+          "rank_3dvesm": 58,
+          "rank_vesm": 58,
+          "plddt": 91.6,
+          "burial_b": 0.938,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 552,
+              "partner_aa": "T",
+              "sep": 164,
+              "dist_A": 5.84,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 536,
+              "partner_aa": "P",
+              "sep": 180,
+              "dist_A": 7.71,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 532,
+              "partner_aa": "G",
+              "sep": 184,
+              "dist_A": 8.14,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "K84E",
+          "pos1": 84,
+          "label": 1,
+          "risk_3dvesm": 12.2266,
+          "risk_vesm": 15.5017,
+          "rank_3dvesm": 15,
+          "rank_vesm": 6,
+          "plddt": 80.9,
+          "burial_b": 0.188,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 96,
+              "partner_aa": "T",
+              "sep": 12,
+              "dist_A": 4.45,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 101,
+              "partner_aa": "G",
+              "sep": 17,
+              "dist_A": 7.77,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 100,
+              "partner_aa": "R",
+              "sep": 16,
+              "dist_A": 9.11,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "S295I",
+          "pos1": 295,
+          "label": 1,
+          "risk_3dvesm": 11.5469,
+          "risk_vesm": 14.1166,
+          "rank_3dvesm": 22,
+          "rank_vesm": 14,
+          "plddt": 95.4,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 243,
+              "partner_aa": "N",
+              "sep": 52,
+              "dist_A": 5.11,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 241,
+              "partner_aa": "K",
+              "sep": 54,
+              "dist_A": 8.71,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 212,
+              "partner_aa": "T",
+              "sep": 83,
+              "dist_A": 9.05,
+              "attn": 0.2495
+            }
+          ]
+        },
+        {
+          "mutation": "A441T",
+          "pos1": 441,
+          "label": 0,
+          "risk_3dvesm": -7.7031,
+          "risk_vesm": 2.6936,
+          "rank_3dvesm": 71,
+          "rank_vesm": 70,
+          "plddt": 29.1,
+          "burial_b": 0.0,
+          "top_longrange_contacts": []
+        },
+        {
+          "mutation": "P581L",
+          "pos1": 581,
+          "label": 0,
+          "risk_3dvesm": 4.168,
+          "risk_vesm": 8.7526,
+          "rank_3dvesm": 44,
+          "rank_vesm": 46,
+          "plddt": 95.6,
+          "burial_b": 0.562,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 635,
+              "partner_aa": "N",
+              "sep": 54,
+              "dist_A": 5.23,
+              "attn": 0.375
+            },
+            {
+              "partner_pos1": 633,
+              "partner_aa": "E",
+              "sep": 52,
+              "dist_A": 8.18,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 634,
+              "partner_aa": "G",
+              "sep": 53,
+              "dist_A": 6.81,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "I231V",
+          "pos1": 231,
+          "label": 0,
+          "risk_3dvesm": -5.4258,
+          "risk_vesm": 3.1468,
+          "rank_3dvesm": 70,
+          "rank_vesm": 69,
+          "plddt": 94.4,
+          "burial_b": 0.938,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 333,
+              "partner_aa": "K",
+              "sep": 102,
+              "dist_A": 5.46,
+              "attn": 0.2503
+            },
+            {
+              "partner_pos1": 244,
+              "partner_aa": "G",
+              "sep": 13,
+              "dist_A": 5.2,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 243,
+              "partner_aa": "N",
+              "sep": 12,
+              "dist_A": 7.1,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "A21V",
+          "pos1": 21,
+          "label": 1,
+          "risk_3dvesm": 11.125,
+          "risk_vesm": 12.9776,
+          "rank_3dvesm": 23,
+          "rank_vesm": 25,
+          "plddt": 84.2,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 109,
+              "partner_aa": "H",
+              "sep": 88,
+              "dist_A": 3.84,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 110,
+              "partner_aa": "V",
+              "sep": 89,
+              "dist_A": 5.24,
+              "attn": 0.0001
+            },
+            {
+              "partner_pos1": 159,
+              "partner_aa": "I",
+              "sep": 138,
+              "dist_A": 8.99,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "S368P",
+          "pos1": 368,
+          "label": 0,
+          "risk_3dvesm": -2.2559,
+          "risk_vesm": 5.8144,
+          "rank_3dvesm": 61,
+          "rank_vesm": 63,
+          "plddt": 36.6,
+          "burial_b": 0.0,
+          "top_longrange_contacts": []
+        },
+        {
+          "mutation": "H733Y",
+          "pos1": 733,
+          "label": 0,
+          "risk_3dvesm": -0.02,
+          "risk_vesm": 6.625,
+          "rank_3dvesm": 56,
+          "rank_vesm": 60,
+          "plddt": 91.1,
+          "burial_b": 0.375,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 554,
+              "partner_aa": "K",
+              "sep": 179,
+              "dist_A": 10.03,
+              "attn": 0.1119
+            },
+            {
+              "partner_pos1": 558,
+              "partner_aa": "E",
+              "sep": 175,
+              "dist_A": 10.24,
+              "attn": 0.013
+            },
+            {
+              "partner_pos1": 517,
+              "partner_aa": "G",
+              "sep": 216,
+              "dist_A": 9.79,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "L582P",
+          "pos1": 582,
+          "label": 1,
+          "risk_3dvesm": 12.0,
+          "risk_vesm": 12.5827,
+          "rank_3dvesm": 17,
+          "rank_vesm": 28,
+          "plddt": 94.9,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 616,
+              "partner_aa": "K",
+              "sep": 34,
+              "dist_A": 7.72,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 635,
+              "partner_aa": "N",
+              "sep": 53,
+              "dist_A": 6.61,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 634,
+              "partner_aa": "G",
+              "sep": 52,
+              "dist_A": 5.17,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "A282G",
+          "pos1": 282,
+          "label": 0,
+          "risk_3dvesm": 1.4092,
+          "risk_vesm": 8.2711,
+          "rank_3dvesm": 53,
+          "rank_vesm": 50,
+          "plddt": 89.4,
+          "burial_b": 0.312,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 338,
+              "partner_aa": "N",
+              "sep": 56,
+              "dist_A": 10.72,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 331,
+              "partner_aa": "E",
+              "sep": 49,
+              "dist_A": 8.16,
+              "attn": 0.0
+            },
+            {
+              "partner_pos1": 330,
+              "partner_aa": "I",
+              "sep": 48,
+              "dist_A": 11.13,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "F80I",
+          "pos1": 80,
+          "label": 1,
+          "risk_3dvesm": 13.875,
+          "risk_vesm": 16.0503,
+          "rank_3dvesm": 5,
+          "rank_vesm": 2,
+          "plddt": 84.1,
+          "burial_b": 0.188,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 17,
+              "partner_aa": "N",
+              "sep": 63,
+              "dist_A": 11.61,
+              "attn": 0.375
+            },
+            {
+              "partner_pos1": 101,
+              "partner_aa": "G",
+              "sep": 21,
+              "dist_A": 5.63,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 133,
+              "partner_aa": "G",
+              "sep": 53,
+              "dist_A": 11.65,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "K751R",
+          "pos1": 751,
+          "label": 0,
+          "risk_3dvesm": 3.1484,
+          "risk_vesm": 7.5374,
+          "rank_3dvesm": 48,
+          "rank_vesm": 56,
+          "plddt": 71.6,
+          "burial_b": 0.125,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 545,
+              "partner_aa": "T",
+              "sep": 206,
+              "dist_A": 12.38,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 386,
+              "partner_aa": "T",
+              "sep": 365,
+              "dist_A": 13.6,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "S692P",
+          "pos1": 692,
+          "label": 0,
+          "risk_3dvesm": -3.4805,
+          "risk_vesm": 6.1264,
+          "rank_3dvesm": 64,
+          "rank_vesm": 62,
+          "plddt": 62.3,
+          "burial_b": 0.25,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 713,
+              "partner_aa": "K",
+              "sep": 21,
+              "dist_A": 12.13,
+              "attn": 0.2956
+            },
+            {
+              "partner_pos1": 536,
+              "partner_aa": "P",
+              "sep": 156,
+              "dist_A": 9.53,
+              "attn": 0.0
+            },
+            {
+              "partner_pos1": 711,
+              "partner_aa": "S",
+              "sep": 19,
+              "dist_A": 10.31,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "K311E",
+          "pos1": 311,
+          "label": 1,
+          "risk_3dvesm": 12.2266,
+          "risk_vesm": 15.4562,
+          "rank_3dvesm": 15,
+          "rank_vesm": 7,
+          "plddt": 75.2,
+          "burial_b": 0.75,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 98,
+              "partner_aa": "G",
+              "sep": 213,
+              "dist_A": 8.06,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 34,
+              "partner_aa": "E",
+              "sep": 277,
+              "dist_A": 8.2,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 97,
+              "partner_aa": "Y",
+              "sep": 214,
+              "dist_A": 8.5,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "G22A",
+          "pos1": 22,
+          "label": 0,
+          "risk_3dvesm": 10.1172,
+          "risk_vesm": 13.3127,
+          "rank_3dvesm": 29,
+          "rank_vesm": 21,
+          "plddt": 79.8,
+          "burial_b": 0.75,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 109,
+              "partner_aa": "H",
+              "sep": 87,
+              "dist_A": 7.93,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 162,
+              "partner_aa": "R",
+              "sep": 140,
+              "dist_A": 7.43,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 159,
+              "partner_aa": "I",
+              "sep": 137,
+              "dist_A": 7.25,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "N551S",
+          "pos1": 551,
+          "label": 0,
+          "risk_3dvesm": 0.7583,
+          "risk_vesm": 7.8655,
+          "rank_3dvesm": 55,
+          "rank_vesm": 53,
+          "plddt": 94.3,
+          "burial_b": 0.812,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 738,
+              "partner_aa": "G",
+              "sep": 187,
+              "dist_A": 7.22,
+              "attn": 0.2035
+            },
+            {
+              "partner_pos1": 739,
+              "partner_aa": "N",
+              "sep": 188,
+              "dist_A": 4.17,
+              "attn": 0.1572
+            },
+            {
+              "partner_pos1": 737,
+              "partner_aa": "D",
+              "sep": 186,
+              "dist_A": 8.35,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "E578G",
+          "pos1": 578,
+          "label": 0,
+          "risk_3dvesm": 5.8789,
+          "risk_vesm": 9.6834,
+          "rank_3dvesm": 42,
+          "rank_vesm": 40,
+          "plddt": 88.1,
+          "burial_b": 0.125,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 635,
+              "partner_aa": "N",
+              "sep": 57,
+              "dist_A": 8.77,
+              "attn": 0.2538
+            },
+            {
+              "partner_pos1": 638,
+              "partner_aa": "G",
+              "sep": 60,
+              "dist_A": 11.56,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 650,
+              "partner_aa": "L",
+              "sep": 72,
+              "dist_A": 11.82,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "M1L",
+          "pos1": 1,
+          "label": 1,
+          "risk_3dvesm": 8.3516,
+          "risk_vesm": 9.3928,
+          "rank_3dvesm": 38,
+          "rank_vesm": 42,
+          "plddt": 43.2,
+          "burial_b": 0.125,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 575,
+              "partner_aa": "R",
+              "sep": 574,
+              "dist_A": 13.85,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 578,
+              "partner_aa": "E",
+              "sep": 577,
+              "dist_A": 7.72,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 576,
+              "partner_aa": "L",
+              "sep": 575,
+              "dist_A": 12.76,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "N710D",
+          "pos1": 710,
+          "label": 0,
+          "risk_3dvesm": -2.8984,
+          "risk_vesm": 5.5887,
+          "rank_3dvesm": 62,
+          "rank_vesm": 64,
+          "plddt": 63.4,
+          "burial_b": 0.5,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 645,
+              "partner_aa": "N",
+              "sep": 65,
+              "dist_A": 8.38,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 646,
+              "partner_aa": "Y",
+              "sep": 64,
+              "dist_A": 10.31,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 647,
+              "partner_aa": "V",
+              "sep": 63,
+              "dist_A": 9.47,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "M1K",
+          "pos1": 1,
+          "label": 1,
+          "risk_3dvesm": 10.0391,
+          "risk_vesm": 10.5131,
+          "rank_3dvesm": 30,
+          "rank_vesm": 37,
+          "plddt": 43.2,
+          "burial_b": 0.125,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 575,
+              "partner_aa": "R",
+              "sep": 574,
+              "dist_A": 13.85,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 578,
+              "partner_aa": "E",
+              "sep": 577,
+              "dist_A": 7.72,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 576,
+              "partner_aa": "L",
+              "sep": 575,
+              "dist_A": 12.76,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "K618R",
+          "pos1": 618,
+          "label": 0,
+          "risk_3dvesm": 2.0586,
+          "risk_vesm": 7.721,
+          "rank_3dvesm": 51,
+          "rank_vesm": 54,
+          "plddt": 93.5,
+          "burial_b": 0.75,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 666,
+              "partner_aa": "W",
+              "sep": 48,
+              "dist_A": 7.11,
+              "attn": 0.2499
+            },
+            {
+              "partner_pos1": 664,
+              "partner_aa": "V",
+              "sep": 46,
+              "dist_A": 9.15,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 676,
+              "partner_aa": "L",
+              "sep": 58,
+              "dist_A": 9.48,
+              "attn": 0.0001
+            }
+          ]
+        },
+        {
+          "mutation": "G147E",
+          "pos1": 147,
+          "label": 1,
+          "risk_3dvesm": 15.1484,
+          "risk_vesm": 14.9737,
+          "rank_3dvesm": 2,
+          "rank_vesm": 9,
+          "plddt": 96.4,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 118,
+              "partner_aa": "K",
+              "sep": 29,
+              "dist_A": 5.68,
+              "attn": 0.2465
+            },
+            {
+              "partner_pos1": 119,
+              "partner_aa": "T",
+              "sep": 28,
+              "dist_A": 7.85,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 64,
+              "partner_aa": "N",
+              "sep": 83,
+              "dist_A": 5.28,
+              "attn": 0.1045
+            }
+          ]
+        },
+        {
+          "mutation": "P654L",
+          "pos1": 654,
+          "label": 1,
+          "risk_3dvesm": 9.1797,
+          "risk_vesm": 11.0316,
+          "rank_3dvesm": 32,
+          "rank_vesm": 35,
+          "plddt": 93.1,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 592,
+              "partner_aa": "S",
+              "sep": 62,
+              "dist_A": 6.52,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 584,
+              "partner_aa": "D",
+              "sep": 70,
+              "dist_A": 8.51,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 587,
+              "partner_aa": "M",
+              "sep": 67,
+              "dist_A": 8.25,
+              "attn": 0.0156
+            }
+          ]
+        },
+        {
+          "mutation": "L607H",
+          "pos1": 607,
+          "label": 0,
+          "risk_3dvesm": 11.0312,
+          "risk_vesm": 13.1932,
+          "rank_3dvesm": 26,
+          "rank_vesm": 23,
+          "plddt": 91.6,
+          "burial_b": 0.875,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 590,
+              "partner_aa": "L",
+              "sep": 17,
+              "dist_A": 6.16,
+              "attn": 0.0008
+            },
+            {
+              "partner_pos1": 658,
+              "partner_aa": "L",
+              "sep": 51,
+              "dist_A": 8.81,
+              "attn": 0.0
+            },
+            {
+              "partner_pos1": 587,
+              "partner_aa": "M",
+              "sep": 20,
+              "dist_A": 8.9,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "Q701H",
+          "pos1": 701,
+          "label": 1,
+          "risk_3dvesm": -4.2578,
+          "risk_vesm": 4.1106,
+          "rank_3dvesm": 66,
+          "rank_vesm": 68,
+          "plddt": 27.6,
+          "burial_b": 0.0,
+          "top_longrange_contacts": []
+        },
+        {
+          "mutation": "N38S",
+          "pos1": 38,
+          "label": 1,
+          "risk_3dvesm": 11.0469,
+          "risk_vesm": 13.0064,
+          "rank_3dvesm": 25,
+          "rank_vesm": 24,
+          "plddt": 92.2,
+          "burial_b": 0.875,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 97,
+              "partner_aa": "Y",
+              "sep": 59,
+              "dist_A": 7.24,
+              "attn": 0.3746
+            },
+            {
+              "partner_pos1": 98,
+              "partner_aa": "G",
+              "sep": 60,
+              "dist_A": 6.91,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 61,
+              "partner_aa": "I",
+              "sep": 23,
+              "dist_A": 8.67,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "E268G",
+          "pos1": 268,
+          "label": 0,
+          "risk_3dvesm": 8.9844,
+          "risk_vesm": 11.1796,
+          "rank_3dvesm": 34,
+          "rank_vesm": 34,
+          "plddt": 90.0,
+          "burial_b": 0.625,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 312,
+              "partner_aa": "H",
+              "sep": 44,
+              "dist_A": 5.54,
+              "attn": 0.2389
+            },
+            {
+              "partner_pos1": 314,
+              "partner_aa": "V",
+              "sep": 46,
+              "dist_A": 9.65,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 308,
+              "partner_aa": "H",
+              "sep": 40,
+              "dist_A": 9.83,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "M359V",
+          "pos1": 359,
+          "label": 0,
+          "risk_3dvesm": -4.8828,
+          "risk_vesm": 2.5502,
+          "rank_3dvesm": 69,
+          "rank_vesm": 71,
+          "plddt": 36.0,
+          "burial_b": 0.0,
+          "top_longrange_contacts": []
+        },
+        {
+          "mutation": "S556I",
+          "pos1": 556,
+          "label": 1,
+          "risk_3dvesm": 10.8672,
+          "risk_vesm": 12.1536,
+          "rank_3dvesm": 27,
+          "rank_vesm": 30,
+          "plddt": 93.8,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 681,
+              "partner_aa": "A",
+              "sep": 125,
+              "dist_A": 8.41,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 684,
+              "partner_aa": "Y",
+              "sep": 128,
+              "dist_A": 7.32,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 716,
+              "partner_aa": "V",
+              "sep": 160,
+              "dist_A": 8.24,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "Q689R",
+          "pos1": 689,
+          "label": 0,
+          "risk_3dvesm": 2.3594,
+          "risk_vesm": 8.4205,
+          "rank_3dvesm": 50,
+          "rank_vesm": 48,
+          "plddt": 77.2,
+          "burial_b": 0.5,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 652,
+              "partner_aa": "G",
+              "sep": 37,
+              "dist_A": 8.21,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 553,
+              "partner_aa": "T",
+              "sep": 136,
+              "dist_A": 9.81,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 649,
+              "partner_aa": "P",
+              "sep": 40,
+              "dist_A": 8.65,
+              "attn": 0.1249
+            }
+          ]
+        },
+        {
+          "mutation": "D41N",
+          "pos1": 41,
+          "label": 1,
+          "risk_3dvesm": 11.9062,
+          "risk_vesm": 13.6672,
+          "rank_3dvesm": 20,
+          "rank_vesm": 17,
+          "plddt": 90.4,
+          "burial_b": 0.438,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 66,
+              "partner_aa": "T",
+              "sep": 25,
+              "dist_A": 9.15,
+              "attn": 0.25
+            },
+            {
+              "partner_pos1": 95,
+              "partner_aa": "S",
+              "sep": 54,
+              "dist_A": 9.48,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 98,
+              "partner_aa": "G",
+              "sep": 57,
+              "dist_A": 6.02,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "V384D",
+          "pos1": 384,
+          "label": 0,
+          "risk_3dvesm": 8.8438,
+          "risk_vesm": 15.0749,
+          "rank_3dvesm": 35,
+          "rank_vesm": 8,
+          "plddt": 54.3,
+          "burial_b": 0.0,
+          "top_longrange_contacts": []
+        },
+        {
+          "mutation": "I219L",
+          "pos1": 219,
+          "label": 0,
+          "risk_3dvesm": 0.8735,
+          "risk_vesm": 7.9488,
+          "rank_3dvesm": 54,
+          "rank_vesm": 52,
+          "plddt": 93.1,
+          "burial_b": 1.0,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 182,
+              "partner_aa": "R",
+              "sep": 37,
+              "dist_A": 8.24,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 178,
+              "partner_aa": "E",
+              "sep": 41,
+              "dist_A": 9.17,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 181,
+              "partner_aa": "G",
+              "sep": 38,
+              "dist_A": 4.78,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "R226L",
+          "pos1": 226,
+          "label": 1,
+          "risk_3dvesm": 8.9922,
+          "risk_vesm": 11.643,
+          "rank_3dvesm": 33,
+          "rank_vesm": 31,
+          "plddt": 90.8,
+          "burial_b": 0.5,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 251,
+              "partner_aa": "Y",
+              "sep": 25,
+              "dist_A": 8.03,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 213,
+              "partner_aa": "V",
+              "sep": 13,
+              "dist_A": 9.99,
+              "attn": 0.0
+            },
+            {
+              "partner_pos1": 248,
+              "partner_aa": "N",
+              "sep": 22,
+              "dist_A": 9.16,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "K84N",
+          "pos1": 84,
+          "label": 1,
+          "risk_3dvesm": 11.75,
+          "risk_vesm": 13.4428,
+          "rank_3dvesm": 21,
+          "rank_vesm": 19,
+          "plddt": 80.9,
+          "burial_b": 0.188,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 96,
+              "partner_aa": "T",
+              "sep": 12,
+              "dist_A": 4.45,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 101,
+              "partner_aa": "G",
+              "sep": 17,
+              "dist_A": 7.77,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 100,
+              "partner_aa": "R",
+              "sep": 16,
+              "dist_A": 9.11,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "G101D",
+          "pos1": 101,
+          "label": 1,
+          "risk_3dvesm": 13.0078,
+          "risk_vesm": 15.6802,
+          "rank_3dvesm": 10,
+          "rank_vesm": 5,
+          "plddt": 77.4,
+          "burial_b": 0.75,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 78,
+              "partner_aa": "E",
+              "sep": 23,
+              "dist_A": 8.85,
+              "attn": 0.2847
+            },
+            {
+              "partner_pos1": 81,
+              "partner_aa": "T",
+              "sep": 20,
+              "dist_A": 5.74,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 80,
+              "partner_aa": "F",
+              "sep": 21,
+              "dist_A": 5.63,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "R265P",
+          "pos1": 265,
+          "label": 1,
+          "risk_3dvesm": 15.7578,
+          "risk_vesm": 16.4353,
+          "rank_3dvesm": 1,
+          "rank_vesm": 1,
+          "plddt": 88.1,
+          "burial_b": 0.75,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 97,
+              "partner_aa": "Y",
+              "sep": 168,
+              "dist_A": 6.5,
+              "attn": 0.1251
+            },
+            {
+              "partner_pos1": 312,
+              "partner_aa": "H",
+              "sep": 47,
+              "dist_A": 8.87,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 37,
+              "partner_aa": "E",
+              "sep": 228,
+              "dist_A": 7.97,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "H718P",
+          "pos1": 718,
+          "label": 1,
+          "risk_3dvesm": 11.0938,
+          "risk_vesm": 12.5448,
+          "rank_3dvesm": 24,
+          "rank_vesm": 29,
+          "plddt": 90.5,
+          "burial_b": 0.375,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 645,
+              "partner_aa": "N",
+              "sep": 73,
+              "dist_A": 8.71,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 530,
+              "partner_aa": "F",
+              "sep": 188,
+              "dist_A": 8.86,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 643,
+              "partner_aa": "I",
+              "sep": 75,
+              "dist_A": 11.13,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "R325Q",
+          "pos1": 325,
+          "label": 0,
+          "risk_3dvesm": -0.9297,
+          "risk_vesm": 7.6305,
+          "rank_3dvesm": 57,
+          "rank_vesm": 55,
+          "plddt": 91.6,
+          "burial_b": 0.688,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 237,
+              "partner_aa": "T",
+              "sep": 88,
+              "dist_A": 9.63,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 233,
+              "partner_aa": "C",
+              "sep": 92,
+              "dist_A": 7.02,
+              "attn": 0.0
+            },
+            {
+              "partner_pos1": 240,
+              "partner_aa": "F",
+              "sep": 85,
+              "dist_A": 7.98,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "R423G",
+          "pos1": 423,
+          "label": 0,
+          "risk_3dvesm": -8.7344,
+          "risk_vesm": 2.1412,
+          "rank_3dvesm": 72,
+          "rank_vesm": 72,
+          "plddt": 34.2,
+          "burial_b": 0.0,
+          "top_longrange_contacts": []
+        },
+        {
+          "mutation": "M1V",
+          "pos1": 1,
+          "label": 1,
+          "risk_3dvesm": 9.3984,
+          "risk_vesm": 9.6193,
+          "rank_3dvesm": 31,
+          "rank_vesm": 41,
+          "plddt": 43.2,
+          "burial_b": 0.125,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 575,
+              "partner_aa": "R",
+              "sep": 574,
+              "dist_A": 13.85,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 578,
+              "partner_aa": "E",
+              "sep": 577,
+              "dist_A": 7.72,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 576,
+              "partner_aa": "L",
+              "sep": 575,
+              "dist_A": 12.76,
+              "attn": 0.125
+            }
+          ]
+        },
+        {
+          "mutation": "H718Y",
+          "pos1": 718,
+          "label": 0,
+          "risk_3dvesm": 3.3418,
+          "risk_vesm": 8.0116,
+          "rank_3dvesm": 47,
+          "rank_vesm": 51,
+          "plddt": 90.5,
+          "burial_b": 0.375,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 645,
+              "partner_aa": "N",
+              "sep": 73,
+              "dist_A": 8.71,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 530,
+              "partner_aa": "F",
+              "sep": 188,
+              "dist_A": 8.86,
+              "attn": 0.125
+            },
+            {
+              "partner_pos1": 643,
+              "partner_aa": "I",
+              "sep": 75,
+              "dist_A": 11.13,
+              "attn": 0.0
+            }
+          ]
+        },
+        {
+          "mutation": "V326A",
+          "pos1": 326,
+          "label": 0,
+          "risk_3dvesm": 2.7734,
+          "risk_vesm": 9.0446,
+          "rank_3dvesm": 49,
+          "rank_vesm": 44,
+          "plddt": 92.8,
+          "burial_b": 0.938,
+          "top_longrange_contacts": [
+            {
+              "partner_pos1": 296,
+              "partner_aa": "L",
+              "sep": 30,
+              "dist_A": 8.03,
+              "attn": 0.1237
+            },
+            {
+              "partner_pos1": 272,
+              "partner_aa": "L",
+              "sep": 54,
+              "dist_A": 6.96,
+              "attn": 0.001
+            },
+            {
+              "partner_pos1": 294,
+              "partner_aa": "L",
+              "sep": 32,
+              "dist_A": 7.59,
+              "attn": 0.0003
+            }
+          ]
+        },
+        {
+          "mutation": "E600G",
+          "pos1": 600,
+          "label": 0,
+          "risk_3dvesm": 3.8086,
+          "risk_vesm": 9.0071,
+          "rank_3dvesm": 46,
+          "rank_vesm": 45,
+          "plddt": 82.2,
+          "burial_b": 0.0,
+          "top_longrange_contacts": []
+        }
+      ]
+    }
+  ]
+}

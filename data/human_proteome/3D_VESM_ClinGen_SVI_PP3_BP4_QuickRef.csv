@@ -1,0 +1,15 @@
+model,clingen_svi_class,acmg_direction,oddspath_lr_criterion,risk_score_min,risk_score_max,pathogenicity_prob_min,pathogenicity_prob_max,bcv_tier_precision_or_npv,clinvar_cumulative_tail_yield_pct,human_proteome_variant_count,human_proteome_variant_pct
+3D_VESM_3B,BP4_Strong,Benign,LR- >= 18.7 (LR <= 0.0535),-inf,-5.5195,0.0,0.0136,0.9608,23.94,13764868,6.31
+3D_VESM_3B,BP4_Moderate,Benign,4.33 <= LR- < 18.7 (0.0535 < LR <= 0.2309),-5.5195,-0.7783,0.0136,0.0722,0.8997,70.97,58585275,26.84
+3D_VESM_3B,BP4_Supporting,Benign,2.08 <= LR- < 4.33 (0.2309 < LR <= 0.4808),-0.7783,0.793,0.0722,0.1214,0.7487,80.19,20494721,9.39
+3D_VESM_3B,Indeterminate_VUS,Indeterminate,0.4808 < LR < 2.08,0.793,4.5742,0.1214,0.3547,0.4725,12.19,44261069,20.28
+3D_VESM_3B,PP3_Supporting,Pathogenic,2.08 <= LR+ < 4.33,4.5742,6.2461,0.3547,0.5031,0.7371,81.42,16498984,7.56
+3D_VESM_3B,PP3_Moderate,Pathogenic,4.33 <= LR+ < 18.7,6.2461,8.9062,0.5031,0.7279,0.8946,72.7,22278517,10.21
+3D_VESM_3B,PP3_Strong,Pathogenic,LR+ >= 18.7,8.9062,+inf,0.7279,1.0,0.9767,52.57,42355335,19.41
+3D_VESM_35M,BP4_Strong,Benign,LR- >= 18.7 (LR <= 0.0535),-inf,-4.8906,0.0,0.011,0.9569,19.74,11614038,5.32
+3D_VESM_35M,BP4_Moderate,Benign,4.33 <= LR- < 18.7 (0.0535 < LR <= 0.2309),-4.8906,-0.2413,0.011,0.0635,0.9021,67.83,57309753,26.26
+3D_VESM_35M,BP4_Supporting,Benign,2.08 <= LR- < 4.33 (0.2309 < LR <= 0.4808),-0.2413,1.748,0.0635,0.1281,0.7591,80.49,27586666,12.64
+3D_VESM_35M,Indeterminate_VUS,Indeterminate,0.4808 < LR < 2.08,1.748,5.3867,0.1281,0.3767,0.4889,12.71,44549179,20.41
+3D_VESM_35M,PP3_Supporting,Pathogenic,2.08 <= LR+ < 4.33,5.3867,7.043,0.3767,0.535,0.7498,79.66,16797288,7.7
+3D_VESM_35M,PP3_Moderate,Pathogenic,4.33 <= LR+ < 18.7,7.043,9.2969,0.535,0.7343,0.8979,69.93,19581264,8.97
+3D_VESM_35M,PP3_Strong,Pathogenic,LR+ >= 18.7,9.2969,+inf,0.7343,1.0,0.9765,49.67,40800581,18.7

@@ -1,0 +1,4243 @@
+{
+  "acmg_and_twilight": {
+    "acmg_oddspath": {
+      "BalancedClinVar": {
+        "ESM2_35M": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 30.92325615261395,
+          "pp3_mod_plus_pct": 54.113877967088975,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 0.0,
+          "total_strong_yield_pct": 15.461628076306974,
+          "actionable_mod_plus_pct": 27.056938983544487,
+          "actionable_sup_plus_pct": 66.92150866462792,
+          "unresolved_vus_gray_zone_pct": 72.94306101645552
+        },
+        "ESM2_150M": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 47.131207222950344,
+          "pp3_mod_plus_pct": 71.35575942915392,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 0.0,
+          "total_strong_yield_pct": 23.565603611475172,
+          "actionable_mod_plus_pct": 35.67787971457696,
+          "actionable_sup_plus_pct": 88.74326489005388,
+          "unresolved_vus_gray_zone_pct": 64.32212028542304
+        },
+        "ESM2_650M": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 42.11446046308432,
+          "pp3_mod_plus_pct": 81.65865734673075,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 81.884374544925,
+          "total_strong_yield_pct": 21.05723023154216,
+          "actionable_mod_plus_pct": 81.77151594582787,
+          "actionable_sup_plus_pct": 93.057375855541,
+          "unresolved_vus_gray_zone_pct": 18.22848405417212
+        },
+        "ESM2_3B": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 26.758409785932724,
+          "pp3_mod_plus_pct": 80.58832095529344,
+          "bp4_strong_pct": 0.5533711955730304,
+          "bp4_mod_plus_pct": 80.50822775593419,
+          "total_strong_yield_pct": 13.655890490752878,
+          "actionable_mod_plus_pct": 80.5482743556138,
+          "actionable_sup_plus_pct": 93.54885685160914,
+          "unresolved_vus_gray_zone_pct": 19.451725644386197
+        },
+        "ESM1b_650M": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 41.175185670598516,
+          "pp3_mod_plus_pct": 85.07354011941169,
+          "bp4_strong_pct": 2.1916411824668707,
+          "bp4_mod_plus_pct": 85.64147371486821,
+          "total_strong_yield_pct": 21.683413426532695,
+          "actionable_mod_plus_pct": 85.35750691713994,
+          "actionable_sup_plus_pct": 94.85947284112422,
+          "unresolved_vus_gray_zone_pct": 14.642493082860053
+        },
+        "ESM1v": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 41.051405271588756,
+          "pp3_mod_plus_pct": 74.85801660113587,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 19.215086646279307,
+          "total_strong_yield_pct": 20.525702635794378,
+          "actionable_mod_plus_pct": 47.03655162370758,
+          "actionable_sup_plus_pct": 89.93010048055919,
+          "unresolved_vus_gray_zone_pct": 52.96344837629241
+        },
+        "ESM1v_Ens5": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 48.37629241298966,
+          "pp3_mod_plus_pct": 77.20256298237949,
+          "bp4_strong_pct": 0.9465559924275521,
+          "bp4_mod_plus_pct": 40.29416047764672,
+          "total_strong_yield_pct": 24.661424202708606,
+          "actionable_mod_plus_pct": 58.74836173001311,
+          "actionable_sup_plus_pct": 91.20066987039465,
+          "unresolved_vus_gray_zone_pct": 41.25163826998689
+        },
+        "ESMC_300M": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 52.53385757972914,
+          "pp3_mod_plus_pct": 81.5785641473715,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 82.10281054317751,
+          "total_strong_yield_pct": 26.26692878986457,
+          "actionable_mod_plus_pct": 81.8406873452745,
+          "actionable_sup_plus_pct": 93.29401485364788,
+          "unresolved_vus_gray_zone_pct": 18.1593126547255
+        },
+        "ESMC_600M": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 56.94626474442989,
+          "pp3_mod_plus_pct": 84.03960972768311,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 86.26765690985874,
+          "total_strong_yield_pct": 28.473132372214945,
+          "actionable_mod_plus_pct": 85.15363331877094,
+          "actionable_sup_plus_pct": 94.22236784622106,
+          "unresolved_vus_gray_zone_pct": 14.846366681229062
+        },
+        "ESM3_1.4B": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 51.63826998689384,
+          "pp3_mod_plus_pct": 73.01587301587301,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 38.60492209116062,
+          "total_strong_yield_pct": 25.81913499344692,
+          "actionable_mod_plus_pct": 55.81039755351682,
+          "actionable_sup_plus_pct": 90.18130187854958,
+          "unresolved_vus_gray_zone_pct": 44.18960244648318
+        },
+        "DPLM2_650M": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 17.729721858162225,
+          "pp3_mod_plus_pct": 60.44852191641182,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 0.7135575942915392,
+          "total_strong_yield_pct": 8.864860929081113,
+          "actionable_mod_plus_pct": 30.58103975535168,
+          "actionable_sup_plus_pct": 83.0457259356342,
+          "unresolved_vus_gray_zone_pct": 69.41896024464832
+        },
+        "ProSST_2048": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 45.63856123489151,
+          "pp3_mod_plus_pct": 68.15203145478375,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 0.0,
+          "total_strong_yield_pct": 22.819280617445756,
+          "actionable_mod_plus_pct": 34.07601572739188,
+          "actionable_sup_plus_pct": 87.66200669870395,
+          "unresolved_vus_gray_zone_pct": 65.92398427260812
+        },
+        "SaProt_650M": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 56.42201834862385,
+          "pp3_mod_plus_pct": 81.51303334789574,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 82.7071501383428,
+          "total_strong_yield_pct": 28.211009174311926,
+          "actionable_mod_plus_pct": 82.11009174311926,
+          "actionable_sup_plus_pct": 92.67147225862821,
+          "unresolved_vus_gray_zone_pct": 17.889908256880737
+        },
+        "SaProt_1.3B": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 60.12086791903306,
+          "pp3_mod_plus_pct": 81.94990534440075,
+          "bp4_strong_pct": 1.1140235910878113,
+          "bp4_mod_plus_pct": 83.82117372943061,
+          "total_strong_yield_pct": 30.617445755060434,
+          "actionable_mod_plus_pct": 82.88553953691569,
+          "actionable_sup_plus_pct": 92.87170525702636,
+          "unresolved_vus_gray_zone_pct": 17.114460463084313
+        },
+        "VespaG": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 58.99228192806174,
+          "pp3_mod_plus_pct": 83.25324013397409,
+          "bp4_strong_pct": 17.212756662297945,
+          "bp4_mod_plus_pct": 84.15610892675113,
+          "total_strong_yield_pct": 38.102519295179846,
+          "actionable_mod_plus_pct": 83.7046745303626,
+          "actionable_sup_plus_pct": 95.89340323285278,
+          "unresolved_vus_gray_zone_pct": 16.2953254696374
+        },
+        "VESM3_1.4B": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 62.807630697538954,
+          "pp3_mod_plus_pct": 87.38168050094656,
+          "bp4_strong_pct": 9.676714722586283,
+          "bp4_mod_plus_pct": 89.21654288626766,
+          "total_strong_yield_pct": 36.24217271006262,
+          "actionable_mod_plus_pct": 88.2991116936071,
+          "actionable_sup_plus_pct": 96.72346002621232,
+          "unresolved_vus_gray_zone_pct": 11.700888306392898
+        },
+        "VESM_35M": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 60.761613513907086,
+          "pp3_mod_plus_pct": 88.10980049512159,
+          "bp4_strong_pct": 18.283093053735257,
+          "bp4_mod_plus_pct": 89.52963448376292,
+          "total_strong_yield_pct": 39.52235328382117,
+          "actionable_mod_plus_pct": 88.81971748944227,
+          "actionable_sup_plus_pct": 96.7853502257172,
+          "unresolved_vus_gray_zone_pct": 11.180282510557738
+        },
+        "VESM_150M": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 63.86340468909276,
+          "pp3_mod_plus_pct": 89.79175768166594,
+          "bp4_strong_pct": 23.168778214649773,
+          "bp4_mod_plus_pct": 91.40090286879278,
+          "total_strong_yield_pct": 43.51609145187127,
+          "actionable_mod_plus_pct": 90.59633027522935,
+          "actionable_sup_plus_pct": 97.08023882335809,
+          "unresolved_vus_gray_zone_pct": 9.403669724770648
+        },
+        "VESM_650M": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 64.87549148099608,
+          "pp3_mod_plus_pct": 90.02475607980195,
+          "bp4_strong_pct": 26.55453618756371,
+          "bp4_mod_plus_pct": 91.72855686617154,
+          "total_strong_yield_pct": 45.71501383427989,
+          "actionable_mod_plus_pct": 90.87665647298675,
+          "actionable_sup_plus_pct": 97.18945682248435,
+          "unresolved_vus_gray_zone_pct": 9.123343527013251
+        },
+        "VESM_3B": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 65.26867627785059,
+          "pp3_mod_plus_pct": 90.71647007426824,
+          "bp4_strong_pct": 28.134556574923547,
+          "bp4_mod_plus_pct": 92.04164846366682,
+          "total_strong_yield_pct": 46.70161642638707,
+          "actionable_mod_plus_pct": 91.37905926896752,
+          "actionable_sup_plus_pct": 97.34236202126111,
+          "unresolved_vus_gray_zone_pct": 8.620940731032478
+        },
+        "AlphaMissense": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 62.80034949759721,
+          "pp3_mod_plus_pct": 91.48827726809378,
+          "bp4_strong_pct": 57.59429153924567,
+          "bp4_mod_plus_pct": 92.15814766273482,
+          "total_strong_yield_pct": 60.197320518421435,
+          "actionable_mod_plus_pct": 91.8232124654143,
+          "actionable_sup_plus_pct": 97.70278141837775,
+          "unresolved_vus_gray_zone_pct": 8.176787534585694
+        },
+        "3D_VESM_35M": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 69.8776758409786,
+          "pp3_mod_plus_pct": 90.31600407747197,
+          "bp4_strong_pct": 34.89151012086792,
+          "bp4_mod_plus_pct": 93.14839085481287,
+          "total_strong_yield_pct": 52.38459298092326,
+          "actionable_mod_plus_pct": 91.73219746614242,
+          "actionable_sup_plus_pct": 97.37512742099898,
+          "unresolved_vus_gray_zone_pct": 8.267802533857582
+        },
+        "3D_VESM_150M": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 71.13004223095967,
+          "pp3_mod_plus_pct": 90.43978447648172,
+          "bp4_strong_pct": 35.99825251201398,
+          "bp4_mod_plus_pct": 93.35226445318189,
+          "total_strong_yield_pct": 53.564147371486825,
+          "actionable_mod_plus_pct": 91.89602446483181,
+          "actionable_sup_plus_pct": 97.30959662152323,
+          "unresolved_vus_gray_zone_pct": 8.103975535168196
+        },
+        "3D_VESM_650M": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 71.39944662880443,
+          "pp3_mod_plus_pct": 90.92034367263724,
+          "bp4_strong_pct": 35.539536915683705,
+          "bp4_mod_plus_pct": 93.70176205038591,
+          "total_strong_yield_pct": 53.46949177224407,
+          "actionable_mod_plus_pct": 92.31105286151158,
+          "actionable_sup_plus_pct": 97.4734236202126,
+          "unresolved_vus_gray_zone_pct": 7.688947138488422
+        },
+        "3D_VESM_3B": {
+          "n_eval": 27468,
+          "pp3_strong_pct": 71.7707878258337,
+          "pp3_mod_plus_pct": 91.34993446920052,
+          "bp4_strong_pct": 37.46177370030581,
+          "bp4_mod_plus_pct": 93.78913644968691,
+          "total_strong_yield_pct": 54.61628076306976,
+          "actionable_mod_plus_pct": 92.56953545944371,
+          "actionable_sup_plus_pct": 97.56807921945536,
+          "unresolved_vus_gray_zone_pct": 7.430464540556281
+        }
+      },
+      "ClinVar_All": {
+        "ESM2_35M": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 28.3625,
+          "pp3_mod_plus_pct": 52.29375,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 0.0,
+          "total_strong_yield_pct": 14.469048416152534,
+          "actionable_mod_plus_pct": 26.677507293509972,
+          "actionable_sup_plus_pct": 57.055175602212756,
+          "unresolved_vus_gray_zone_pct": 73.32249270649002
+        },
+        "ESM2_150M": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 43.465625,
+          "pp3_mod_plus_pct": 70.61874999999999,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 0.1887590718260813,
+          "total_strong_yield_pct": 22.173864524048657,
+          "actionable_mod_plus_pct": 36.11841790616481,
+          "actionable_sup_plus_pct": 88.15502096385927,
+          "unresolved_vus_gray_zone_pct": 63.881582093835185
+        },
+        "ESM2_650M": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 40.081250000000004,
+          "pp3_mod_plus_pct": 80.790625,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 80.68148533862727,
+          "total_strong_yield_pct": 20.44733527826933,
+          "actionable_mod_plus_pct": 80.73716262534475,
+          "actionable_sup_plus_pct": 93.22460822293431,
+          "unresolved_vus_gray_zone_pct": 19.262837374655252
+        },
+        "ESM2_3B": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 25.996875000000003,
+          "pp3_mod_plus_pct": 79.021875,
+          "bp4_strong_pct": 1.0609561623328019,
+          "bp4_mod_plus_pct": 78.47170241155986,
+          "total_strong_yield_pct": 13.781943979466577,
+          "actionable_mod_plus_pct": 78.75237138712198,
+          "actionable_sup_plus_pct": 93.34257975034674,
+          "unresolved_vus_gray_zone_pct": 21.24762861287802
+        },
+        "ESM1b_650M": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 45.050000000000004,
+          "pp3_mod_plus_pct": 87.990625,
+          "bp4_strong_pct": 6.219285969993817,
+          "bp4_mod_plus_pct": 87.77622286588343,
+          "total_strong_yield_pct": 26.02866389274156,
+          "actionable_mod_plus_pct": 87.88559950260654,
+          "actionable_sup_plus_pct": 95.98577964831732,
+          "unresolved_vus_gray_zone_pct": 12.114400497393463
+        },
+        "ESM1v": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 50.849999999999994,
+          "pp3_mod_plus_pct": 83.89999999999999,
+          "bp4_strong_pct": 0.41657174471962766,
+          "bp4_mod_plus_pct": 85.5631854720604,
+          "total_strong_yield_pct": 26.145041210324106,
+          "actionable_mod_plus_pct": 84.71471615093978,
+          "actionable_sup_plus_pct": 93.82721953863567,
+          "unresolved_vus_gray_zone_pct": 15.285283849060216
+        },
+        "ESM1v_Ens5": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 57.640625,
+          "pp3_mod_plus_pct": 86.228125,
+          "bp4_strong_pct": 2.6556448725876267,
+          "bp4_mod_plus_pct": 88.37504474891789,
+          "total_strong_yield_pct": 30.706075533661743,
+          "actionable_mod_plus_pct": 87.27979976724536,
+          "actionable_sup_plus_pct": 95.13447159915188,
+          "unresolved_vus_gray_zone_pct": 12.72020023275463
+        },
+        "ESMC_300M": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 57.6125,
+          "pp3_mod_plus_pct": 86.271875,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 89.0389559670648,
+          "total_strong_yield_pct": 29.390852423996044,
+          "actionable_mod_plus_pct": 87.62733751016309,
+          "actionable_sup_plus_pct": 95.25563154622412,
+          "unresolved_vus_gray_zone_pct": 12.372662489836916
+        },
+        "ESMC_600M": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 59.75625,
+          "pp3_mod_plus_pct": 87.853125,
+          "bp4_strong_pct": 0.23432160640479058,
+          "bp4_mod_plus_pct": 90.03156832752953,
+          "total_strong_yield_pct": 30.599263475058585,
+          "actionable_mod_plus_pct": 88.9202416822102,
+          "actionable_sup_plus_pct": 95.87259075039456,
+          "unresolved_vus_gray_zone_pct": 11.07975831778979
+        },
+        "ESM3_1.4B": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 55.159375,
+          "pp3_mod_plus_pct": 77.390625,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 66.62869788785108,
+          "total_strong_yield_pct": 28.139397707526264,
+          "actionable_mod_plus_pct": 72.11886428491718,
+          "actionable_sup_plus_pct": 92.38764806223794,
+          "unresolved_vus_gray_zone_pct": 27.881135715082817
+        },
+        "DPLM2_650M": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 24.837500000000002,
+          "pp3_mod_plus_pct": 65.803125,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 0.0,
+          "total_strong_yield_pct": 12.670779728027803,
+          "actionable_mod_plus_pct": 33.56927638815821,
+          "actionable_sup_plus_pct": 86.58472428140992,
+          "unresolved_vus_gray_zone_pct": 66.43072361184178
+        },
+        "ProSST_2048": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 43.35625,
+          "pp3_mod_plus_pct": 68.39375,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 0.0,
+          "total_strong_yield_pct": 22.11806718000223,
+          "actionable_mod_plus_pct": 34.890876337143496,
+          "actionable_sup_plus_pct": 87.49661230411147,
+          "unresolved_vus_gray_zone_pct": 65.1091236628565
+        },
+        "SaProt_650M": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 64.4125,
+          "pp3_mod_plus_pct": 89.575,
+          "bp4_strong_pct": 0.7778175545936798,
+          "bp4_mod_plus_pct": 91.87685097796727,
+          "total_strong_yield_pct": 33.240869163199264,
+          "actionable_mod_plus_pct": 90.70256827203596,
+          "actionable_sup_plus_pct": 96.49752100371451,
+          "unresolved_vus_gray_zone_pct": 9.297431727964033
+        },
+        "SaProt_1.3B": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 67.353125,
+          "pp3_mod_plus_pct": 89.615625,
+          "bp4_strong_pct": 0.32544667556220913,
+          "bp4_mod_plus_pct": 92.61236046473785,
+          "total_strong_yield_pct": 34.519425446777305,
+          "actionable_mod_plus_pct": 91.08358442138154,
+          "actionable_sup_plus_pct": 96.5772314952094,
+          "unresolved_vus_gray_zone_pct": 8.916415578618453
+        },
+        "VespaG": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 48.40625,
+          "pp3_mod_plus_pct": 79.190625,
+          "bp4_strong_pct": 7.195625996680444,
+          "bp4_mod_plus_pct": 77.78826439287923,
+          "total_strong_yield_pct": 28.219108199021154,
+          "actionable_mod_plus_pct": 78.50367465365792,
+          "actionable_sup_plus_pct": 94.11577151784718,
+          "unresolved_vus_gray_zone_pct": 21.496325346342083
+        },
+        "VESM3_1.4B": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 63.559374999999996,
+          "pp3_mod_plus_pct": 89.271875,
+          "bp4_strong_pct": 48.57617079441533,
+          "bp4_mod_plus_pct": 90.63689914407524,
+          "total_strong_yield_pct": 56.21980965134631,
+          "actionable_mod_plus_pct": 89.94053597334482,
+          "actionable_sup_plus_pct": 97.46361216063258,
+          "unresolved_vus_gray_zone_pct": 10.059464026655185
+        },
+        "VESM_35M": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 61.771875,
+          "pp3_mod_plus_pct": 89.73124999999999,
+          "bp4_strong_pct": 53.29514759006737,
+          "bp4_mod_plus_pct": 90.26914440068995,
+          "total_strong_yield_pct": 57.619525881996594,
+          "actionable_mod_plus_pct": 89.99473910756134,
+          "actionable_sup_plus_pct": 97.64854050090072,
+          "unresolved_vus_gray_zone_pct": 10.005260892438661
+        },
+        "VESM_150M": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 64.9,
+          "pp3_mod_plus_pct": 91.3375,
+          "bp4_strong_pct": 56.91411462231913,
+          "bp4_mod_plus_pct": 91.96472158036906,
+          "total_strong_yield_pct": 60.98809125257066,
+          "actionable_mod_plus_pct": 91.64474628150558,
+          "actionable_sup_plus_pct": 97.83984568048847,
+          "unresolved_vus_gray_zone_pct": 8.355253718494426
+        },
+        "VESM_650M": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 65.25625000000001,
+          "pp3_mod_plus_pct": 91.484375,
+          "bp4_strong_pct": 57.7635304455365,
+          "bp4_mod_plus_pct": 92.2673869886419,
+          "total_strong_yield_pct": 61.58591993878234,
+          "actionable_mod_plus_pct": 91.86793565769126,
+          "actionable_sup_plus_pct": 97.92115038181325,
+          "unresolved_vus_gray_zone_pct": 8.13206434230873
+        },
+        "VESM_3B": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 65.79374999999999,
+          "pp3_mod_plus_pct": 92.0,
+          "bp4_strong_pct": 60.77716666124255,
+          "bp4_mod_plus_pct": 92.25436912161942,
+          "total_strong_yield_pct": 63.33636233201014,
+          "actionable_mod_plus_pct": 92.12460344030481,
+          "actionable_sup_plus_pct": 98.0327450699061,
+          "unresolved_vus_gray_zone_pct": 7.875396559695192
+        },
+        "3D_VESM_35M": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 71.075,
+          "pp3_mod_plus_pct": 92.765625,
+          "bp4_strong_pct": 59.98958570638201,
+          "bp4_mod_plus_pct": 94.03781690370033,
+          "total_strong_yield_pct": 65.64477816570216,
+          "actionable_mod_plus_pct": 93.38881183541378,
+          "actionable_sup_plus_pct": 98.04549874854528,
+          "unresolved_vus_gray_zone_pct": 6.611188164586224
+        },
+        "3D_VESM_150M": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 71.946875,
+          "pp3_mod_plus_pct": 93.01875,
+          "bp4_strong_pct": 59.807335568067174,
+          "bp4_mod_plus_pct": 94.48042438246493,
+          "total_strong_yield_pct": 66.00028695776939,
+          "actionable_mod_plus_pct": 93.7347553685016,
+          "actionable_sup_plus_pct": 98.05506400752468,
+          "unresolved_vus_gray_zone_pct": 6.265244631498401
+        },
+        "3D_VESM_650M": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 72.75,
+          "pp3_mod_plus_pct": 93.375,
+          "bp4_strong_pct": 63.05854785693364,
+          "bp4_mod_plus_pct": 94.49344224948743,
+          "total_strong_yield_pct": 68.00261450412103,
+          "actionable_mod_plus_pct": 93.92287212842955,
+          "actionable_sup_plus_pct": 98.27347075422067,
+          "unresolved_vus_gray_zone_pct": 6.077127871570454
+        },
+        "3D_VESM_3B": {
+          "n_eval": 62727,
+          "pp3_strong_pct": 72.80312500000001,
+          "pp3_mod_plus_pct": 93.44375000000001,
+          "bp4_strong_pct": 65.00146451004002,
+          "bp4_mod_plus_pct": 94.56178605135548,
+          "total_strong_yield_pct": 68.98145933967828,
+          "actionable_mod_plus_pct": 93.99142315111516,
+          "actionable_sup_plus_pct": 98.2559344460918,
+          "unresolved_vus_gray_zone_pct": 6.00857684888485
+        }
+      },
+      "ClinVar_AM_Matched": {
+        "ESM2_35M": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 28.779840848806366,
+          "pp3_mod_plus_pct": 52.46612660405764,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 0.0,
+          "total_strong_yield_pct": 14.83938934683769,
+          "actionable_mod_plus_pct": 27.052452593058074,
+          "actionable_sup_plus_pct": 61.27046907921488,
+          "unresolved_vus_gray_zone_pct": 72.94754740694192
+        },
+        "ESM2_150M": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 43.88845078500251,
+          "pp3_mod_plus_pct": 70.71116209047244,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 0.2251221001221001,
+          "total_strong_yield_pct": 22.62965290355968,
+          "actionable_mod_plus_pct": 36.568957232099955,
+          "actionable_sup_plus_pct": 88.20278712157616,
+          "unresolved_vus_gray_zone_pct": 63.431042767900045
+        },
+        "ESM2_650M": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 40.436590436590436,
+          "pp3_mod_plus_pct": 81.32841063875547,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 81.32249694749694,
+          "total_strong_yield_pct": 20.849813329390457,
+          "actionable_mod_plus_pct": 81.3255461501497,
+          "actionable_sup_plus_pct": 93.41108195024582,
+          "unresolved_vus_gray_zone_pct": 18.67445384985029
+        },
+        "ESM2_3B": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 26.589719693167968,
+          "pp3_mod_plus_pct": 79.30317585489999,
+          "bp4_strong_pct": 1.5682234432234432,
+          "bp4_mod_plus_pct": 78.88431013431013,
+          "total_strong_yield_pct": 14.46974457546298,
+          "actionable_mod_plus_pct": 79.10028462647396,
+          "actionable_sup_plus_pct": 93.53121650094259,
+          "unresolved_vus_gray_zone_pct": 20.89971537352604
+        },
+        "ESM1b_650M": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 44.08201304753029,
+          "pp3_mod_plus_pct": 88.27156068535379,
+          "bp4_strong_pct": 11.43543956043956,
+          "bp4_mod_plus_pct": 87.80906593406593,
+          "total_strong_yield_pct": 28.268583890880866,
+          "actionable_mod_plus_pct": 88.04753631759878,
+          "actionable_sup_plus_pct": 96.10579233356744,
+          "unresolved_vus_gray_zone_pct": 11.952463682401216
+        },
+        "ESM1v": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 52.12201591511937,
+          "pp3_mod_plus_pct": 84.43257581188615,
+          "bp4_strong_pct": 1.4232295482295483,
+          "bp4_mod_plus_pct": 86.4278083028083,
+          "total_strong_yield_pct": 27.56441060141205,
+          "actionable_mod_plus_pct": 85.399031530699,
+          "actionable_sup_plus_pct": 94.06535319557905,
+          "unresolved_vus_gray_zone_pct": 14.600968469301002
+        },
+        "ESM1v_Ens5": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 59.01498315291419,
+          "pp3_mod_plus_pct": 86.80550577102302,
+          "bp4_strong_pct": 3.163156288156288,
+          "bp4_mod_plus_pct": 89.31242368742369,
+          "total_strong_yield_pct": 31.961335156914206,
+          "actionable_mod_plus_pct": 88.01981295974568,
+          "actionable_sup_plus_pct": 95.35171699996303,
+          "unresolved_vus_gray_zone_pct": 11.98018704025432
+        },
+        "ESMC_300M": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 57.51666786149545,
+          "pp3_mod_plus_pct": 86.5976055631228,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 89.29716117216118,
+          "total_strong_yield_pct": 29.656600007392896,
+          "actionable_mod_plus_pct": 87.90522308061952,
+          "actionable_sup_plus_pct": 95.33323476139431,
+          "unresolved_vus_gray_zone_pct": 12.094776919380479
+        },
+        "ESMC_600M": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 59.31249551939207,
+          "pp3_mod_plus_pct": 88.21420890386408,
+          "bp4_strong_pct": 0.20222832722832726,
+          "bp4_mod_plus_pct": 90.16330891330891,
+          "total_strong_yield_pct": 30.68051602410084,
+          "actionable_mod_plus_pct": 89.1583188555798,
+          "actionable_sup_plus_pct": 95.98935423058441,
+          "unresolved_vus_gray_zone_pct": 10.841681144420212
+        },
+        "ESM3_1.4B": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 55.7566850670299,
+          "pp3_mod_plus_pct": 77.89088823571582,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 69.52075702075702,
+          "total_strong_yield_pct": 28.74912209366799,
+          "actionable_mod_plus_pct": 73.8365430820981,
+          "actionable_sup_plus_pct": 92.56459542379774,
+          "unresolved_vus_gray_zone_pct": 26.163456917901897
+        },
+        "DPLM2_650M": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 24.127177575453437,
+          "pp3_mod_plus_pct": 66.24130762061796,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 0.0,
+          "total_strong_yield_pct": 12.440394780615827,
+          "actionable_mod_plus_pct": 34.1551768750231,
+          "actionable_sup_plus_pct": 86.85358370605847,
+          "unresolved_vus_gray_zone_pct": 65.8448231249769
+        },
+        "ProSST_2048": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 42.913470499677395,
+          "pp3_mod_plus_pct": 68.63216001147036,
+          "bp4_strong_pct": 0.0,
+          "bp4_mod_plus_pct": 0.0,
+          "total_strong_yield_pct": 22.126936014490077,
+          "actionable_mod_plus_pct": 35.387942187557755,
+          "actionable_sup_plus_pct": 87.54666765238606,
+          "unresolved_vus_gray_zone_pct": 64.61205781244223
+        },
+        "SaProt_650M": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 64.00458814251918,
+          "pp3_mod_plus_pct": 89.61215857767581,
+          "bp4_strong_pct": 0.808913308913309,
+          "bp4_mod_plus_pct": 91.84981684981685,
+          "total_strong_yield_pct": 33.393708645991204,
+          "actionable_mod_plus_pct": 90.69604110449858,
+          "actionable_sup_plus_pct": 96.48837467194026,
+          "unresolved_vus_gray_zone_pct": 9.303958895501419
+        },
+        "SaProt_1.3B": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 67.72528496666428,
+          "pp3_mod_plus_pct": 89.75912251774321,
+          "bp4_strong_pct": 0.35866910866910867,
+          "bp4_mod_plus_pct": 92.70070207570208,
+          "total_strong_yield_pct": 35.09407459431486,
+          "actionable_mod_plus_pct": 91.18397220271319,
+          "actionable_sup_plus_pct": 96.60296455106644,
+          "unresolved_vus_gray_zone_pct": 8.816027797286807
+        },
+        "VespaG": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 47.910244461968595,
+          "pp3_mod_plus_pct": 79.09169116065668,
+          "bp4_strong_pct": 7.131410256410256,
+          "bp4_mod_plus_pct": 77.53357753357754,
+          "total_strong_yield_pct": 28.157690459468448,
+          "actionable_mod_plus_pct": 78.33696817358519,
+          "actionable_sup_plus_pct": 94.14482682142462,
+          "unresolved_vus_gray_zone_pct": 21.663031826414812
+        },
+        "VESM3_1.4B": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 62.943580184959494,
+          "pp3_mod_plus_pct": 89.25370994336511,
+          "bp4_strong_pct": 48.92017704517704,
+          "bp4_mod_plus_pct": 90.52579365079364,
+          "total_strong_yield_pct": 56.15088899567515,
+          "actionable_mod_plus_pct": 89.8698850404761,
+          "actionable_sup_plus_pct": 97.4919602262226,
+          "unresolved_vus_gray_zone_pct": 10.130114959523894
+        },
+        "VESM_35M": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 61.47035629794251,
+          "pp3_mod_plus_pct": 89.80213635386049,
+          "bp4_strong_pct": 53.96062271062271,
+          "bp4_mod_plus_pct": 90.22054334554335,
+          "total_strong_yield_pct": 57.83277270543008,
+          "actionable_mod_plus_pct": 90.00480538202787,
+          "actionable_sup_plus_pct": 97.66014859719809,
+          "unresolved_vus_gray_zone_pct": 9.995194617972125
+        },
+        "VESM_150M": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 64.56735249838698,
+          "pp3_mod_plus_pct": 91.40440174922934,
+          "bp4_strong_pct": 57.24969474969475,
+          "bp4_mod_plus_pct": 91.95283882783882,
+          "total_strong_yield_pct": 61.02280708239382,
+          "actionable_mod_plus_pct": 91.67005507707093,
+          "actionable_sup_plus_pct": 97.82833696817359,
+          "unresolved_vus_gray_zone_pct": 8.329944922929066
+        },
+        "VESM_650M": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 64.75374578822854,
+          "pp3_mod_plus_pct": 91.56928812101226,
+          "bp4_strong_pct": 58.86752136752137,
+          "bp4_mod_plus_pct": 92.24282661782662,
+          "total_strong_yield_pct": 61.90256163826563,
+          "actionable_mod_plus_pct": 91.8955383876095,
+          "actionable_sup_plus_pct": 97.9669537574391,
+          "unresolved_vus_gray_zone_pct": 8.104461612390491
+        },
+        "VESM_3B": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 65.38103089827227,
+          "pp3_mod_plus_pct": 92.13205247688006,
+          "bp4_strong_pct": 61.122557997558005,
+          "bp4_mod_plus_pct": 92.28098290598291,
+          "total_strong_yield_pct": 63.318301112630756,
+          "actionable_mod_plus_pct": 92.20419177170739,
+          "actionable_sup_plus_pct": 98.04273093557092,
+          "unresolved_vus_gray_zone_pct": 7.795808228292611
+        },
+        "AlphaMissense": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 64.31643845436949,
+          "pp3_mod_plus_pct": 93.60169187755395,
+          "bp4_strong_pct": 68.85302197802197,
+          "bp4_mod_plus_pct": 93.0479242979243,
+          "total_strong_yield_pct": 66.51388016116512,
+          "actionable_mod_plus_pct": 93.33345654825712,
+          "actionable_sup_plus_pct": 98.24418733597014,
+          "unresolved_vus_gray_zone_pct": 6.6665434517428785
+        },
+        "3D_VESM_35M": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 70.86887948956915,
+          "pp3_mod_plus_pct": 92.81310488207039,
+          "bp4_strong_pct": 60.59600122100122,
+          "bp4_mod_plus_pct": 94.05143467643468,
+          "total_strong_yield_pct": 65.89287694525561,
+          "actionable_mod_plus_pct": 93.41293017410268,
+          "actionable_sup_plus_pct": 98.02609692085905,
+          "unresolved_vus_gray_zone_pct": 6.587069825897318
+        },
+        "3D_VESM_150M": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 72.01233063302028,
+          "pp3_mod_plus_pct": 93.04251200802925,
+          "bp4_strong_pct": 60.16865079365079,
+          "bp4_mod_plus_pct": 94.5054945054945,
+          "total_strong_yield_pct": 66.27545928362844,
+          "actionable_mod_plus_pct": 93.75115513991055,
+          "actionable_sup_plus_pct": 98.05012383099842,
+          "unresolved_vus_gray_zone_pct": 6.248844860089453
+        },
+        "3D_VESM_650M": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 72.36002580830167,
+          "pp3_mod_plus_pct": 93.39020718331064,
+          "bp4_strong_pct": 64.41163003663004,
+          "bp4_mod_plus_pct": 94.46352258852258,
+          "total_strong_yield_pct": 68.50996192658855,
+          "actionable_mod_plus_pct": 93.91010239160167,
+          "actionable_sup_plus_pct": 98.26821424610948,
+          "unresolved_vus_gray_zone_pct": 6.089897608398331
+        },
+        "3D_VESM_3B": {
+          "n_eval": 54106,
+          "pp3_strong_pct": 72.55358807082945,
+          "pp3_mod_plus_pct": 93.49057280091763,
+          "bp4_strong_pct": 65.23580586080587,
+          "bp4_mod_plus_pct": 94.55128205128204,
+          "total_strong_yield_pct": 69.0089823679444,
+          "actionable_mod_plus_pct": 94.00436180830222,
+          "actionable_sup_plus_pct": 98.26451779839574,
+          "unresolved_vus_gray_zone_pct": 5.995638191697783
+        }
+      }
+    },
+    "twilight_zone": {
+      "BalancedClinVar__ESM2_3B_middle40": {
+        "n_variants": 10986,
+        "pos_rate": 0.4749681412707082,
+        "models": {
+          "ESM2_35M": {
+            "n": 10986,
+            "auroc": 0.6037123974463728,
+            "auprc": 0.6407137203660197,
+            "fmax": 0.644038509010121,
+            "recall_at_90prec": 0.11383671904944423
+          },
+          "ESM2_150M": {
+            "n": 10986,
+            "auroc": 0.6953158350030222,
+            "auprc": 0.719427396805278,
+            "fmax": 0.6443235221370269,
+            "recall_at_90prec": 0.18685320045994633
+          },
+          "ESM2_650M": {
+            "n": 10986,
+            "auroc": 0.7588497773098456,
+            "auprc": 0.7501075737588679,
+            "fmax": 0.7016136221806187,
+            "recall_at_90prec": 0.11402836335760828
+          },
+          "ESM2_3B": {
+            "n": 10986,
+            "auroc": 0.7347503560437598,
+            "auprc": 0.687534847261017,
+            "fmax": 0.6953161961835672,
+            "recall_at_90prec": 0.0
+          },
+          "ESM1b_650M": {
+            "n": 10986,
+            "auroc": 0.8068349969087056,
+            "auprc": 0.8008000539712258,
+            "fmax": 0.7382456140350877,
+            "recall_at_90prec": 0.28325028746646225
+          },
+          "ESM1v": {
+            "n": 10986,
+            "auroc": 0.7451333044316351,
+            "auprc": 0.766503262289002,
+            "fmax": 0.6904394757131842,
+            "recall_at_90prec": 0.26964354158681486
+          },
+          "ESM1v_Ens5": {
+            "n": 10986,
+            "auroc": 0.7621764573606034,
+            "auprc": 0.7867440047452549,
+            "fmax": 0.7072754831375522,
+            "recall_at_90prec": 0.32809505557684937
+          },
+          "ESMC_300M": {
+            "n": 10986,
+            "auroc": 0.7949038761589695,
+            "auprc": 0.8084903636363584,
+            "fmax": 0.7278011625576268,
+            "recall_at_90prec": 0.395170563434266
+          },
+          "ESMC_600M": {
+            "n": 10986,
+            "auroc": 0.8094504865266875,
+            "auprc": 0.8196642587045729,
+            "fmax": 0.7442613582245928,
+            "recall_at_90prec": 0.4177845917976236
+          },
+          "ESM3_1.4B": {
+            "n": 10986,
+            "auroc": 0.7367747485631992,
+            "auprc": 0.7666197955723029,
+            "fmax": 0.6693672839506173,
+            "recall_at_90prec": 0.346684553468762
+          },
+          "DPLM2_650M": {
+            "n": 10986,
+            "auroc": 0.6692449161097641,
+            "auprc": 0.6600795328185471,
+            "fmax": 0.6470800028803917,
+            "recall_at_90prec": 0.005749329244921426
+          },
+          "ProSST_2048": {
+            "n": 10986,
+            "auroc": 0.7016020208241077,
+            "auprc": 0.7296114238675966,
+            "fmax": 0.644038509010121,
+            "recall_at_90prec": 0.23840551935607512
+          },
+          "SaProt_650M": {
+            "n": 10986,
+            "auroc": 0.7998350622963614,
+            "auprc": 0.814071189864961,
+            "fmax": 0.7442447790189413,
+            "recall_at_90prec": 0.4373323112303565
+          },
+          "SaProt_1.3B": {
+            "n": 10986,
+            "auroc": 0.8039795698130179,
+            "auprc": 0.8216703649772346,
+            "fmax": 0.7486941381311666,
+            "recall_at_90prec": 0.45611345343043314
+          },
+          "VespaG": {
+            "n": 10986,
+            "auroc": 0.8092945263355429,
+            "auprc": 0.8087252992428225,
+            "fmax": 0.7266139657444005,
+            "recall_at_90prec": 0.38079724032196244
+          },
+          "VESM3_1.4B": {
+            "n": 10986,
+            "auroc": 0.8492213818697574,
+            "auprc": 0.8499941481757458,
+            "fmax": 0.7667678719293403,
+            "recall_at_90prec": 0.5007665772326562
+          },
+          "VESM_35M": {
+            "n": 10986,
+            "auroc": 0.8476947562023912,
+            "auprc": 0.8437556413489598,
+            "fmax": 0.764336838384731,
+            "recall_at_90prec": 0.4553468761977769
+          },
+          "VESM_150M": {
+            "n": 10986,
+            "auroc": 0.8614686924701596,
+            "auprc": 0.8578915920211401,
+            "fmax": 0.7763900453325933,
+            "recall_at_90prec": 0.4927175162897662
+          },
+          "VESM_650M": {
+            "n": 10986,
+            "auroc": 0.8666261936569721,
+            "auprc": 0.8623832384885866,
+            "fmax": 0.7831052297652497,
+            "recall_at_90prec": 0.524338827136834
+          },
+          "VESM_3B": {
+            "n": 10986,
+            "auroc": 0.8678299345485513,
+            "auprc": 0.8629004214697007,
+            "fmax": 0.7830383613332136,
+            "recall_at_90prec": 0.5145649674204676
+          },
+          "AlphaMissense": {
+            "n": 10986,
+            "auroc": 0.8790573738137856,
+            "auprc": 0.8721511142894696,
+            "fmax": 0.7943133144992254,
+            "recall_at_90prec": 0.5352625527021847
+          },
+          "3D_VESM_35M": {
+            "n": 10986,
+            "auroc": 0.8753806305815408,
+            "auprc": 0.875407926601079,
+            "fmax": 0.7911650221779668,
+            "recall_at_90prec": 0.5881563817554618
+          },
+          "3D_VESM_150M": {
+            "n": 10986,
+            "auroc": 0.8767601672488649,
+            "auprc": 0.8774027322630125,
+            "fmax": 0.793627674101047,
+            "recall_at_90prec": 0.6067458796473745
+          },
+          "3D_VESM_650M": {
+            "n": 10986,
+            "auroc": 0.8814095352479334,
+            "auprc": 0.8824666209057176,
+            "fmax": 0.7961626313385107,
+            "recall_at_90prec": 0.608853967037179
+          },
+          "3D_VESM_3B": {
+            "n": 10986,
+            "auroc": 0.8841583419232157,
+            "auprc": 0.8852866309757321,
+            "fmax": 0.7975704659770334,
+            "recall_at_90prec": 0.6203526255270219
+          }
+        }
+      },
+      "BalancedClinVar__VESM_3B_middle40": {
+        "n_variants": 10986,
+        "pos_rate": 0.4799745130165665,
+        "models": {
+          "ESM2_35M": {
+            "n": 10986,
+            "auroc": 0.5450181676805596,
+            "auprc": 0.572596423733692,
+            "fmax": 0.6486253767144351,
+            "recall_at_90prec": 0.029774322017826663
+          },
+          "ESM2_150M": {
+            "n": 10986,
+            "auroc": 0.623242133045268,
+            "auprc": 0.6415218013568699,
+            "fmax": 0.6486253767144351,
+            "recall_at_90prec": 0.008723686705860042
+          },
+          "ESM2_650M": {
+            "n": 10986,
+            "auroc": 0.6917583006527313,
+            "auprc": 0.6755065242564342,
+            "fmax": 0.6552269887546855,
+            "recall_at_90prec": 0.0
+          },
+          "ESM2_3B": {
+            "n": 10986,
+            "auroc": 0.6815604058988372,
+            "auprc": 0.6482547897356166,
+            "fmax": 0.6639116267980609,
+            "recall_at_90prec": 0.0
+          },
+          "ESM1b_650M": {
+            "n": 10986,
+            "auroc": 0.7153588909865805,
+            "auprc": 0.6898678767664748,
+            "fmax": 0.6808544941555824,
+            "recall_at_90prec": 0.0
+          },
+          "ESM1v": {
+            "n": 10986,
+            "auroc": 0.6351094746365344,
+            "auprc": 0.6388810030525072,
+            "fmax": 0.6497004138612639,
+            "recall_at_90prec": 0.0
+          },
+          "ESM1v_Ens5": {
+            "n": 10986,
+            "auroc": 0.6506658882564906,
+            "auprc": 0.6583939427073817,
+            "fmax": 0.6497380585516179,
+            "recall_at_90prec": 0.014981983690498767
+          },
+          "ESMC_300M": {
+            "n": 10986,
+            "auroc": 0.7016484739789003,
+            "auprc": 0.6990508916306217,
+            "fmax": 0.6509277667329357,
+            "recall_at_90prec": 0.0
+          },
+          "ESMC_600M": {
+            "n": 10986,
+            "auroc": 0.7231208735411324,
+            "auprc": 0.7150402236540769,
+            "fmax": 0.6747030048916842,
+            "recall_at_90prec": 0.0
+          },
+          "ESM3_1.4B": {
+            "n": 10986,
+            "auroc": 0.6455120024800953,
+            "auprc": 0.6703966950100126,
+            "fmax": 0.6491611052204828,
+            "recall_at_90prec": 0.08363360515835387
+          },
+          "DPLM2_650M": {
+            "n": 10986,
+            "auroc": 0.5942734801656941,
+            "auprc": 0.5695175612998025,
+            "fmax": 0.6488686108884641,
+            "recall_at_90prec": 0.0
+          },
+          "ProSST_2048": {
+            "n": 10986,
+            "auroc": 0.6356041691971249,
+            "auprc": 0.6547852665571925,
+            "fmax": 0.6486253767144351,
+            "recall_at_90prec": 0.020481699222454013
+          },
+          "SaProt_650M": {
+            "n": 10986,
+            "auroc": 0.7185064961254818,
+            "auprc": 0.7233200925560488,
+            "fmax": 0.6696148885203611,
+            "recall_at_90prec": 0.04513559643466717
+          },
+          "SaProt_1.3B": {
+            "n": 10986,
+            "auroc": 0.7244313286438623,
+            "auprc": 0.7348320672456681,
+            "fmax": 0.6734519166745933,
+            "recall_at_90prec": 0.02427460648587142
+          },
+          "VespaG": {
+            "n": 10986,
+            "auroc": 0.7356203054847212,
+            "auprc": 0.7298147779260675,
+            "fmax": 0.686402331467137,
+            "recall_at_90prec": 0.11018395600227575
+          },
+          "VESM3_1.4B": {
+            "n": 10986,
+            "auroc": 0.7499321734835814,
+            "auprc": 0.7395386669192024,
+            "fmax": 0.6980148048452222,
+            "recall_at_90prec": 0.08951261141665086
+          },
+          "VESM_35M": {
+            "n": 10986,
+            "auroc": 0.752829833801549,
+            "auprc": 0.7207905133459213,
+            "fmax": 0.705399533274322,
+            "recall_at_90prec": 0.0
+          },
+          "VESM_150M": {
+            "n": 10986,
+            "auroc": 0.7817385855682502,
+            "auprc": 0.7552280377182512,
+            "fmax": 0.724632898861574,
+            "recall_at_90prec": 0.0
+          },
+          "VESM_650M": {
+            "n": 10986,
+            "auroc": 0.790517028098817,
+            "auprc": 0.7669687346132306,
+            "fmax": 0.7311292400171748,
+            "recall_at_90prec": 0.040963398444908025
+          },
+          "VESM_3B": {
+            "n": 10986,
+            "auroc": 0.7952763366637068,
+            "auprc": 0.7689410939328631,
+            "fmax": 0.7341115434500648,
+            "recall_at_90prec": 0.02105063531196662
+          },
+          "AlphaMissense": {
+            "n": 10986,
+            "auroc": 0.8285109977546958,
+            "auprc": 0.8115210249850959,
+            "fmax": 0.7558681318681317,
+            "recall_at_90prec": 0.24767684430115683
+          },
+          "3D_VESM_35M": {
+            "n": 10986,
+            "auroc": 0.807239861948267,
+            "auprc": 0.8028764855752756,
+            "fmax": 0.7348589125946318,
+            "recall_at_90prec": 0.3064669068841267
+          },
+          "3D_VESM_150M": {
+            "n": 10986,
+            "auroc": 0.8117811098811475,
+            "auprc": 0.80964095432549,
+            "fmax": 0.7401420959147424,
+            "recall_at_90prec": 0.3244832163853594
+          },
+          "3D_VESM_650M": {
+            "n": 10986,
+            "auroc": 0.8195877900519273,
+            "auprc": 0.8167611673248283,
+            "fmax": 0.7460831062670299,
+            "recall_at_90prec": 0.36449838801441303
+          },
+          "3D_VESM_3B": {
+            "n": 10986,
+            "auroc": 0.8248529800297423,
+            "auprc": 0.8224134981169136,
+            "fmax": 0.7464716884883522,
+            "recall_at_90prec": 0.37587710980466527
+          }
+        }
+      },
+      "ClinVar__ESM2_3B_middle40": {
+        "n_variants": 25091,
+        "pos_rate": 0.5022518034354948,
+        "models": {
+          "ESM2_35M": {
+            "n": 25091,
+            "auroc": 0.5723835324553945,
+            "auprc": 0.6239962535936303,
+            "fmax": 0.668665269413419,
+            "recall_at_90prec": 0.047294080304713534
+          },
+          "ESM2_150M": {
+            "n": 25091,
+            "auroc": 0.6731040821080463,
+            "auprc": 0.7127433151153956,
+            "fmax": 0.668665269413419,
+            "recall_at_90prec": 0.10315822885256308
+          },
+          "ESM2_650M": {
+            "n": 25091,
+            "auroc": 0.7458951403024219,
+            "auprc": 0.7545946925690942,
+            "fmax": 0.7081964897411449,
+            "recall_at_90prec": 0.10863355023012221
+          },
+          "ESM2_3B": {
+            "n": 25091,
+            "auroc": 0.7194564131846277,
+            "auprc": 0.7004970277624317,
+            "fmax": 0.7014075067024128,
+            "recall_at_90prec": 0.0019044596095857801
+          },
+          "ESM1b_650M": {
+            "n": 25091,
+            "auroc": 0.8269567300163678,
+            "auprc": 0.8269955216693834,
+            "fmax": 0.7705058801568041,
+            "recall_at_90prec": 0.3378828757340105
+          },
+          "ESM1v": {
+            "n": 25091,
+            "auroc": 0.8059435741001678,
+            "auprc": 0.8282386566908476,
+            "fmax": 0.7565052830783788,
+            "recall_at_90prec": 0.41660053959688936
+          },
+          "ESM1v_Ens5": {
+            "n": 25091,
+            "auroc": 0.8261639612800544,
+            "auprc": 0.8470671105877502,
+            "fmax": 0.7741104868913858,
+            "recall_at_90prec": 0.4703221710839549
+          },
+          "ESMC_300M": {
+            "n": 25091,
+            "auroc": 0.8296735661583112,
+            "auprc": 0.846963014061644,
+            "fmax": 0.7710843373493975,
+            "recall_at_90prec": 0.4873829550864942
+          },
+          "ESMC_600M": {
+            "n": 25091,
+            "auroc": 0.8380191677071316,
+            "auprc": 0.8522473038933244,
+            "fmax": 0.7780031552851026,
+            "recall_at_90prec": 0.487144897635296
+          },
+          "ESM3_1.4B": {
+            "n": 25091,
+            "auroc": 0.7637633734731477,
+            "auprc": 0.801902936737123,
+            "fmax": 0.7047154215539635,
+            "recall_at_90prec": 0.3927154419933344
+          },
+          "DPLM2_650M": {
+            "n": 25091,
+            "auroc": 0.7095682035455445,
+            "auprc": 0.7247959388704628,
+            "fmax": 0.6791563117313452,
+            "recall_at_90prec": 0.09427075067449611
+          },
+          "ProSST_2048": {
+            "n": 25091,
+            "auroc": 0.6867866417257534,
+            "auprc": 0.7341692857683051,
+            "fmax": 0.668665269413419,
+            "recall_at_90prec": 0.21718774797651166
+          },
+          "SaProt_650M": {
+            "n": 25091,
+            "auroc": 0.8519188204458202,
+            "auprc": 0.8631355945059278,
+            "fmax": 0.791028781383956,
+            "recall_at_90prec": 0.5420568163783527
+          },
+          "SaProt_1.3B": {
+            "n": 25091,
+            "auroc": 0.8553522243202014,
+            "auprc": 0.8684754231468976,
+            "fmax": 0.795095915841584,
+            "recall_at_90prec": 0.5684811934613554
+          },
+          "VespaG": {
+            "n": 25091,
+            "auroc": 0.77125997206696,
+            "auprc": 0.781269300387112,
+            "fmax": 0.7219590311603389,
+            "recall_at_90prec": 0.24440564989684177
+          },
+          "VESM3_1.4B": {
+            "n": 25091,
+            "auroc": 0.8575642645515357,
+            "auprc": 0.8631451652121689,
+            "fmax": 0.7854962674217629,
+            "recall_at_90prec": 0.5087287732106015
+          },
+          "VESM_35M": {
+            "n": 25091,
+            "auroc": 0.8561573225860754,
+            "auprc": 0.8598371170073619,
+            "fmax": 0.7825484259293035,
+            "recall_at_90prec": 0.4756387874940486
+          },
+          "VESM_150M": {
+            "n": 25091,
+            "auroc": 0.8699258362753604,
+            "auprc": 0.8726092936669261,
+            "fmax": 0.7955726732228994,
+            "recall_at_90prec": 0.5308681161720362
+          },
+          "VESM_650M": {
+            "n": 25091,
+            "auroc": 0.8737179973733178,
+            "auprc": 0.8763102820127509,
+            "fmax": 0.7994972645275765,
+            "recall_at_90prec": 0.5522932867798762
+          },
+          "VESM_3B": {
+            "n": 25091,
+            "auroc": 0.8755026149721803,
+            "auprc": 0.8771956355121889,
+            "fmax": 0.8012093162137951,
+            "recall_at_90prec": 0.5526106967148072
+          },
+          "AlphaMissense": {
+            "n": 21752,
+            "auroc": 0.8951477790696653,
+            "auprc": 0.8942363129915262,
+            "fmax": 0.823529411764706,
+            "recall_at_90prec": 0.6153005464480874
+          },
+          "3D_VESM_35M": {
+            "n": 25091,
+            "auroc": 0.8897784057270827,
+            "auprc": 0.8935726466698435,
+            "fmax": 0.817986019270735,
+            "recall_at_90prec": 0.6307728931915569
+          },
+          "3D_VESM_150M": {
+            "n": 25091,
+            "auroc": 0.8931232663604471,
+            "auprc": 0.8969906763741191,
+            "fmax": 0.8223699289479716,
+            "recall_at_90prec": 0.6574353277257579
+          },
+          "3D_VESM_650M": {
+            "n": 25091,
+            "auroc": 0.8970001330102406,
+            "auprc": 0.9007843817946988,
+            "fmax": 0.8224249934287108,
+            "recall_at_90prec": 0.6563243929534994
+          },
+          "3D_VESM_3B": {
+            "n": 25091,
+            "auroc": 0.896874845801458,
+            "auprc": 0.9002777456386625,
+            "fmax": 0.8218965048015241,
+            "recall_at_90prec": 0.6571972702745595
+          }
+        }
+      },
+      "ClinVar__VESM_3B_middle40": {
+        "n_variants": 25091,
+        "pos_rate": 0.5148459607030409,
+        "models": {
+          "ESM2_35M": {
+            "n": 25091,
+            "auroc": 0.5105664445081982,
+            "auprc": 0.5497445428058108,
+            "fmax": 0.6797337472703833,
+            "recall_at_90prec": 0.0
+          },
+          "ESM2_150M": {
+            "n": 25091,
+            "auroc": 0.6028980587661696,
+            "auprc": 0.6405863374133655,
+            "fmax": 0.6797337472703833,
+            "recall_at_90prec": 0.0
+          },
+          "ESM2_650M": {
+            "n": 25091,
+            "auroc": 0.6708051921435522,
+            "auprc": 0.6824093148397716,
+            "fmax": 0.6797337472703833,
+            "recall_at_90prec": 0.0015482272797646694
+          },
+          "ESM2_3B": {
+            "n": 25091,
+            "auroc": 0.6500604505614833,
+            "auprc": 0.6477628487985636,
+            "fmax": 0.6798831055998736,
+            "recall_at_90prec": 0.0
+          },
+          "ESM1b_650M": {
+            "n": 25091,
+            "auroc": 0.7351833835340273,
+            "auprc": 0.7286504108360905,
+            "fmax": 0.7169209901661578,
+            "recall_at_90prec": 0.0015482272797646694
+          },
+          "ESM1v": {
+            "n": 25091,
+            "auroc": 0.7108208164823872,
+            "auprc": 0.7272410617695356,
+            "fmax": 0.6887659818991524,
+            "recall_at_90prec": 0.01137947050627032
+          },
+          "ESM1v_Ens5": {
+            "n": 25091,
+            "auroc": 0.7355903766577641,
+            "auprc": 0.7523212976032241,
+            "fmax": 0.7082985594542619,
+            "recall_at_90prec": 0.07315373896888064
+          },
+          "ESMC_300M": {
+            "n": 25091,
+            "auroc": 0.7438425469772131,
+            "auprc": 0.7592439101155917,
+            "fmax": 0.7092322169170181,
+            "recall_at_90prec": 0.08104969809568044
+          },
+          "ESMC_600M": {
+            "n": 25091,
+            "auroc": 0.7585948330925651,
+            "auprc": 0.7686763569254651,
+            "fmax": 0.7232820367349833,
+            "recall_at_90prec": 0.07555349125251587
+          },
+          "ESM3_1.4B": {
+            "n": 25091,
+            "auroc": 0.6773524173935278,
+            "auprc": 0.7248344506934798,
+            "fmax": 0.679765071505702,
+            "recall_at_90prec": 0.16666666666666666
+          },
+          "DPLM2_650M": {
+            "n": 25091,
+            "auroc": 0.644881040170641,
+            "auprc": 0.6612078123837366,
+            "fmax": 0.6797337472703833,
+            "recall_at_90prec": 0.0
+          },
+          "ProSST_2048": {
+            "n": 25091,
+            "auroc": 0.6104888016668708,
+            "auprc": 0.6532944535384062,
+            "fmax": 0.6797337472703833,
+            "recall_at_90prec": 0.01579191825359963
+          },
+          "SaProt_650M": {
+            "n": 25091,
+            "auroc": 0.7792478104437666,
+            "auprc": 0.7918690555045831,
+            "fmax": 0.7363162309010685,
+            "recall_at_90prec": 0.20715281003251276
+          },
+          "SaProt_1.3B": {
+            "n": 25091,
+            "auroc": 0.7851763489122543,
+            "auprc": 0.8009005958952744,
+            "fmax": 0.7387543252595156,
+            "recall_at_90prec": 0.24523920111472364
+          },
+          "VespaG": {
+            "n": 25091,
+            "auroc": 0.6799750111309439,
+            "auprc": 0.6950909537243997,
+            "fmax": 0.6862904439428141,
+            "recall_at_90prec": 0.017185322805387832
+          },
+          "VESM3_1.4B": {
+            "n": 25091,
+            "auroc": 0.7565379089230024,
+            "auprc": 0.7615830716159633,
+            "fmax": 0.7235201676270299,
+            "recall_at_90prec": 0.03901532745006967
+          },
+          "VESM_35M": {
+            "n": 25091,
+            "auroc": 0.7555931665956273,
+            "auprc": 0.7485393063211923,
+            "fmax": 0.7274545757626271,
+            "recall_at_90prec": 0.0
+          },
+          "VESM_150M": {
+            "n": 25091,
+            "auroc": 0.7825326201491076,
+            "auprc": 0.7771503103500363,
+            "fmax": 0.7438589407093343,
+            "recall_at_90prec": 0.011302059142282087
+          },
+          "VESM_650M": {
+            "n": 25091,
+            "auroc": 0.7887096438178056,
+            "auprc": 0.7843985066166689,
+            "fmax": 0.7477116903908398,
+            "recall_at_90prec": 0.009908654590493884
+          },
+          "VESM_3B": {
+            "n": 25091,
+            "auroc": 0.792730913939816,
+            "auprc": 0.7860678255910579,
+            "fmax": 0.7506784260515603,
+            "recall_at_90prec": 0.008360427310729215
+          },
+          "AlphaMissense": {
+            "n": 21665,
+            "auroc": 0.8436780046413671,
+            "auprc": 0.8404956461522528,
+            "fmax": 0.7917234742160558,
+            "recall_at_90prec": 0.3152801207493563
+          },
+          "3D_VESM_35M": {
+            "n": 25091,
+            "auroc": 0.8255092434688447,
+            "auprc": 0.8305594198118956,
+            "fmax": 0.7708609271523178,
+            "recall_at_90prec": 0.31978634463539246
+          },
+          "3D_VESM_150M": {
+            "n": 25091,
+            "auroc": 0.831272358310336,
+            "auprc": 0.8370744857619683,
+            "fmax": 0.776801662231619,
+            "recall_at_90prec": 0.36205294937296795
+          },
+          "3D_VESM_650M": {
+            "n": 25091,
+            "auroc": 0.837950702118464,
+            "auprc": 0.8440360240665591,
+            "fmax": 0.7788878146596485,
+            "recall_at_90prec": 0.4075708313980492
+          },
+          "3D_VESM_3B": {
+            "n": 25091,
+            "auroc": 0.8377669320045619,
+            "auprc": 0.8422195766967211,
+            "fmax": 0.7767882187938289,
+            "recall_at_90prec": 0.40486143365846106
+          }
+        }
+      }
+    }
+  },
+  "hubs_and_catalytic_shells": {
+    "BalancedClinVar": {
+      "LR_Deg_0_NoLongRange": {
+        "n_variants": 13248,
+        "pos_rate": 0.360054347826087,
+        "models": {
+          "ESM2_35M": {
+            "n": 13248,
+            "auroc": 0.7493127606635599,
+            "auprc": 0.7261638686605106
+          },
+          "ESM2_150M": {
+            "n": 13248,
+            "auroc": 0.8107646353640425,
+            "auprc": 0.7900515668757898
+          },
+          "ESM2_650M": {
+            "n": 13248,
+            "auroc": 0.8615590827511136,
+            "auprc": 0.8277557027191887
+          },
+          "ESM2_3B": {
+            "n": 13248,
+            "auroc": 0.8676552285036174,
+            "auprc": 0.8147137871246417
+          },
+          "ESM1b_650M": {
+            "n": 13248,
+            "auroc": 0.8872757730824337,
+            "auprc": 0.8465435009200071
+          },
+          "ESM1v": {
+            "n": 13248,
+            "auroc": 0.8482225545659428,
+            "auprc": 0.8158067274852732
+          },
+          "ESM1v_Ens5": {
+            "n": 13248,
+            "auroc": 0.8597823173358298,
+            "auprc": 0.8331003128138188
+          },
+          "ESMC_300M": {
+            "n": 13248,
+            "auroc": 0.8739087553282562,
+            "auprc": 0.8451456476015529
+          },
+          "ESMC_600M": {
+            "n": 13248,
+            "auroc": 0.883355353577616,
+            "auprc": 0.8525532575899486
+          },
+          "ESM3_1.4B": {
+            "n": 13248,
+            "auroc": 0.829252478853889,
+            "auprc": 0.8088046533403344
+          },
+          "DPLM2_650M": {
+            "n": 13248,
+            "auroc": 0.7480445380150276,
+            "auprc": 0.688729702690291
+          },
+          "ProSST_2048": {
+            "n": 13248,
+            "auroc": 0.8074539454194677,
+            "auprc": 0.7894520444547258
+          },
+          "SaProt_650M": {
+            "n": 13248,
+            "auroc": 0.8787646086578507,
+            "auprc": 0.8512062764978611
+          },
+          "SaProt_1.3B": {
+            "n": 13248,
+            "auroc": 0.8780987960947635,
+            "auprc": 0.8597534582822771
+          },
+          "VespaG": {
+            "n": 13248,
+            "auroc": 0.8840756789183795,
+            "auprc": 0.8479444123321628
+          },
+          "VESM3_1.4B": {
+            "n": 13248,
+            "auroc": 0.9071653949079207,
+            "auprc": 0.8808760011343532
+          },
+          "VESM_35M": {
+            "n": 13248,
+            "auroc": 0.9132397429677404,
+            "auprc": 0.886234035548441
+          },
+          "VESM_150M": {
+            "n": 13248,
+            "auroc": 0.9177706462354407,
+            "auprc": 0.8921629980821644
+          },
+          "VESM_650M": {
+            "n": 13248,
+            "auroc": 0.9182764565631208,
+            "auprc": 0.893170011956389
+          },
+          "VESM_3B": {
+            "n": 13248,
+            "auroc": 0.9196124214454676,
+            "auprc": 0.8941170099392981
+          },
+          "AlphaMissense": {
+            "n": 13248,
+            "auroc": 0.9228330892684136,
+            "auprc": 0.889025663351158
+          },
+          "3D_VESM_35M": {
+            "n": 13248,
+            "auroc": 0.9210764400448466,
+            "auprc": 0.899549596090331
+          },
+          "3D_VESM_150M": {
+            "n": 13248,
+            "auroc": 0.9214077451912781,
+            "auprc": 0.8992541428484593
+          },
+          "3D_VESM_650M": {
+            "n": 13248,
+            "auroc": 0.9243010025207677,
+            "auprc": 0.9032906319668905
+          },
+          "3D_VESM_3B": {
+            "n": 13248,
+            "auroc": 0.9258066629970381,
+            "auprc": 0.9053039696347633
+          }
+        }
+      },
+      "LR_Deg_1_2": {
+        "n_variants": 4241,
+        "pos_rate": 0.5781655269983494,
+        "models": {
+          "ESM2_35M": {
+            "n": 4241,
+            "auroc": 0.7333010686112429,
+            "auprc": 0.8203441340352581
+          },
+          "ESM2_150M": {
+            "n": 4241,
+            "auroc": 0.8088180716486559,
+            "auprc": 0.8733092850835946
+          },
+          "ESM2_650M": {
+            "n": 4241,
+            "auroc": 0.8540765252945998,
+            "auprc": 0.8912751461655248
+          },
+          "ESM2_3B": {
+            "n": 4241,
+            "auroc": 0.8517382827994533,
+            "auprc": 0.882540611707342
+          },
+          "ESM1b_650M": {
+            "n": 4241,
+            "auroc": 0.8728858476260126,
+            "auprc": 0.9026392429101391
+          },
+          "ESM1v": {
+            "n": 4241,
+            "auroc": 0.8210301853724545,
+            "auprc": 0.8765559926241737
+          },
+          "ESM1v_Ens5": {
+            "n": 4241,
+            "auroc": 0.8363656548948304,
+            "auprc": 0.8874607925250251
+          },
+          "ESMC_300M": {
+            "n": 4241,
+            "auroc": 0.8589579513010905,
+            "auprc": 0.9007241409830195
+          },
+          "ESMC_600M": {
+            "n": 4241,
+            "auroc": 0.8759750085943008,
+            "auprc": 0.9145910615520981
+          },
+          "ESM3_1.4B": {
+            "n": 4241,
+            "auroc": 0.8197079852679553,
+            "auprc": 0.878910516598069
+          },
+          "DPLM2_650M": {
+            "n": 4241,
+            "auroc": 0.7835952809310477,
+            "auprc": 0.8397389848050183
+          },
+          "ProSST_2048": {
+            "n": 4241,
+            "auroc": 0.8009121129031229,
+            "auprc": 0.8667337813365632
+          },
+          "SaProt_650M": {
+            "n": 4241,
+            "auroc": 0.886130417258997,
+            "auprc": 0.918255900348776
+          },
+          "SaProt_1.3B": {
+            "n": 4241,
+            "auroc": 0.8894151726565371,
+            "auprc": 0.9196980280936106
+          },
+          "VespaG": {
+            "n": 4241,
+            "auroc": 0.8959586953805976,
+            "auprc": 0.9229132541471226
+          },
+          "VESM3_1.4B": {
+            "n": 4241,
+            "auroc": 0.8956474084422019,
+            "auprc": 0.9253508171790532
+          },
+          "VESM_35M": {
+            "n": 4241,
+            "auroc": 0.8945978551178719,
+            "auprc": 0.9226580095075547
+          },
+          "VESM_150M": {
+            "n": 4241,
+            "auroc": 0.9059224990129093,
+            "auprc": 0.9303974214623012
+          },
+          "VESM_650M": {
+            "n": 4241,
+            "auroc": 0.9101845426601024,
+            "auprc": 0.932963093982811
+          },
+          "VESM_3B": {
+            "n": 4241,
+            "auroc": 0.9119434107473895,
+            "auprc": 0.9339569238397296
+          },
+          "AlphaMissense": {
+            "n": 4241,
+            "auroc": 0.9267998106974196,
+            "auprc": 0.9418392915310518
+          },
+          "3D_VESM_35M": {
+            "n": 4241,
+            "auroc": 0.9132835061464067,
+            "auprc": 0.937149909869346
+          },
+          "3D_VESM_150M": {
+            "n": 4241,
+            "auroc": 0.9144414570827524,
+            "auprc": 0.9384714055247103
+          },
+          "3D_VESM_650M": {
+            "n": 4241,
+            "auroc": 0.9188930540725131,
+            "auprc": 0.9413831936447552
+          },
+          "3D_VESM_3B": {
+            "n": 4241,
+            "auroc": 0.9219916756105145,
+            "auprc": 0.9435335060216657
+          }
+        }
+      },
+      "LR_Deg_3_4": {
+        "n_variants": 4084,
+        "pos_rate": 0.6361410381978453,
+        "models": {
+          "ESM2_35M": {
+            "n": 4084,
+            "auroc": 0.7241940948467451,
+            "auprc": 0.8443741979761875
+          },
+          "ESM2_150M": {
+            "n": 4084,
+            "auroc": 0.8086250475311271,
+            "auprc": 0.89049683335125
+          },
+          "ESM2_650M": {
+            "n": 4084,
+            "auroc": 0.8483334835679586,
+            "auprc": 0.9019725912888696
+          },
+          "ESM2_3B": {
+            "n": 4084,
+            "auroc": 0.8563429317717222,
+            "auprc": 0.9035240836361393
+          },
+          "ESM1b_650M": {
+            "n": 4084,
+            "auroc": 0.8756685440814292,
+            "auprc": 0.9157355063329329
+          },
+          "ESM1v": {
+            "n": 4084,
+            "auroc": 0.8305798952916468,
+            "auprc": 0.8990980062076965
+          },
+          "ESM1v_Ens5": {
+            "n": 4084,
+            "auroc": 0.8491880077541787,
+            "auprc": 0.9117735307321412
+          },
+          "ESMC_300M": {
+            "n": 4084,
+            "auroc": 0.8668190771035179,
+            "auprc": 0.9212198047676772
+          },
+          "ESMC_600M": {
+            "n": 4084,
+            "auroc": 0.874420949130556,
+            "auprc": 0.9228133225751378
+          },
+          "ESM3_1.4B": {
+            "n": 4084,
+            "auroc": 0.8275011215791834,
+            "auprc": 0.9020385172125314
+          },
+          "DPLM2_650M": {
+            "n": 4084,
+            "auroc": 0.7918672816961386,
+            "auprc": 0.8668224926745562
+          },
+          "ProSST_2048": {
+            "n": 4084,
+            "auroc": 0.8000860222740964,
+            "auprc": 0.8863948299384217
+          },
+          "SaProt_650M": {
+            "n": 4084,
+            "auroc": 0.8945245436752776,
+            "auprc": 0.9331245944469585
+          },
+          "SaProt_1.3B": {
+            "n": 4084,
+            "auroc": 0.8953786793236747,
+            "auprc": 0.9342524123381585
+          },
+          "VespaG": {
+            "n": 4084,
+            "auroc": 0.8943449096882683,
+            "auprc": 0.9367455281873437
+          },
+          "VESM3_1.4B": {
+            "n": 4084,
+            "auroc": 0.8982968574024743,
+            "auprc": 0.9370802673480105
+          },
+          "VESM_35M": {
+            "n": 4084,
+            "auroc": 0.896193831677126,
+            "auprc": 0.934569730923924
+          },
+          "VESM_150M": {
+            "n": 4084,
+            "auroc": 0.9063344098421293,
+            "auprc": 0.9398055432847645
+          },
+          "VESM_650M": {
+            "n": 4084,
+            "auroc": 0.9101967348317423,
+            "auprc": 0.9417209401442631
+          },
+          "VESM_3B": {
+            "n": 4084,
+            "auroc": 0.9117594339573769,
+            "auprc": 0.9423697754827927
+          },
+          "AlphaMissense": {
+            "n": 4084,
+            "auroc": 0.9255854228897473,
+            "auprc": 0.9487478048755269
+          },
+          "3D_VESM_35M": {
+            "n": 4084,
+            "auroc": 0.9172318596870768,
+            "auprc": 0.9471117793606094
+          },
+          "3D_VESM_150M": {
+            "n": 4084,
+            "auroc": 0.919099949541888,
+            "auprc": 0.9474291531953178
+          },
+          "3D_VESM_650M": {
+            "n": 4084,
+            "auroc": 0.9227993476708971,
+            "auprc": 0.9497757959135822
+          },
+          "3D_VESM_3B": {
+            "n": 4084,
+            "auroc": 0.9238443849031815,
+            "auprc": 0.9503224068469771
+          }
+        }
+      },
+      "LR_Hub_ge5": {
+        "n_variants": 3507,
+        "pos_rate": 0.7533504419731964,
+        "models": {
+          "ESM2_35M": {
+            "n": 3507,
+            "auroc": 0.7576004340729785,
+            "auprc": 0.9131504913951107
+          },
+          "ESM2_150M": {
+            "n": 3507,
+            "auroc": 0.8388775362857881,
+            "auprc": 0.9413777648054689
+          },
+          "ESM2_650M": {
+            "n": 3507,
+            "auroc": 0.8654911982076987,
+            "auprc": 0.9457150736111648
+          },
+          "ESM2_3B": {
+            "n": 3507,
+            "auroc": 0.8641916047135424,
+            "auprc": 0.9429658421629651
+          },
+          "ESM1b_650M": {
+            "n": 3507,
+            "auroc": 0.8667748202666573,
+            "auprc": 0.9428115019326034
+          },
+          "ESM1v": {
+            "n": 3507,
+            "auroc": 0.8339029811887124,
+            "auprc": 0.935273150123952
+          },
+          "ESM1v_Ens5": {
+            "n": 3507,
+            "auroc": 0.8489902989940185,
+            "auprc": 0.9423856461520423
+          },
+          "ESMC_300M": {
+            "n": 3507,
+            "auroc": 0.8820001925323695,
+            "auprc": 0.956503422233659
+          },
+          "ESMC_600M": {
+            "n": 3507,
+            "auroc": 0.8896881413187592,
+            "auprc": 0.9579799478852993
+          },
+          "ESM3_1.4B": {
+            "n": 3507,
+            "auroc": 0.8549625218239817,
+            "auprc": 0.9486723289099588
+          },
+          "DPLM2_650M": {
+            "n": 3507,
+            "auroc": 0.8189053659646528,
+            "auprc": 0.9286718844839984
+          },
+          "ProSST_2048": {
+            "n": 3507,
+            "auroc": 0.8317914699408837,
+            "auprc": 0.9387510367301721
+          },
+          "SaProt_650M": {
+            "n": 3507,
+            "auroc": 0.9059726604035304,
+            "auprc": 0.9637242079843242
+          },
+          "SaProt_1.3B": {
+            "n": 3507,
+            "auroc": 0.9078393492405911,
+            "auprc": 0.9640150756557778
+          },
+          "VespaG": {
+            "n": 3507,
+            "auroc": 0.9022751637619075,
+            "auprc": 0.9648605477285521
+          },
+          "VESM3_1.4B": {
+            "n": 3507,
+            "auroc": 0.9018833166326088,
+            "auprc": 0.9632778196758379
+          },
+          "VESM_35M": {
+            "n": 3507,
+            "auroc": 0.8953201507003365,
+            "auprc": 0.9579595037037479
+          },
+          "VESM_150M": {
+            "n": 3507,
+            "auroc": 0.9071232600981041,
+            "auprc": 0.9621518094778859
+          },
+          "VESM_650M": {
+            "n": 3507,
+            "auroc": 0.9105426787378629,
+            "auprc": 0.9637790154756124
+          },
+          "VESM_3B": {
+            "n": 3507,
+            "auroc": 0.912612620496821,
+            "auprc": 0.9643826574806273
+          },
+          "AlphaMissense": {
+            "n": 3507,
+            "auroc": 0.9194954339198278,
+            "auprc": 0.9653864144773925
+          },
+          "3D_VESM_35M": {
+            "n": 3507,
+            "auroc": 0.919482306712816,
+            "auprc": 0.9676786381540124
+          },
+          "3D_VESM_150M": {
+            "n": 3507,
+            "auroc": 0.9215474351625367,
+            "auprc": 0.9684680583683398
+          },
+          "3D_VESM_650M": {
+            "n": 3507,
+            "auroc": 0.9235620238652623,
+            "auprc": 0.9699956448390141
+          },
+          "3D_VESM_3B": {
+            "n": 3507,
+            "auroc": 0.9247458791509323,
+            "auprc": 0.970579155266959
+          }
+        }
+      },
+      "LR_Hub_ge3": {
+        "n_variants": 7591,
+        "pos_rate": 0.6902911342379133,
+        "models": {
+          "ESM2_35M": {
+            "n": 7591,
+            "auroc": 0.7430085784512681,
+            "auprc": 0.8806274253093586
+          },
+          "ESM2_150M": {
+            "n": 7591,
+            "auroc": 0.8259811887746322,
+            "auprc": 0.9180559351372659
+          },
+          "ESM2_650M": {
+            "n": 7591,
+            "auroc": 0.8591381448855613,
+            "auprc": 0.925602173227257
+          },
+          "ESM2_3B": {
+            "n": 7591,
+            "auroc": 0.862803387221939,
+            "auprc": 0.9244372764704003
+          },
+          "ESM1b_650M": {
+            "n": 7591,
+            "auroc": 0.8741209685013037,
+            "auprc": 0.9296337886176551
+          },
+          "ESM1v": {
+            "n": 7591,
+            "auroc": 0.835449954704998,
+            "auprc": 0.91816601901486
+          },
+          "ESM1v_Ens5": {
+            "n": 7591,
+            "auroc": 0.8523510378887009,
+            "auprc": 0.9279381704428158
+          },
+          "ESMC_300M": {
+            "n": 7591,
+            "auroc": 0.8761745854452061,
+            "auprc": 0.9400480660167634
+          },
+          "ESMC_600M": {
+            "n": 7591,
+            "auroc": 0.883379169494222,
+            "auprc": 0.9413789507966309
+          },
+          "ESM3_1.4B": {
+            "n": 7591,
+            "auroc": 0.8432837171773584,
+            "auprc": 0.9274440051723656
+          },
+          "DPLM2_650M": {
+            "n": 7591,
+            "auroc": 0.8074571158610434,
+            "auprc": 0.899553034626805
+          },
+          "ProSST_2048": {
+            "n": 7591,
+            "auroc": 0.8175966212201401,
+            "auprc": 0.9146036478830851
+          },
+          "SaProt_650M": {
+            "n": 7591,
+            "auroc": 0.9016307824183959,
+            "auprc": 0.9496949665106773
+          },
+          "SaProt_1.3B": {
+            "n": 7591,
+            "auroc": 0.9029345154408875,
+            "auprc": 0.9503270572822471
+          },
+          "VespaG": {
+            "n": 7591,
+            "auroc": 0.8998829067377534,
+            "auprc": 0.9518856418268751
+          },
+          "VESM3_1.4B": {
+            "n": 7591,
+            "auroc": 0.9021746065504042,
+            "auprc": 0.9512132840750214
+          },
+          "VESM_35M": {
+            "n": 7591,
+            "auroc": 0.8983527798792783,
+            "auprc": 0.9471517220106631
+          },
+          "VESM_150M": {
+            "n": 7591,
+            "auroc": 0.9089986070569289,
+            "auprc": 0.9518877608688158
+          },
+          "VESM_650M": {
+            "n": 7591,
+            "auroc": 0.9125207805026934,
+            "auprc": 0.9536314420744251
+          },
+          "VESM_3B": {
+            "n": 7591,
+            "auroc": 0.9142857026894515,
+            "auprc": 0.9542554851335112
+          },
+          "AlphaMissense": {
+            "n": 7591,
+            "auroc": 0.9249112364074408,
+            "auprc": 0.9574461094642454
+          },
+          "3D_VESM_35M": {
+            "n": 7591,
+            "auroc": 0.9203060821933821,
+            "auprc": 0.9582393113419443
+          },
+          "3D_VESM_150M": {
+            "n": 7591,
+            "auroc": 0.9220479915968843,
+            "auprc": 0.9587370167496686
+          },
+          "3D_VESM_650M": {
+            "n": 7591,
+            "auroc": 0.9250525600605233,
+            "auprc": 0.9606283088598543
+          },
+          "3D_VESM_3B": {
+            "n": 7591,
+            "auroc": 0.9261703238186773,
+            "auprc": 0.9612515910507639
+          }
+        }
+      },
+      "Catalytic_Shell_NonLocal_le10A": {
+        "n_variants": 2422,
+        "pos_rate": 0.7605284888521883,
+        "models": {
+          "ESM2_35M": {
+            "n": 2422,
+            "auroc": 0.806348047474634,
+            "auprc": 0.9342482440252707
+          },
+          "ESM2_150M": {
+            "n": 2422,
+            "auroc": 0.8691134074656484,
+            "auprc": 0.9522951426915476
+          },
+          "ESM2_650M": {
+            "n": 2422,
+            "auroc": 0.8901381556778614,
+            "auprc": 0.9528669767161442
+          },
+          "ESM2_3B": {
+            "n": 2422,
+            "auroc": 0.8919268785802537,
+            "auprc": 0.9560167799871532
+          },
+          "ESM1b_650M": {
+            "n": 2422,
+            "auroc": 0.9032231644763938,
+            "auprc": 0.9565388223115447
+          },
+          "ESM1v": {
+            "n": 2422,
+            "auroc": 0.8923312366617993,
+            "auprc": 0.9561762212247263
+          },
+          "ESM1v_Ens5": {
+            "n": 2422,
+            "auroc": 0.9048092403309747,
+            "auprc": 0.9620782359182474
+          },
+          "ESMC_300M": {
+            "n": 2422,
+            "auroc": 0.9124648994720882,
+            "auprc": 0.9661976584371668
+          },
+          "ESMC_600M": {
+            "n": 2422,
+            "auroc": 0.920885282114643,
+            "auprc": 0.9682698137103753
+          },
+          "ESM3_1.4B": {
+            "n": 2422,
+            "auroc": 0.8858016024561008,
+            "auprc": 0.96096548441461
+          },
+          "DPLM2_650M": {
+            "n": 2422,
+            "auroc": 0.8287361001909468,
+            "auprc": 0.9222832168669306
+          },
+          "ProSST_2048": {
+            "n": 2422,
+            "auroc": 0.8574291437343217,
+            "auprc": 0.9509998012929919
+          },
+          "SaProt_650M": {
+            "n": 2422,
+            "auroc": 0.9295129918753978,
+            "auprc": 0.9736265690230166
+          },
+          "SaProt_1.3B": {
+            "n": 2422,
+            "auroc": 0.9241229548092403,
+            "auprc": 0.9706983284546691
+          },
+          "VespaG": {
+            "n": 2422,
+            "auroc": 0.9198865550937886,
+            "auprc": 0.9708448869813894
+          },
+          "VESM3_1.4B": {
+            "n": 2422,
+            "auroc": 0.9374864277958741,
+            "auprc": 0.97626854927979
+          },
+          "VESM_35M": {
+            "n": 2422,
+            "auroc": 0.9356635403796474,
+            "auprc": 0.9741783669926299
+          },
+          "VESM_150M": {
+            "n": 2422,
+            "auroc": 0.9401493878467931,
+            "auprc": 0.975244272264806
+          },
+          "VESM_650M": {
+            "n": 2422,
+            "auroc": 0.9396710846531132,
+            "auprc": 0.9751404869720637
+          },
+          "VESM_3B": {
+            "n": 2422,
+            "auroc": 0.9413896064996817,
+            "auprc": 0.9760514793317359
+          },
+          "AlphaMissense": {
+            "n": 2422,
+            "auroc": 0.9464693548990978,
+            "auprc": 0.9776542071786711
+          },
+          "3D_VESM_35M": {
+            "n": 2422,
+            "auroc": 0.9420354562132613,
+            "auprc": 0.9769460682026718
+          },
+          "3D_VESM_150M": {
+            "n": 2422,
+            "auroc": 0.9420331161780673,
+            "auprc": 0.9766704432796145
+          },
+          "3D_VESM_650M": {
+            "n": 2422,
+            "auroc": 0.9441279156838518,
+            "auprc": 0.9774156732656764
+          },
+          "3D_VESM_3B": {
+            "n": 2422,
+            "auroc": 0.9447218166161219,
+            "auprc": 0.9776190133625374
+          }
+        }
+      }
+    },
+    "ClinVar": {
+      "LR_Deg_0_NoLongRange": {
+        "n_variants": 28069,
+        "pos_rate": 0.3519897395703445,
+        "models": {
+          "ESM2_35M": {
+            "n": 28069,
+            "auroc": 0.7427865069714468,
+            "auprc": 0.7131956603768269
+          },
+          "ESM2_150M": {
+            "n": 28069,
+            "auroc": 0.8145793142983825,
+            "auprc": 0.7894894228822829
+          },
+          "ESM2_650M": {
+            "n": 28069,
+            "auroc": 0.8747904008584626,
+            "auprc": 0.8391867958672475
+          },
+          "ESM2_3B": {
+            "n": 28069,
+            "auroc": 0.8776352738441595,
+            "auprc": 0.8192028658706351
+          },
+          "ESM1b_650M": {
+            "n": 28069,
+            "auroc": 0.9149806001224658,
+            "auprc": 0.8756925876978476
+          },
+          "ESM1v": {
+            "n": 28069,
+            "auroc": 0.8911889983112541,
+            "auprc": 0.8631253134477757
+          },
+          "ESM1v_Ens5": {
+            "n": 28069,
+            "auroc": 0.9071047884972075,
+            "auprc": 0.8833725975974416
+          },
+          "ESMC_300M": {
+            "n": 28069,
+            "auroc": 0.9071347149353739,
+            "auprc": 0.8821282943413793
+          },
+          "ESMC_600M": {
+            "n": 28069,
+            "auroc": 0.9148882944779323,
+            "auprc": 0.8845269957084761
+          },
+          "ESM3_1.4B": {
+            "n": 28069,
+            "auroc": 0.854683835360741,
+            "auprc": 0.8330102349664195
+          },
+          "DPLM2_650M": {
+            "n": 28069,
+            "auroc": 0.8010082199211472,
+            "auprc": 0.7465064954611902
+          },
+          "ProSST_2048": {
+            "n": 28069,
+            "auroc": 0.8120306256862547,
+            "auprc": 0.7909634489879998
+          },
+          "SaProt_650M": {
+            "n": 28069,
+            "auroc": 0.9133589188242304,
+            "auprc": 0.8894018261852189
+          },
+          "SaProt_1.3B": {
+            "n": 28069,
+            "auroc": 0.9136039060623686,
+            "auprc": 0.8963066427722586
+          },
+          "VespaG": {
+            "n": 28069,
+            "auroc": 0.8794588055734179,
+            "auprc": 0.8342210422514981
+          },
+          "VESM3_1.4B": {
+            "n": 28069,
+            "auroc": 0.9262012949722916,
+            "auprc": 0.8968525891479601
+          },
+          "VESM_35M": {
+            "n": 28069,
+            "auroc": 0.9320080283874913,
+            "auprc": 0.9034276966127809
+          },
+          "VESM_150M": {
+            "n": 28069,
+            "auroc": 0.936276744319597,
+            "auprc": 0.9097761756386481
+          },
+          "VESM_650M": {
+            "n": 28069,
+            "auroc": 0.9375273973258297,
+            "auprc": 0.9109617634875952
+          },
+          "VESM_3B": {
+            "n": 28069,
+            "auroc": 0.9385089154965975,
+            "auprc": 0.9118692589640289
+          },
+          "AlphaMissense": {
+            "n": 27956,
+            "auroc": 0.9433245538303257,
+            "auprc": 0.9122791432773629
+          },
+          "3D_VESM_35M": {
+            "n": 28069,
+            "auroc": 0.9405692461497952,
+            "auprc": 0.9157474415657749
+          },
+          "3D_VESM_150M": {
+            "n": 28069,
+            "auroc": 0.9411166056007066,
+            "auprc": 0.9171263885980946
+          },
+          "3D_VESM_650M": {
+            "n": 28069,
+            "auroc": 0.9449540118899997,
+            "auprc": 0.9212545987549573
+          },
+          "3D_VESM_3B": {
+            "n": 28069,
+            "auroc": 0.9446310089093756,
+            "auprc": 0.9207465641494683
+          }
+        }
+      },
+      "LR_Deg_1_2": {
+        "n_variants": 9428,
+        "pos_rate": 0.6220831565549427,
+        "models": {
+          "ESM2_35M": {
+            "n": 9428,
+            "auroc": 0.7224372212368334,
+            "auprc": 0.8353816242097262
+          },
+          "ESM2_150M": {
+            "n": 9428,
+            "auroc": 0.7996635640674652,
+            "auprc": 0.8818290855688005
+          },
+          "ESM2_650M": {
+            "n": 9428,
+            "auroc": 0.8459418447484913,
+            "auprc": 0.9015282407021726
+          },
+          "ESM2_3B": {
+            "n": 9428,
+            "auroc": 0.839348576194807,
+            "auprc": 0.8908752281315594
+          },
+          "ESM1b_650M": {
+            "n": 9428,
+            "auroc": 0.8847634312971794,
+            "auprc": 0.9212465740306833
+          },
+          "ESM1v": {
+            "n": 9428,
+            "auroc": 0.8666545835896501,
+            "auprc": 0.9182184797908365
+          },
+          "ESM1v_Ens5": {
+            "n": 9428,
+            "auroc": 0.883036197309709,
+            "auprc": 0.92884294356949
+          },
+          "ESMC_300M": {
+            "n": 9428,
+            "auroc": 0.8849113473013703,
+            "auprc": 0.9287634200797215
+          },
+          "ESMC_600M": {
+            "n": 9428,
+            "auroc": 0.8944432201854859,
+            "auprc": 0.9343610472152023
+          },
+          "ESM3_1.4B": {
+            "n": 9428,
+            "auroc": 0.8446243586697514,
+            "auprc": 0.9075224696361831
+          },
+          "DPLM2_650M": {
+            "n": 9428,
+            "auroc": 0.8008674931491346,
+            "auprc": 0.8717342665929448
+          },
+          "ProSST_2048": {
+            "n": 9428,
+            "auroc": 0.7879900196176532,
+            "auprc": 0.8724216394760831
+          },
+          "SaProt_650M": {
+            "n": 9428,
+            "auroc": 0.8989583430536303,
+            "auprc": 0.9333656049408809
+          },
+          "SaProt_1.3B": {
+            "n": 9428,
+            "auroc": 0.9038392122886569,
+            "auprc": 0.9373365166868426
+          },
+          "VespaG": {
+            "n": 9428,
+            "auroc": 0.8615558361381624,
+            "auprc": 0.9113358519072271
+          },
+          "VESM3_1.4B": {
+            "n": 9428,
+            "auroc": 0.8974096993371535,
+            "auprc": 0.9355701430233447
+          },
+          "VESM_35M": {
+            "n": 9428,
+            "auroc": 0.896912331174889,
+            "auprc": 0.9341520705428525
+          },
+          "VESM_150M": {
+            "n": 9428,
+            "auroc": 0.9070681215169933,
+            "auprc": 0.9401071198020126
+          },
+          "VESM_650M": {
+            "n": 9428,
+            "auroc": 0.9106559579499349,
+            "auprc": 0.9418892412340042
+          },
+          "VESM_3B": {
+            "n": 9428,
+            "auroc": 0.9129309979736321,
+            "auprc": 0.9429996450519857
+          },
+          "AlphaMissense": {
+            "n": 9371,
+            "auroc": 0.9279472972024333,
+            "auprc": 0.9511932458846414
+          },
+          "3D_VESM_35M": {
+            "n": 9428,
+            "auroc": 0.9196670382511934,
+            "auprc": 0.9477338101113197
+          },
+          "3D_VESM_150M": {
+            "n": 9428,
+            "auroc": 0.9217808110687686,
+            "auprc": 0.9489318056647323
+          },
+          "3D_VESM_650M": {
+            "n": 9428,
+            "auroc": 0.9253420647322738,
+            "auprc": 0.9514273558017109
+          },
+          "3D_VESM_3B": {
+            "n": 9428,
+            "auroc": 0.926572241606987,
+            "auprc": 0.9515031144750844
+          }
+        }
+      },
+      "LR_Deg_3_4": {
+        "n_variants": 8997,
+        "pos_rate": 0.6812270756918973,
+        "models": {
+          "ESM2_35M": {
+            "n": 8997,
+            "auroc": 0.7149040571915803,
+            "auprc": 0.8599836048808432
+          },
+          "ESM2_150M": {
+            "n": 8997,
+            "auroc": 0.8007668632081106,
+            "auprc": 0.9018540877868393
+          },
+          "ESM2_650M": {
+            "n": 8997,
+            "auroc": 0.8411774122748631,
+            "auprc": 0.9129158223144802
+          },
+          "ESM2_3B": {
+            "n": 8997,
+            "auroc": 0.8416287442032562,
+            "auprc": 0.913393495624208
+          },
+          "ESM1b_650M": {
+            "n": 8997,
+            "auroc": 0.8766814795244867,
+            "auprc": 0.9303010904989142
+          },
+          "ESM1v": {
+            "n": 8997,
+            "auroc": 0.8602769989621101,
+            "auprc": 0.9283208878417601
+          },
+          "ESM1v_Ens5": {
+            "n": 8997,
+            "auroc": 0.878298418042764,
+            "auprc": 0.9384731374403159
+          },
+          "ESMC_300M": {
+            "n": 8997,
+            "auroc": 0.8764891934063839,
+            "auprc": 0.9366966617428645
+          },
+          "ESMC_600M": {
+            "n": 8997,
+            "auroc": 0.888986966186998,
+            "auprc": 0.9406580191427627
+          },
+          "ESM3_1.4B": {
+            "n": 8997,
+            "auroc": 0.8474006273306158,
+            "auprc": 0.9254243329802707
+          },
+          "DPLM2_650M": {
+            "n": 8997,
+            "auroc": 0.793823229437389,
+            "auprc": 0.8924553049501855
+          },
+          "ProSST_2048": {
+            "n": 8997,
+            "auroc": 0.7818540443687132,
+            "auprc": 0.8949079327786014
+          },
+          "SaProt_650M": {
+            "n": 8997,
+            "auroc": 0.8981386476210111,
+            "auprc": 0.9459995754526648
+          },
+          "SaProt_1.3B": {
+            "n": 8997,
+            "auroc": 0.9017566417786991,
+            "auprc": 0.9484686614003949
+          },
+          "VespaG": {
+            "n": 8997,
+            "auroc": 0.8597409871855525,
+            "auprc": 0.9280577173930493
+          },
+          "VESM3_1.4B": {
+            "n": 8997,
+            "auroc": 0.8975500131642035,
+            "auprc": 0.9464880460079235
+          },
+          "VESM_35M": {
+            "n": 8997,
+            "auroc": 0.896425281596762,
+            "auprc": 0.9456183811429426
+          },
+          "VESM_150M": {
+            "n": 8997,
+            "auroc": 0.9045758236501912,
+            "auprc": 0.9495887369828769
+          },
+          "VESM_650M": {
+            "n": 8997,
+            "auroc": 0.9080799537056948,
+            "auprc": 0.9510777946131501
+          },
+          "VESM_3B": {
+            "n": 8997,
+            "auroc": 0.9092567106148537,
+            "auprc": 0.9515052572991014
+          },
+          "AlphaMissense": {
+            "n": 8923,
+            "auroc": 0.9224118873159156,
+            "auprc": 0.9555774171285726
+          },
+          "3D_VESM_35M": {
+            "n": 8997,
+            "auroc": 0.9201924715774947,
+            "auprc": 0.9569078937777238
+          },
+          "3D_VESM_150M": {
+            "n": 8997,
+            "auroc": 0.922512989553061,
+            "auprc": 0.9577550899729583
+          },
+          "3D_VESM_650M": {
+            "n": 8997,
+            "auroc": 0.9257085800341472,
+            "auprc": 0.9597934910171014
+          },
+          "3D_VESM_3B": {
+            "n": 8997,
+            "auroc": 0.9252565938778374,
+            "auprc": 0.9593318651980137
+          }
+        }
+      },
+      "LR_Hub_ge5": {
+        "n_variants": 7907,
+        "pos_rate": 0.7860123940811938,
+        "models": {
+          "ESM2_35M": {
+            "n": 7907,
+            "auroc": 0.7499174098355044,
+            "auprc": 0.9217093741725828
+          },
+          "ESM2_150M": {
+            "n": 7907,
+            "auroc": 0.8219573821437878,
+            "auprc": 0.9437886563364896
+          },
+          "ESM2_650M": {
+            "n": 7907,
+            "auroc": 0.851010101010101,
+            "auprc": 0.9487476697979874
+          },
+          "ESM2_3B": {
+            "n": 7907,
+            "auroc": 0.8463922790320833,
+            "auprc": 0.9454320280334011
+          },
+          "ESM1b_650M": {
+            "n": 7907,
+            "auroc": 0.8610021795815432,
+            "auprc": 0.9491847304996988
+          },
+          "ESM1v": {
+            "n": 7907,
+            "auroc": 0.8564297655523414,
+            "auprc": 0.951927708000247
+          },
+          "ESM1v_Ens5": {
+            "n": 7907,
+            "auroc": 0.871506155511051,
+            "auprc": 0.9573166746184478
+          },
+          "ESMC_300M": {
+            "n": 7907,
+            "auroc": 0.8718742214082076,
+            "auprc": 0.9588457723180002
+          },
+          "ESMC_600M": {
+            "n": 7907,
+            "auroc": 0.8858117514820585,
+            "auprc": 0.9610172376075313
+          },
+          "ESM3_1.4B": {
+            "n": 7907,
+            "auroc": 0.8562335366468298,
+            "auprc": 0.9551702898242878
+          },
+          "DPLM2_650M": {
+            "n": 7907,
+            "auroc": 0.809731755514094,
+            "auprc": 0.9366404455894894
+          },
+          "ProSST_2048": {
+            "n": 7907,
+            "auroc": 0.8142113566468678,
+            "auprc": 0.9433639932206752
+          },
+          "SaProt_650M": {
+            "n": 7907,
+            "auroc": 0.8945678304414888,
+            "auprc": 0.9642240565024289
+          },
+          "SaProt_1.3B": {
+            "n": 7907,
+            "auroc": 0.8970897546354145,
+            "auprc": 0.9653427714277325
+          },
+          "VespaG": {
+            "n": 7907,
+            "auroc": 0.8661435956248609,
+            "auprc": 0.9562186787708057
+          },
+          "VESM3_1.4B": {
+            "n": 7907,
+            "auroc": 0.8941423270551495,
+            "auprc": 0.9654792716355527
+          },
+          "VESM_35M": {
+            "n": 7907,
+            "auroc": 0.8892373651788075,
+            "auprc": 0.9629784787607916
+          },
+          "VESM_150M": {
+            "n": 7907,
+            "auroc": 0.8991308775953852,
+            "auprc": 0.9657946298736328
+          },
+          "VESM_650M": {
+            "n": 7907,
+            "auroc": 0.902993073267033,
+            "auprc": 0.9671619287410365
+          },
+          "VESM_3B": {
+            "n": 7907,
+            "auroc": 0.9047258976509589,
+            "auprc": 0.9675273501798052
+          },
+          "AlphaMissense": {
+            "n": 7856,
+            "auroc": 0.9141190831712172,
+            "auprc": 0.9688008928992698
+          },
+          "3D_VESM_35M": {
+            "n": 7907,
+            "auroc": 0.9134786482790624,
+            "auprc": 0.9705157946558123
+          },
+          "3D_VESM_150M": {
+            "n": 7907,
+            "auroc": 0.9136483931767306,
+            "auprc": 0.9700734925066846
+          },
+          "3D_VESM_650M": {
+            "n": 7907,
+            "auroc": 0.9161069839802658,
+            "auprc": 0.9714580300734607
+          },
+          "3D_VESM_3B": {
+            "n": 7907,
+            "auroc": 0.9171535064446005,
+            "auprc": 0.9717886298275236
+          }
+        }
+      },
+      "LR_Hub_ge3": {
+        "n_variants": 16904,
+        "pos_rate": 0.7302413629910081,
+        "models": {
+          "ESM2_35M": {
+            "n": 16904,
+            "auroc": 0.7343608408375117,
+            "auprc": 0.8927171926492269
+          },
+          "ESM2_150M": {
+            "n": 16904,
+            "auroc": 0.8136314005810054,
+            "auprc": 0.9243738080189972
+          },
+          "ESM2_650M": {
+            "n": 16904,
+            "auroc": 0.8486158219491535,
+            "auprc": 0.9321860183565212
+          },
+          "ESM2_3B": {
+            "n": 16904,
+            "auroc": 0.846704255068163,
+            "auprc": 0.9304265149984392
+          },
+          "ESM1b_650M": {
+            "n": 16904,
+            "auroc": 0.8721073026457913,
+            "auprc": 0.9400100879548394
+          },
+          "ESM1v": {
+            "n": 16904,
+            "auroc": 0.8611717746245067,
+            "auprc": 0.9406551452464242
+          },
+          "ESM1v_Ens5": {
+            "n": 16904,
+            "auroc": 0.8779991042597584,
+            "auprc": 0.9484406398776911
+          },
+          "ESMC_300M": {
+            "n": 16904,
+            "auroc": 0.8767385568384669,
+            "auprc": 0.9482706439158188
+          },
+          "ESMC_600M": {
+            "n": 16904,
+            "auroc": 0.8895832267398893,
+            "auprc": 0.951332400169892
+          },
+          "ESM3_1.4B": {
+            "n": 16904,
+            "auroc": 0.85421015679185,
+            "auprc": 0.9413250682908538
+          },
+          "DPLM2_650M": {
+            "n": 16904,
+            "auroc": 0.8038444435680094,
+            "auprc": 0.9155990437396214
+          },
+          "ProSST_2048": {
+            "n": 16904,
+            "auroc": 0.7997134590567475,
+            "auprc": 0.9208775270580196
+          },
+          "SaProt_650M": {
+            "n": 16904,
+            "auroc": 0.8988296217496106,
+            "auprc": 0.9557356706317588
+          },
+          "SaProt_1.3B": {
+            "n": 16904,
+            "auroc": 0.9020067637093381,
+            "auprc": 0.9574787078874073
+          },
+          "VespaG": {
+            "n": 16904,
+            "auroc": 0.8650523889012063,
+            "auprc": 0.9430443743868817
+          },
+          "VESM3_1.4B": {
+            "n": 16904,
+            "auroc": 0.8982341996537845,
+            "auprc": 0.9566293213299057
+          },
+          "VESM_35M": {
+            "n": 16904,
+            "auroc": 0.8955440298433217,
+            "auprc": 0.9549235666798234
+          },
+          "VESM_150M": {
+            "n": 16904,
+            "auroc": 0.9043721610612727,
+            "auprc": 0.9583263313144151
+          },
+          "VESM_650M": {
+            "n": 16904,
+            "auroc": 0.9078996667888938,
+            "auprc": 0.9597062787661289
+          },
+          "VESM_3B": {
+            "n": 16904,
+            "auroc": 0.9092829920921877,
+            "auprc": 0.9601265123487032
+          },
+          "AlphaMissense": {
+            "n": 16779,
+            "auroc": 0.9205496873126217,
+            "auprc": 0.9625516064869406
+          },
+          "3D_VESM_35M": {
+            "n": 16904,
+            "auroc": 0.9191149937180931,
+            "auprc": 0.9642422591723159
+          },
+          "3D_VESM_150M": {
+            "n": 16904,
+            "auroc": 0.9204826764334686,
+            "auprc": 0.964389019284762
+          },
+          "3D_VESM_650M": {
+            "n": 16904,
+            "auroc": 0.9233142779786472,
+            "auprc": 0.9660370486531591
+          },
+          "3D_VESM_3B": {
+            "n": 16904,
+            "auroc": 0.9234916850007391,
+            "auprc": 0.9660231235927867
+          }
+        }
+      },
+      "Catalytic_Shell_NonLocal_le10A": {
+        "n_variants": 5731,
+        "pos_rate": 0.8415634269760949,
+        "models": {
+          "ESM2_35M": {
+            "n": 5731,
+            "auroc": 0.7587710685125697,
+            "auprc": 0.9447113385764088
+          },
+          "ESM2_150M": {
+            "n": 5731,
+            "auroc": 0.8281115132062684,
+            "auprc": 0.9607527143774558
+          },
+          "ESM2_650M": {
+            "n": 5731,
+            "auroc": 0.8585334954298465,
+            "auprc": 0.965271133469465
+          },
+          "ESM2_3B": {
+            "n": 5731,
+            "auroc": 0.8514394133835577,
+            "auprc": 0.962508018517155
+          },
+          "ESM1b_650M": {
+            "n": 5731,
+            "auroc": 0.8706663007012105,
+            "auprc": 0.963837097442483
+          },
+          "ESM1v": {
+            "n": 5731,
+            "auroc": 0.871414368193522,
+            "auprc": 0.9672256794316896
+          },
+          "ESM1v_Ens5": {
+            "n": 5731,
+            "auroc": 0.8866170816964599,
+            "auprc": 0.9714507319202501
+          },
+          "ESMC_300M": {
+            "n": 5731,
+            "auroc": 0.8836149927705077,
+            "auprc": 0.9722989644309921
+          },
+          "ESMC_600M": {
+            "n": 5731,
+            "auroc": 0.8866153690877321,
+            "auprc": 0.9710373484155116
+          },
+          "ESM3_1.4B": {
+            "n": 5731,
+            "auroc": 0.8597564122354248,
+            "auprc": 0.9679811776865869
+          },
+          "DPLM2_650M": {
+            "n": 5731,
+            "auroc": 0.8097815761663322,
+            "auprc": 0.9493605173964478
+          },
+          "ProSST_2048": {
+            "n": 5731,
+            "auroc": 0.8176338871833844,
+            "auprc": 0.9600237251433772
+          },
+          "SaProt_650M": {
+            "n": 5731,
+            "auroc": 0.8940042481830363,
+            "auprc": 0.9748772648312038
+          },
+          "SaProt_1.3B": {
+            "n": 5731,
+            "auroc": 0.8942539465355522,
+            "auprc": 0.9745766593749683
+          },
+          "VespaG": {
+            "n": 5731,
+            "auroc": 0.8764663355927591,
+            "auprc": 0.9713412893231803
+          },
+          "VESM3_1.4B": {
+            "n": 5731,
+            "auroc": 0.9037864408885106,
+            "auprc": 0.9769679984481753
+          },
+          "VESM_35M": {
+            "n": 5731,
+            "auroc": 0.9013061267549672,
+            "auprc": 0.9761821658287291
+          },
+          "VESM_150M": {
+            "n": 5731,
+            "auroc": 0.9082101092324681,
+            "auprc": 0.9777569362328171
+          },
+          "VESM_650M": {
+            "n": 5731,
+            "auroc": 0.9099037650903665,
+            "auprc": 0.9781256526135779
+          },
+          "VESM_3B": {
+            "n": 5731,
+            "auroc": 0.9110060000675909,
+            "auprc": 0.978553358205831
+          },
+          "AlphaMissense": {
+            "n": 5721,
+            "auroc": 0.9260900195085173,
+            "auprc": 0.9815245902222994
+          },
+          "3D_VESM_35M": {
+            "n": 5731,
+            "auroc": 0.9148544602268316,
+            "auprc": 0.9800399681494261
+          },
+          "3D_VESM_150M": {
+            "n": 5731,
+            "auroc": 0.9151848795373857,
+            "auprc": 0.9794232544429338
+          },
+          "3D_VESM_650M": {
+            "n": 5731,
+            "auroc": 0.9184035563804493,
+            "auprc": 0.9809047472767655
+          },
+          "3D_VESM_3B": {
+            "n": 5731,
+            "auroc": 0.9174312513187087,
+            "auprc": 0.9802457974703183
+          }
+        }
+      }
+    }
+  },
+  "active_evolution_175": {
+    "n_assays": 175,
+    "models": {
+      "ESM2_35M": {
+        "rep_only": {
+          "R1_24": {
+            "recall": 0.020462295527779572,
+            "any_hit": 0.23542857142857143,
+            "max_z": 1.4855763948795422,
+            "mean_z": 0.3982861119354078
+          },
+          "R2_48": {
+            "recall": 0.05668334811882677,
+            "any_hit": 0.4251428571428571,
+            "max_z": 1.733859356573684,
+            "mean_z": 0.4826879910367368
+          },
+          "R3_72": {
+            "recall": 0.08399082630715106,
+            "any_hit": 0.5508571428571429,
+            "max_z": 1.840944418571934,
+            "mean_z": 0.5167111401593807
+          }
+        },
+        "rep+llr": {
+          "R1_24": {
+            "recall": 0.023434081579722214,
+            "any_hit": 0.256,
+            "max_z": 1.5141513535286932,
+            "mean_z": 0.44249266607547116
+          },
+          "R2_48": {
+            "recall": 0.07096352920598244,
+            "any_hit": 0.47542857142857153,
+            "max_z": 1.7695776573899669,
+            "mean_z": 0.5253279531064424
+          },
+          "R3_72": {
+            "recall": 0.11057673553983345,
+            "any_hit": 0.6228571428571428,
+            "max_z": 1.902875165828273,
+            "mean_z": 0.5658473589900765
+          }
+        }
+      },
+      "VESM_35M": {
+        "rep_only": {
+          "R1_24": {
+            "recall": 0.021659151874054417,
+            "any_hit": 0.22971428571428573,
+            "max_z": 1.4752159772877622,
+            "mean_z": 0.33957473637964436
+          },
+          "R2_48": {
+            "recall": 0.05243368415962887,
+            "any_hit": 0.42514285714285716,
+            "max_z": 1.7353802262713913,
+            "mean_z": 0.43036495722728285
+          },
+          "R3_72": {
+            "recall": 0.08473503662881735,
+            "any_hit": 0.5760000000000001,
+            "max_z": 1.8843332021017445,
+            "mean_z": 0.4768756118204133
+          }
+        },
+        "rep+llr": {
+          "R1_24": {
+            "recall": 0.021138725565319975,
+            "any_hit": 0.2342857142857143,
+            "max_z": 1.4890012104588193,
+            "mean_z": 0.4017387658520694
+          },
+          "R2_48": {
+            "recall": 0.054375310317022356,
+            "any_hit": 0.44685714285714295,
+            "max_z": 1.7539274995071705,
+            "mean_z": 0.4841074787132736
+          },
+          "R3_72": {
+            "recall": 0.08828646712141976,
+            "any_hit": 0.5931428571428571,
+            "max_z": 1.898385154094001,
+            "mean_z": 0.5302883889432906
+          }
+        }
+      },
+      "3D_VESM_35M": {
+        "rep_only": {
+          "R1_24": {
+            "recall": 0.02377893754895216,
+            "any_hit": 0.26399999999999996,
+            "max_z": 1.5210328806751643,
+            "mean_z": 0.43153190950373577
+          },
+          "R2_48": {
+            "recall": 0.058418071479654006,
+            "any_hit": 0.44342857142857156,
+            "max_z": 1.7558702537704207,
+            "mean_z": 0.5035202517685524
+          },
+          "R3_72": {
+            "recall": 0.09019267079479722,
+            "any_hit": 0.5782857142857143,
+            "max_z": 1.8907032410250753,
+            "mean_z": 0.543039250397573
+          }
+        },
+        "rep+llr": {
+          "R1_24": {
+            "recall": 0.024004252164575378,
+            "any_hit": 0.27199999999999996,
+            "max_z": 1.5330795922061808,
+            "mean_z": 0.49770527098764367
+          },
+          "R2_48": {
+            "recall": 0.06784324606371728,
+            "any_hit": 0.49942857142857144,
+            "max_z": 1.8237650632732851,
+            "mean_z": 0.5636648553061813
+          },
+          "R3_72": {
+            "recall": 0.10970918684535083,
+            "any_hit": 0.6342857142857142,
+            "max_z": 1.9577814542012162,
+            "mean_z": 0.6001931744166865
+          }
+        }
+      },
+      "ESM2_150M": {
+        "rep_only": {
+          "R1_24": {
+            "recall": 0.0213580161993925,
+            "any_hit": 0.24114285714285713,
+            "max_z": 1.5253233694477064,
+            "mean_z": 0.4414055214874378
+          },
+          "R2_48": {
+            "recall": 0.06134232208434704,
+            "any_hit": 0.44228571428571434,
+            "max_z": 1.7583784497233461,
+            "mean_z": 0.5200911835397288
+          },
+          "R3_72": {
+            "recall": 0.09456843739452842,
+            "any_hit": 0.5805714285714285,
+            "max_z": 1.9075252226433135,
+            "mean_z": 0.5508948763515417
+          }
+        },
+        "rep+llr": {
+          "R1_24": {
+            "recall": 0.027016664414984074,
+            "any_hit": 0.28,
+            "max_z": 1.5655753269239774,
+            "mean_z": 0.4901777709329028
+          },
+          "R2_48": {
+            "recall": 0.07827087161518523,
+            "any_hit": 0.5097142857142857,
+            "max_z": 1.8184246553471257,
+            "mean_z": 0.5709299056625107
+          },
+          "R3_72": {
+            "recall": 0.12101492666371566,
+            "any_hit": 0.6651428571428571,
+            "max_z": 1.96828769242371,
+            "mean_z": 0.6052899263737005
+          }
+        }
+      },
+      "VESM_150M": {
+        "rep_only": {
+          "R1_24": {
+            "recall": 0.02188825576247879,
+            "any_hit": 0.24114285714285713,
+            "max_z": 1.4655231572446485,
+            "mean_z": 0.31085957481645626
+          },
+          "R2_48": {
+            "recall": 0.05648340315348015,
+            "any_hit": 0.4342857142857144,
+            "max_z": 1.7298187724827936,
+            "mean_z": 0.4212611163504929
+          },
+          "R3_72": {
+            "recall": 0.08712558602748335,
+            "any_hit": 0.5725714285714286,
+            "max_z": 1.8661096876855479,
+            "mean_z": 0.4652581654235225
+          }
+        },
+        "rep+llr": {
+          "R1_24": {
+            "recall": 0.023401496659562104,
+            "any_hit": 0.2571428571428571,
+            "max_z": 1.4883279423618134,
+            "mean_z": 0.37573389524087547
+          },
+          "R2_48": {
+            "recall": 0.06176503501824033,
+            "any_hit": 0.4639999999999999,
+            "max_z": 1.7587090818691091,
+            "mean_z": 0.4867562868978408
+          },
+          "R3_72": {
+            "recall": 0.09649209556190767,
+            "any_hit": 0.6034285714285714,
+            "max_z": 1.8826010937935933,
+            "mean_z": 0.5222978216760784
+          }
+        }
+      },
+      "3D_VESM_150M": {
+        "rep_only": {
+          "R1_24": {
+            "recall": 0.020773574900153042,
+            "any_hit": 0.2251428571428571,
+            "max_z": 1.4676395304453635,
+            "mean_z": 0.3443014662927005
+          },
+          "R2_48": {
+            "recall": 0.05419544485337855,
+            "any_hit": 0.4262857142857143,
+            "max_z": 1.722629418921658,
+            "mean_z": 0.4371828430436627
+          },
+          "R3_72": {
+            "recall": 0.08872686967427254,
+            "any_hit": 0.5714285714285714,
+            "max_z": 1.852619007606745,
+            "mean_z": 0.48837368274287674
+          }
+        },
+        "rep+llr": {
+          "R1_24": {
+            "recall": 0.02588614043662405,
+            "any_hit": 0.26399999999999996,
+            "max_z": 1.5022526839264665,
+            "mean_z": 0.4296282670737433
+          },
+          "R2_48": {
+            "recall": 0.07115924048357843,
+            "any_hit": 0.4822857142857143,
+            "max_z": 1.7903716594573422,
+            "mean_z": 0.5238794711012729
+          },
+          "R3_72": {
+            "recall": 0.11335065818324384,
+            "any_hit": 0.6457142857142857,
+            "max_z": 1.9372337289462354,
+            "mean_z": 0.5707776132527952
+          }
+        }
+      },
+      "ESM2_650M": {
+        "rep_only": {
+          "R1_24": {
+            "recall": 0.02451440613394568,
+            "any_hit": 0.27314285714285713,
+            "max_z": 1.5275288139023828,
+            "mean_z": 0.4540642417397513
+          },
+          "R2_48": {
+            "recall": 0.06745030796946437,
+            "any_hit": 0.49600000000000005,
+            "max_z": 1.80125963429934,
+            "mean_z": 0.5481270000147419
+          },
+          "R3_72": {
+            "recall": 0.10911214190531135,
+            "any_hit": 0.6422857142857142,
+            "max_z": 1.9561750940223601,
+            "mean_z": 0.5908477585872272
+          }
+        },
+        "rep+llr": {
+          "R1_24": {
+            "recall": 0.028607228541194876,
+            "any_hit": 0.30057142857142854,
+            "max_z": 1.550594235123587,
+            "mean_z": 0.5099797244533292
+          },
+          "R2_48": {
+            "recall": 0.0858650452052956,
+            "any_hit": 0.568,
+            "max_z": 1.8546688291355335,
+            "mean_z": 0.6076913574565451
+          },
+          "R3_72": {
+            "recall": 0.13298604739755404,
+            "any_hit": 0.7234285714285714,
+            "max_z": 2.0231485014107458,
+            "mean_z": 0.6460132474860419
+          }
+        }
+      },
+      "VESM_650M": {
+        "rep_only": {
+          "R1_24": {
+            "recall": 0.022046101796897095,
+            "any_hit": 0.2525714285714286,
+            "max_z": 1.4828919018894728,
+            "mean_z": 0.4007381020708184
+          },
+          "R2_48": {
+            "recall": 0.06270556880431422,
+            "any_hit": 0.4582857142857143,
+            "max_z": 1.7662631160039526,
+            "mean_z": 0.49705734973245513
+          },
+          "R3_72": {
+            "recall": 0.0984787963165793,
+            "any_hit": 0.6068571428571428,
+            "max_z": 1.917453959036402,
+            "mean_z": 0.5430233290668309
+          }
+        },
+        "rep+llr": {
+          "R1_24": {
+            "recall": 0.02234360816611284,
+            "any_hit": 0.2571428571428571,
+            "max_z": 1.5065934668467058,
+            "mean_z": 0.4499709748254066
+          },
+          "R2_48": {
+            "recall": 0.06399551091460277,
+            "any_hit": 0.48685714285714293,
+            "max_z": 1.788439568176453,
+            "mean_z": 0.5440829637460916
+          },
+          "R3_72": {
+            "recall": 0.10699695890527534,
+            "any_hit": 0.6502857142857142,
+            "max_z": 1.9539638361799698,
+            "mean_z": 0.5874105689026689
+          }
+        }
+      },
+      "3D_VESM_650M": {
+        "rep_only": {
+          "R1_24": {
+            "recall": 0.024502081952392996,
+            "any_hit": 0.2651428571428571,
+            "max_z": 1.5015923290059072,
+            "mean_z": 0.4548023752180591
+          },
+          "R2_48": {
+            "recall": 0.06444807979255697,
+            "any_hit": 0.4754285714285714,
+            "max_z": 1.7636979921443774,
+            "mean_z": 0.5397220544229081
+          },
+          "R3_72": {
+            "recall": 0.10317713662023964,
+            "any_hit": 0.6068571428571428,
+            "max_z": 1.9172137179335609,
+            "mean_z": 0.5753466946028551
+          }
+        },
+        "rep+llr": {
+          "R1_24": {
+            "recall": 0.027351624961404683,
+            "any_hit": 0.27885714285714286,
+            "max_z": 1.518190766228878,
+            "mean_z": 0.5126581351088211
+          },
+          "R2_48": {
+            "recall": 0.07474914255859673,
+            "any_hit": 0.528,
+            "max_z": 1.8182597201901864,
+            "mean_z": 0.6021989076847938
+          },
+          "R3_72": {
+            "recall": 0.11780278149729757,
+            "any_hit": 0.6582857142857143,
+            "max_z": 1.9605665430665464,
+            "mean_z": 0.6357201289598686
+          }
+        }
+      },
+      "ESM2_3B": {
+        "rep_only": {
+          "R1_24": {
+            "recall": 0.02731754046022885,
+            "any_hit": 0.304,
+            "max_z": 1.559234315970225,
+            "mean_z": 0.4546354730475371
+          },
+          "R2_48": {
+            "recall": 0.0748410696063497,
+            "any_hit": 0.5234285714285715,
+            "max_z": 1.7950225888698754,
+            "mean_z": 0.5472676361321278
+          },
+          "R3_72": {
+            "recall": 0.11501455899648642,
+            "any_hit": 0.6399999999999999,
+            "max_z": 1.9180681746637902,
+            "mean_z": 0.5758077170062351
+          }
+        },
+        "rep+llr": {
+          "R1_24": {
+            "recall": 0.028500362953123214,
+            "any_hit": 0.31085714285714283,
+            "max_z": 1.5827139525426355,
+            "mean_z": 0.5045447669019857
+          },
+          "R2_48": {
+            "recall": 0.08267153171466989,
+            "any_hit": 0.5588571428571428,
+            "max_z": 1.8388063544107094,
+            "mean_z": 0.5762963719305324
+          },
+          "R3_72": {
+            "recall": 0.1309688703025755,
+            "any_hit": 0.7005714285714285,
+            "max_z": 1.9846674543569198,
+            "mean_z": 0.6094381857228834
+          }
+        }
+      },
+      "VESM_3B": {
+        "rep_only": {
+          "R1_24": {
+            "recall": 0.025979877535728987,
+            "any_hit": 0.28228571428571425,
+            "max_z": 1.5310552265639759,
+            "mean_z": 0.43426212116491114
+          },
+          "R2_48": {
+            "recall": 0.06822363488946849,
+            "any_hit": 0.49942857142857144,
+            "max_z": 1.7978625921792537,
+            "mean_z": 0.5274705983654592
+          },
+          "R3_72": {
+            "recall": 0.11073671096826009,
+            "any_hit": 0.6388571428571428,
+            "max_z": 1.9370356528510846,
+            "mean_z": 0.5587296090896038
+          }
+        },
+        "rep+llr": {
+          "R1_24": {
+            "recall": 0.02637137922188557,
+            "any_hit": 0.29028571428571426,
+            "max_z": 1.5433654707909714,
+            "mean_z": 0.4837260677676818
+          },
+          "R2_48": {
+            "recall": 0.07140094192327615,
+            "any_hit": 0.5314285714285715,
+            "max_z": 1.8169656424249627,
+            "mean_z": 0.5671420310324561
+          },
+          "R3_72": {
+            "recall": 0.114292076142673,
+            "any_hit": 0.6822857142857143,
+            "max_z": 1.9614004507990035,
+            "mean_z": 0.6010274886723334
+          }
+        }
+      },
+      "3D_VESM_3B": {
+        "rep_only": {
+          "R1_24": {
+            "recall": 0.026055493492110882,
+            "any_hit": 0.2834285714285714,
+            "max_z": 1.5183685942379497,
+            "mean_z": 0.46891253784243
+          },
+          "R2_48": {
+            "recall": 0.072603173817856,
+            "any_hit": 0.5131428571428572,
+            "max_z": 1.808592087597638,
+            "mean_z": 0.5581548322462817
+          },
+          "R3_72": {
+            "recall": 0.11235804057036984,
+            "any_hit": 0.6514285714285715,
+            "max_z": 2.0072939436239112,
+            "mean_z": 0.5887092455344421
+          }
+        },
+        "rep+llr": {
+          "R1_24": {
+            "recall": 0.02754939536245841,
+            "any_hit": 0.3017142857142857,
+            "max_z": 1.5375515964450266,
+            "mean_z": 0.5259723014512039
+          },
+          "R2_48": {
+            "recall": 0.07633330259252276,
+            "any_hit": 0.5542857142857143,
+            "max_z": 1.8238644725062452,
+            "mean_z": 0.6123787050204631
+          },
+          "R3_72": {
+            "recall": 0.12735838112105463,
+            "any_hit": 0.6982857142857142,
+            "max_z": 1.9822061538159452,
+            "mean_z": 0.6477550380677496
+          }
+        }
+      }
+    },
+    "paired_tests": {
+      "3D_VESM_35M": {
+        "rep_only": {
+          "R1_24_recall": {
+            "base": 0.021659151874054417,
+            "new": 0.02377893754895216,
+            "rel_pct": 9.787020688640368,
+            "win_rate": 0.36,
+            "wilcoxon_p": 0.053109883547490105
+          },
+          "R1_24_max_z": {
+            "base": 1.4752159772877622,
+            "new": 1.5210328806751643,
+            "rel_pct": 3.1057759740128477,
+            "win_rate": 0.5942857142857143,
+            "wilcoxon_p": 0.00019166791233359788
+          },
+          "R2_48_recall": {
+            "base": 0.05243368415962887,
+            "new": 0.058418071479654006,
+            "rel_pct": 11.413249738100228,
+            "win_rate": 0.41714285714285715,
+            "wilcoxon_p": 0.062366277376162994
+          },
+          "R2_48_max_z": {
+            "base": 1.7353802262713913,
+            "new": 1.7558702537704207,
+            "rel_pct": 1.1807226559826578,
+            "win_rate": 0.5371428571428571,
+            "wilcoxon_p": 0.03956166114699657
+          },
+          "R3_72_recall": {
+            "base": 0.08473503662881735,
+            "new": 0.09019267079479722,
+            "rel_pct": 6.440823516589833,
+            "win_rate": 0.41714285714285715,
+            "wilcoxon_p": 0.23714882281769195
+          },
+          "R3_72_max_z": {
+            "base": 1.8843332021017445,
+            "new": 1.8907032410250753,
+            "rel_pct": 0.33805268177760084,
+            "win_rate": 0.5257142857142857,
+            "wilcoxon_p": 0.11719896510505151
+          }
+        },
+        "rep+llr": {
+          "R1_24_recall": {
+            "base": 0.021138725565319975,
+            "new": 0.024004252164575378,
+            "rel_pct": 13.55581532292829,
+            "win_rate": 0.36,
+            "wilcoxon_p": 0.04633360675391727
+          },
+          "R1_24_max_z": {
+            "base": 1.4890012104588193,
+            "new": 1.5330795922061808,
+            "rel_pct": 2.9602650043366596,
+            "win_rate": 0.6285714285714286,
+            "wilcoxon_p": 0.00011292702819055683
+          },
+          "R2_48_recall": {
+            "base": 0.054375310317022356,
+            "new": 0.06784324606371728,
+            "rel_pct": 24.768476111995152,
+            "win_rate": 0.5142857142857142,
+            "wilcoxon_p": 0.0016147802044303044
+          },
+          "R2_48_max_z": {
+            "base": 1.7539274995071705,
+            "new": 1.8237650632732851,
+            "rel_pct": 3.9817816748832557,
+            "win_rate": 0.6057142857142858,
+            "wilcoxon_p": 0.0008305809674493009
+          },
+          "R3_72_recall": {
+            "base": 0.08828646712141976,
+            "new": 0.10970918684535083,
+            "rel_pct": 24.265009601605826,
+            "win_rate": 0.5428571428571428,
+            "wilcoxon_p": 0.0005029305430223238
+          },
+          "R3_72_max_z": {
+            "base": 1.898385154094001,
+            "new": 1.9577814542012162,
+            "rel_pct": 3.1287802677514076,
+            "win_rate": 0.5771428571428572,
+            "wilcoxon_p": 0.0027951572923577738
+          }
+        }
+      },
+      "3D_VESM_150M": {
+        "rep_only": {
+          "R1_24_recall": {
+            "base": 0.02188825576247879,
+            "new": 0.020773574900153042,
+            "rel_pct": -5.092597941205312,
+            "win_rate": 0.24,
+            "wilcoxon_p": 0.9711720450343552
+          },
+          "R1_24_max_z": {
+            "base": 1.4655231572446485,
+            "new": 1.4676395304453635,
+            "rel_pct": 0.14441076486939597,
+            "win_rate": 0.46285714285714286,
+            "wilcoxon_p": 0.19756171798336364
+          },
+          "R2_48_recall": {
+            "base": 0.05648340315348015,
+            "new": 0.05419544485337855,
+            "rel_pct": -4.05067360032223,
+            "win_rate": 0.2914285714285714,
+            "wilcoxon_p": 0.9456528525394405
+          },
+          "R2_48_max_z": {
+            "base": 1.7298187724827936,
+            "new": 1.722629418921658,
+            "rel_pct": -0.4156131078874137,
+            "win_rate": 0.44,
+            "wilcoxon_p": 0.602210081227644
+          },
+          "R3_72_recall": {
+            "base": 0.08712558602748335,
+            "new": 0.08872686967427254,
+            "rel_pct": 1.8379028707870892,
+            "win_rate": 0.35428571428571426,
+            "wilcoxon_p": 0.5302146229907065
+          },
+          "R3_72_max_z": {
+            "base": 1.8661096876855479,
+            "new": 1.852619007606745,
+            "rel_pct": -0.7229307134423935,
+            "win_rate": 0.45714285714285713,
+            "wilcoxon_p": 0.5323212758861843
+          }
+        },
+        "rep+llr": {
+          "R1_24_recall": {
+            "base": 0.023401496659562104,
+            "new": 0.02588614043662405,
+            "rel_pct": 10.61745670889258,
+            "win_rate": 0.32571428571428573,
+            "wilcoxon_p": 0.14255809817349147
+          },
+          "R1_24_max_z": {
+            "base": 1.4883279423618134,
+            "new": 1.5022526839264665,
+            "rel_pct": 0.9355963271479029,
+            "win_rate": 0.5142857142857142,
+            "wilcoxon_p": 0.025538504737467497
+          },
+          "R2_48_recall": {
+            "base": 0.06176503501824033,
+            "new": 0.07115924048357843,
+            "rel_pct": 15.209584941648323,
+            "win_rate": 0.44,
+            "wilcoxon_p": 0.0582247746473955
+          },
+          "R2_48_max_z": {
+            "base": 1.7587090818691091,
+            "new": 1.7903716594573422,
+            "rel_pct": 1.8003305898996569,
+            "win_rate": 0.5485714285714286,
+            "wilcoxon_p": 0.021645413625079914
+          },
+          "R3_72_recall": {
+            "base": 0.09649209556190767,
+            "new": 0.11335065818324384,
+            "rel_pct": 17.471444187384243,
+            "win_rate": 0.5142857142857142,
+            "wilcoxon_p": 0.00031976337338202444
+          },
+          "R3_72_max_z": {
+            "base": 1.8826010937935933,
+            "new": 1.9372337289462354,
+            "rel_pct": 2.901976171837495,
+            "win_rate": 0.5485714285714286,
+            "wilcoxon_p": 0.009487246522251703
+          }
+        }
+      },
+      "3D_VESM_650M": {
+        "rep_only": {
+          "R1_24_recall": {
+            "base": 0.022046101796897095,
+            "new": 0.024502081952392996,
+            "rel_pct": 11.140201465646737,
+            "win_rate": 0.2914285714285714,
+            "wilcoxon_p": 0.05340021054753265
+          },
+          "R1_24_max_z": {
+            "base": 1.4828919018894728,
+            "new": 1.5015923290059072,
+            "rel_pct": 1.2610782412802113,
+            "win_rate": 0.49714285714285716,
+            "wilcoxon_p": 0.06835767076650728
+          },
+          "R2_48_recall": {
+            "base": 0.06270556880431422,
+            "new": 0.06444807979255697,
+            "rel_pct": 2.7788775725496206,
+            "win_rate": 0.4057142857142857,
+            "wilcoxon_p": 0.20935200956906064
+          },
+          "R2_48_max_z": {
+            "base": 1.7662631160039526,
+            "new": 1.7636979921443774,
+            "rel_pct": -0.14522886405388125,
+            "win_rate": 0.45714285714285713,
+            "wilcoxon_p": 0.5098813211589879
+          },
+          "R3_72_recall": {
+            "base": 0.0984787963165793,
+            "new": 0.10317713662023964,
+            "rel_pct": 4.770915648234175,
+            "win_rate": 0.4514285714285714,
+            "wilcoxon_p": 0.11805050241441051
+          },
+          "R3_72_max_z": {
+            "base": 1.917453959036402,
+            "new": 1.9172137179335609,
+            "rel_pct": -0.012529171910957704,
+            "win_rate": 0.4228571428571429,
+            "wilcoxon_p": 0.4972557835836197
+          }
+        },
+        "rep+llr": {
+          "R1_24_recall": {
+            "base": 0.02234360816611284,
+            "new": 0.027351624961404683,
+            "rel_pct": 22.41364401872743,
+            "win_rate": 0.34285714285714286,
+            "wilcoxon_p": 0.000771299538234648
+          },
+          "R1_24_max_z": {
+            "base": 1.5065934668467058,
+            "new": 1.518190766228878,
+            "rel_pct": 0.7697696583302882,
+            "win_rate": 0.5371428571428571,
+            "wilcoxon_p": 0.022653778362876506
+          },
+          "R2_48_recall": {
+            "base": 0.06399551091460277,
+            "new": 0.07474914255859673,
+            "rel_pct": 16.80372809015287,
+            "win_rate": 0.48,
+            "wilcoxon_p": 0.00035651666224541955
+          },
+          "R2_48_max_z": {
+            "base": 1.788439568176453,
+            "new": 1.8182597201901864,
+            "rel_pct": 1.667383821312951,
+            "win_rate": 0.5142857142857142,
+            "wilcoxon_p": 0.09868007067005652
+          },
+          "R3_72_recall": {
+            "base": 0.10699695890527534,
+            "new": 0.11780278149729757,
+            "rel_pct": 10.099186652200686,
+            "win_rate": 0.52,
+            "wilcoxon_p": 0.01127373074347128
+          },
+          "R3_72_max_z": {
+            "base": 1.9539638361799698,
+            "new": 1.9605665430665464,
+            "rel_pct": 0.3379134641245507,
+            "win_rate": 0.46285714285714286,
+            "wilcoxon_p": 0.47243559555375236
+          }
+        }
+      },
+      "3D_VESM_3B": {
+        "rep_only": {
+          "R1_24_recall": {
+            "base": 0.025979877535728987,
+            "new": 0.026055493492110882,
+            "rel_pct": 0.2910558615139891,
+            "win_rate": 0.17714285714285713,
+            "wilcoxon_p": 0.5652599928622066
+          },
+          "R1_24_max_z": {
+            "base": 1.5310552265639759,
+            "new": 1.5183685942379497,
+            "rel_pct": -0.8286201637871526,
+            "win_rate": 0.38285714285714284,
+            "wilcoxon_p": 0.6172883542402017
+          },
+          "R2_48_recall": {
+            "base": 0.06822363488946849,
+            "new": 0.072603173817856,
+            "rel_pct": 6.419386676601091,
+            "win_rate": 0.37142857142857144,
+            "wilcoxon_p": 0.014780216352775441
+          },
+          "R2_48_max_z": {
+            "base": 1.7978625921792537,
+            "new": 1.808592087597638,
+            "rel_pct": 0.5967917384263943,
+            "win_rate": 0.46285714285714286,
+            "wilcoxon_p": 0.13072770757485724
+          },
+          "R3_72_recall": {
+            "base": 0.11073671096826009,
+            "new": 0.11235804057036984,
+            "rel_pct": 1.4641301768249848,
+            "win_rate": 0.4342857142857143,
+            "wilcoxon_p": 0.18206958078260882
+          },
+          "R3_72_max_z": {
+            "base": 1.9370356528510846,
+            "new": 2.0072939436239112,
+            "rel_pct": 3.627103645171159,
+            "win_rate": 0.4857142857142857,
+            "wilcoxon_p": 0.08283407905535384
+          }
+        },
+        "rep+llr": {
+          "R1_24_recall": {
+            "base": 0.02637137922188557,
+            "new": 0.02754939536245841,
+            "rel_pct": 4.467025143664882,
+            "win_rate": 0.2571428571428571,
+            "wilcoxon_p": 0.10211795490820835
+          },
+          "R1_24_max_z": {
+            "base": 1.5433654707909714,
+            "new": 1.5375515964450266,
+            "rel_pct": -0.3767010767038337,
+            "win_rate": 0.49142857142857144,
+            "wilcoxon_p": 0.1936852699335616
+          },
+          "R2_48_recall": {
+            "base": 0.07140094192327615,
+            "new": 0.07633330259252276,
+            "rel_pct": 6.907977032777346,
+            "win_rate": 0.4514285714285714,
+            "wilcoxon_p": 0.031465843917406075
+          },
+          "R2_48_max_z": {
+            "base": 1.8169656424249627,
+            "new": 1.8238644725062452,
+            "rel_pct": 0.3796896275966466,
+            "win_rate": 0.5542857142857143,
+            "wilcoxon_p": 0.010721835239565679
+          },
+          "R3_72_recall": {
+            "base": 0.114292076142673,
+            "new": 0.12735838112105463,
+            "rel_pct": 11.432380458353663,
+            "win_rate": 0.5542857142857143,
+            "wilcoxon_p": 0.0014412975007352803
+          },
+          "R3_72_max_z": {
+            "base": 1.9614004507990035,
+            "new": 1.9822061538159452,
+            "rel_pct": 1.0607575321228468,
+            "win_rate": 0.5542857142857143,
+            "wilcoxon_p": 0.014422429442639178
+          }
+        }
+      }
+    }
+  },
+  "pareto_dominance": {
+    "ESM2_35M": {
+      "dms_sp": 0.3324975364118657,
+      "dms_auc": 0.6849044148142753,
+      "cv_ov": 0.7364815283586096,
+      "bcv_pp": 0.7372556125817615,
+      "h_vep": 0.7186925437571191,
+      "h_sp_clin": 0.4583032545776913,
+      "pareto_dominates_count": 0,
+      "is_pareto_nondominated": false
+    },
+    "ESM2_150M": {
+      "dms_sp": 0.40869508858542275,
+      "dms_auc": 0.7290441491752284,
+      "cv_ov": 0.822116666531064,
+      "bcv_pp": 0.8239004592106062,
+      "h_vep": 0.78910607076102,
+      "h_sp_clin": 0.5463658728359623,
+      "pareto_dominates_count": 2,
+      "is_pareto_nondominated": false
+    },
+    "ESM2_650M": {
+      "dms_sp": 0.44410899341623294,
+      "dms_auc": 0.7481932859225673,
+      "cv_ov": 0.874450781783936,
+      "bcv_pp": 0.872147786470062,
+      "h_vep": 0.8271931175894717,
+      "h_sp_clin": 0.5885305686218374,
+      "pareto_dominates_count": 3,
+      "is_pareto_nondominated": false
+    },
+    "ESM2_3B": {
+      "dms_sp": 0.4343832735682707,
+      "dms_auc": 0.7428988871056311,
+      "cv_ov": 0.8736472437717643,
+      "bcv_pp": 0.8808330456752308,
+      "h_vep": 0.8273593685558556,
+      "h_sp_clin": 0.5818345412070242,
+      "pareto_dominates_count": 3,
+      "is_pareto_nondominated": false
+    },
+    "ESM1v": {
+      "dms_sp": 0.4071488254478573,
+      "dms_auc": 0.7283869614135897,
+      "cv_ov": 0.884820592434992,
+      "bcv_pp": 0.8584680280453721,
+      "h_vep": 0.817898903621425,
+      "h_sp_clin": 0.5523381714434182,
+      "pareto_dominates_count": 2,
+      "is_pareto_nondominated": false
+    },
+    "ESMC_300M": {
+      "dms_sp": 0.43461408054398665,
+      "dms_auc": 0.7441337672624672,
+      "cv_ov": 0.9029478873425653,
+      "bcv_pp": 0.8811765833856388,
+      "h_vep": 0.8365460541392835,
+      "h_sp_clin": 0.5821165343144951,
+      "pareto_dominates_count": 5,
+      "is_pareto_nondominated": false
+    },
+    "ESMC_600M": {
+      "dms_sp": 0.43716925897224485,
+      "dms_auc": 0.7448965236204298,
+      "cv_ov": 0.9101485450499559,
+      "bcv_pp": 0.8930910675856527,
+      "h_vep": 0.8424844154569074,
+      "h_sp_clin": 0.5870008334705573,
+      "pareto_dominates_count": 8,
+      "is_pareto_nondominated": false
+    },
+    "ESM3_1.4B": {
+      "dms_sp": 0.4530909646037523,
+      "dms_auc": 0.7515543694524699,
+      "cv_ov": 0.8647136277744328,
+      "bcv_pp": 0.8432278916611785,
+      "h_vep": 0.8167828227532529,
+      "h_sp_clin": 0.589452104267578,
+      "pareto_dominates_count": 3,
+      "is_pareto_nondominated": false
+    },
+    "VESM_35M": {
+      "dms_sp": 0.45203666015450206,
+      "dms_auc": 0.7547849202061904,
+      "cv_ov": 0.9285022745671558,
+      "bcv_pp": 0.8974398473224444,
+      "h_vep": 0.8532023226233854,
+      "h_sp_clin": 0.6012341956684775,
+      "pareto_dominates_count": 10,
+      "is_pareto_nondominated": false
+    },
+    "VESM_150M": {
+      "dms_sp": 0.4684770517194894,
+      "dms_auc": 0.7638710466694553,
+      "cv_ov": 0.9343749816936244,
+      "bcv_pp": 0.906587290411212,
+      "h_vep": 0.8614764861709521,
+      "h_sp_clin": 0.6177388619940455,
+      "pareto_dominates_count": 12,
+      "is_pareto_nondominated": false
+    },
+    "VESM_650M": {
+      "dms_sp": 0.4808637338161517,
+      "dms_auc": 0.7704034528447554,
+      "cv_ov": 0.9359701834909038,
+      "bcv_pp": 0.9119400837268381,
+      "h_vep": 0.8663022575610623,
+      "h_sp_clin": 0.629692291411265,
+      "pareto_dominates_count": 15,
+      "is_pareto_nondominated": false
+    },
+    "VESM_3B": {
+      "dms_sp": 0.4853037076178526,
+      "dms_auc": 0.7725722508641588,
+      "cv_ov": 0.9370954321525043,
+      "bcv_pp": 0.9140239410315572,
+      "h_vep": 0.8681641412831499,
+      "h_sp_clin": 0.6339890559044208,
+      "pareto_dominates_count": 18,
+      "is_pareto_nondominated": false
+    },
+    "VESM3_1.4B": {
+      "dms_sp": 0.48425556880008686,
+      "dms_auc": 0.7711363341574372,
+      "cv_ov": 0.9269880291559541,
+      "bcv_pp": 0.8993427141877233,
+      "h_vep": 0.860221638660041,
+      "h_sp_clin": 0.6295349205908588,
+      "pareto_dominates_count": 14,
+      "is_pareto_nondominated": false
+    },
+    "ProSST_2048": {
+      "dms_sp": 0.5096977729779899,
+      "dms_auc": 0.7820194967155086,
+      "cv_ov": 0.8094240087097666,
+      "bcv_pp": 0.7959664256914913,
+      "h_vep": 0.7956459448018639,
+      "h_sp_clin": 0.6214497034591728,
+      "pareto_dominates_count": 1,
+      "is_pareto_nondominated": false
+    },
+    "SaProt_650M": {
+      "dms_sp": 0.4717685423570439,
+      "dms_auc": 0.7619766492222253,
+      "cv_ov": 0.9195939132318482,
+      "bcv_pp": 0.8792676746374104,
+      "h_vep": 0.8481469786095868,
+      "h_sp_clin": 0.614063226414694,
+      "pareto_dominates_count": 7,
+      "is_pareto_nondominated": false
+    },
+    "SaProt_1.3B": {
+      "dms_sp": 0.47058785546877435,
+      "dms_auc": 0.7618650267194707,
+      "cv_ov": 0.9215043955641617,
+      "bcv_pp": 0.8806530042643805,
+      "h_vep": 0.849071463786988,
+      "h_sp_clin": 0.6133985746564079,
+      "pareto_dominates_count": 7,
+      "is_pareto_nondominated": false
+    },
+    "VespaG": {
+      "dms_sp": 0.482445656957286,
+      "dms_auc": 0.7714348804433117,
+      "cv_ov": 0.8819890034619391,
+      "bcv_pp": 0.892672816493869,
+      "h_vep": 0.8449947430097694,
+      "h_sp_clin": 0.6263694826532965,
+      "pareto_dominates_count": 6,
+      "is_pareto_nondominated": false
+    },
+    "3D_VESM_35M": {
+      "dms_sp": 0.509751666987925,
+      "dms_auc": 0.7835702835923001,
+      "cv_ov": 0.9420530910315033,
+      "bcv_pp": 0.9169572667782772,
+      "h_vep": 0.8750732670606142,
+      "h_sp_clin": 0.655242964047375,
+      "pareto_dominates_count": 20,
+      "is_pareto_nondominated": false
+    },
+    "3D_VESM_150M": {
+      "dms_sp": 0.5085388855414182,
+      "dms_auc": 0.7825593509942376,
+      "cv_ov": 0.9431666759893579,
+      "bcv_pp": 0.9218336530739936,
+      "h_vep": 0.8764470411917105,
+      "h_sp_clin": 0.6554771514875503,
+      "pareto_dominates_count": 19,
+      "is_pareto_nondominated": false
+    },
+    "3D_VESM_650M": {
+      "dms_sp": 0.5147834257643653,
+      "dms_auc": 0.7859385875240295,
+      "cv_ov": 0.9458546890763824,
+      "bcv_pp": 0.9228307748847908,
+      "h_vep": 0.8789325522986436,
+      "h_sp_clin": 0.6608977394372753,
+      "pareto_dominates_count": 22,
+      "is_pareto_nondominated": true
+    },
+    "3D_VESM_3B": {
+      "dms_sp": 0.513870081238412,
+      "dms_auc": 0.7853158870921224,
+      "cv_ov": 0.9458756320784651,
+      "bcv_pp": 0.9236614171271462,
+      "h_vep": 0.8789297216155821,
+      "h_sp_clin": 0.6603569633021202,
+      "pareto_dominates_count": 22,
+      "is_pareto_nondominated": true
+    },
+    "ESM1b_650M": {
+      "dms_sp": 0.4190701293133881,
+      "dms_auc": 0.734471006817469,
+      "cv_ov": 0.9090175456438963,
+      "bcv_pp": 0.890975379332956,
+      "h_vep": 0.8370586212333622,
+      "h_sp_clin": 0.5700277814286279,
+      "pareto_dominates_count": 4,
+      "is_pareto_nondominated": false
+    },
+    "ESM1v_Ens5": {
+      "dms_sp": 0.4362795387076619,
+      "dms_auc": 0.7436815579068836,
+      "cv_ov": 0.9006539525498747,
+      "bcv_pp": 0.8790790668242243,
+      "h_vep": 0.8350684182779423,
+      "h_sp_clin": 0.5831477562828585,
+      "pareto_dominates_count": 4,
+      "is_pareto_nondominated": false
+    },
+    "DPLM2_650M": {
+      "dms_sp": 0.33082666691391194,
+      "dms_auc": 0.68423552583198,
+      "cv_ov": 0.8117879516589646,
+      "bcv_pp": 0.7698164400464487,
+      "h_vep": 0.7514380995820172,
+      "h_sp_clin": 0.46277636299278985,
+      "pareto_dominates_count": 0,
+      "is_pareto_nondominated": false
+    }
+  }
+}

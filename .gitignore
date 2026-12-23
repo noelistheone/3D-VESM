@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large model weights, binary caches, and full proteome dump
+checkpoints/
+*.pth
+*.safetensors
+*.bin
+cache/
+tmp/
+*_tmp/
+*.tmp
+3D_VESM_human_proteome_missense_Zenodo.csv.gz
+DMS_variant_data.csv
+*.pdb
+*.pdb.gz
+
+# Keep compact normalization statistics
+!data/expert_normalization_stats.pt
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
