@@ -818,6 +818,123 @@
         "mean_top1_enrichment": 3.1307768020446014,
         "mean_mcc": 0.4243647032776585
       }
+    },
+    "ESMC_6B": {
+      "ClinVar": {
+        "n_variants": 62727,
+        "n_proteins_dual": 2525,
+        "overall_auroc": 0.9295541075438539,
+        "per_protein_auroc": 0.9218131685607976,
+        "per_protein_median_auroc": 1.0,
+        "overall_auprc": 0.9306116972617126,
+        "per_protein_auprc": 0.8921503971990592,
+        "fmax": 0.8638210131101126,
+        "recall_at_90prec": 0.7939375,
+        "recall_at_95prec": 0.61296875,
+        "fpr_at_90sens": 0.19403130797018908
+      },
+      "BalancedClinVar": {
+        "n_variants": 27468,
+        "n_proteins_dual": 2400,
+        "overall_auroc": 0.9181641397499251,
+        "per_protein_auroc": 0.9218876876430867,
+        "per_protein_median_auroc": 1.0,
+        "overall_auprc": 0.9186788335609746,
+        "per_protein_auprc": 0.9478402050506569,
+        "fmax": 0.8538417099942229,
+        "recall_at_90prec": 0.7647444298820446,
+        "recall_at_95prec": 0.564729867482161,
+        "fpr_at_90sens": 0.22833843017329256
+      },
+      "DMS": {
+        "n_assays": 217,
+        "mean_spearman": 0.4377731036526779,
+        "mean_abs_spearman": 0.4377731036526779,
+        "mean_bin_auroc": 0.7451130165697646,
+        "mean_ndcg_at_10pct": 0.7758674814476405,
+        "mean_top10_recall": 0.21704687312647802,
+        "mean_top5_recall": 0.12350253611447615,
+        "mean_top1_enrichment": 2.7861933956052503,
+        "mean_mcc": 0.3596378325509314
+      }
+    },
+    "Profluent_E1_600M": {
+      "ClinVar": {
+        "n_variants": 62727,
+        "n_proteins_dual": 2525,
+        "overall_auroc": 0.9079962054951671,
+        "per_protein_auroc": 0.8723463514057718,
+        "per_protein_median_auroc": 0.9758342922899885,
+        "overall_auprc": 0.9212862801333866,
+        "per_protein_auprc": 0.8537322858557503,
+        "fmax": 0.8492503947347851,
+        "recall_at_90prec": 0.78153125,
+        "recall_at_95prec": 0.6378125,
+        "fpr_at_90sens": 0.2764018615549842
+      },
+      "BalancedClinVar": {
+        "n_variants": 27468,
+        "n_proteins_dual": 2400,
+        "overall_auroc": 0.8946277033509148,
+        "per_protein_auroc": 0.8793220128989261,
+        "per_protein_median_auroc": 1.0,
+        "overall_auprc": 0.9086947506672078,
+        "per_protein_auprc": 0.9238120472294021,
+        "fmax": 0.8339857584908473,
+        "recall_at_90prec": 0.7531673219746614,
+        "recall_at_95prec": 0.5892675112858599,
+        "fpr_at_90sens": 0.3636959370904325
+      },
+      "DMS": {
+        "n_assays": 217,
+        "mean_spearman": 0.446790277733267,
+        "mean_abs_spearman": 0.4473351838702885,
+        "mean_bin_auroc": 0.7498345399985069,
+        "mean_ndcg_at_10pct": 0.7674589727772272,
+        "mean_top10_recall": 0.22831969395728413,
+        "mean_top5_recall": 0.13527221320730984,
+        "mean_top1_enrichment": 2.942019099848662,
+        "mean_mcc": 0.37937142250806183
+      }
+    },
+    "AMPLIFY_350M": {
+      "ClinVar": {
+        "n_variants": 62727,
+        "n_proteins_dual": 2525,
+        "overall_auroc": 0.8651641832712273,
+        "per_protein_auroc": 0.8625845575360229,
+        "per_protein_median_auroc": 0.9273504273504274,
+        "overall_auprc": 0.8545262688973956,
+        "per_protein_auprc": 0.8203084096420101,
+        "fmax": 0.8064279022843553,
+        "recall_at_90prec": 0.3939375,
+        "recall_at_95prec": 0.05521875,
+        "fpr_at_90sens": 0.35600611839750057
+      },
+      "BalancedClinVar": {
+        "n_variants": 27468,
+        "n_proteins_dual": 2400,
+        "overall_auroc": 0.8315674302839685,
+        "per_protein_auroc": 0.8256138125696416,
+        "per_protein_median_auroc": 0.9713182117028271,
+        "overall_auprc": 0.8318129983716233,
+        "per_protein_auprc": 0.8831879127259492,
+        "fmax": 0.7778624896035485,
+        "recall_at_90prec": 0.3318042813455658,
+        "recall_at_95prec": 0.08475316732197466,
+        "fpr_at_90sens": 0.4997815640017475
+      },
+      "DMS": {
+        "n_assays": 217,
+        "mean_spearman": 0.38743058897025134,
+        "mean_abs_spearman": 0.3894638537726357,
+        "mean_bin_auroc": 0.717766907165142,
+        "mean_ndcg_at_10pct": 0.7612562307857228,
+        "mean_top10_recall": 0.20973049779257047,
+        "mean_top5_recall": 0.11875145805826563,
+        "mean_top1_enrichment": 2.4597244129070304,
+        "mean_mcc": 0.3174602330701354
+      }
     }
   },
   "matched_alphamissense": {

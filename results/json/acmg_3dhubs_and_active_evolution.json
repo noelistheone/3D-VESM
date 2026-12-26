@@ -4026,7 +4026,7 @@
       "bcv_pp": 0.872147786470062,
       "h_vep": 0.8271931175894717,
       "h_sp_clin": 0.5885305686218374,
-      "pareto_dominates_count": 3,
+      "pareto_dominates_count": 4,
       "is_pareto_nondominated": false
     },
     "ESM2_3B": {
@@ -4036,7 +4036,7 @@
       "bcv_pp": 0.8808330456752308,
       "h_vep": 0.8273593685558556,
       "h_sp_clin": 0.5818345412070242,
-      "pareto_dominates_count": 3,
+      "pareto_dominates_count": 4,
       "is_pareto_nondominated": false
     },
     "ESM1v": {
@@ -4046,7 +4046,7 @@
       "bcv_pp": 0.8584680280453721,
       "h_vep": 0.817898903621425,
       "h_sp_clin": 0.5523381714434182,
-      "pareto_dominates_count": 2,
+      "pareto_dominates_count": 3,
       "is_pareto_nondominated": false
     },
     "ESMC_300M": {
@@ -4056,7 +4056,7 @@
       "bcv_pp": 0.8811765833856388,
       "h_vep": 0.8365460541392835,
       "h_sp_clin": 0.5821165343144951,
-      "pareto_dominates_count": 5,
+      "pareto_dominates_count": 6,
       "is_pareto_nondominated": false
     },
     "ESMC_600M": {
@@ -4066,7 +4066,7 @@
       "bcv_pp": 0.8930910675856527,
       "h_vep": 0.8424844154569074,
       "h_sp_clin": 0.5870008334705573,
-      "pareto_dominates_count": 8,
+      "pareto_dominates_count": 9,
       "is_pareto_nondominated": false
     },
     "ESM3_1.4B": {
@@ -4086,7 +4086,7 @@
       "bcv_pp": 0.8974398473224444,
       "h_vep": 0.8532023226233854,
       "h_sp_clin": 0.6012341956684775,
-      "pareto_dominates_count": 10,
+      "pareto_dominates_count": 12,
       "is_pareto_nondominated": false
     },
     "VESM_150M": {
@@ -4096,7 +4096,7 @@
       "bcv_pp": 0.906587290411212,
       "h_vep": 0.8614764861709521,
       "h_sp_clin": 0.6177388619940455,
-      "pareto_dominates_count": 12,
+      "pareto_dominates_count": 14,
       "is_pareto_nondominated": false
     },
     "VESM_650M": {
@@ -4106,7 +4106,7 @@
       "bcv_pp": 0.9119400837268381,
       "h_vep": 0.8663022575610623,
       "h_sp_clin": 0.629692291411265,
-      "pareto_dominates_count": 15,
+      "pareto_dominates_count": 17,
       "is_pareto_nondominated": false
     },
     "VESM_3B": {
@@ -4116,7 +4116,7 @@
       "bcv_pp": 0.9140239410315572,
       "h_vep": 0.8681641412831499,
       "h_sp_clin": 0.6339890559044208,
-      "pareto_dominates_count": 18,
+      "pareto_dominates_count": 20,
       "is_pareto_nondominated": false
     },
     "VESM3_1.4B": {
@@ -4126,7 +4126,7 @@
       "bcv_pp": 0.8993427141877233,
       "h_vep": 0.860221638660041,
       "h_sp_clin": 0.6295349205908588,
-      "pareto_dominates_count": 14,
+      "pareto_dominates_count": 16,
       "is_pareto_nondominated": false
     },
     "ProSST_2048": {
@@ -4146,7 +4146,7 @@
       "bcv_pp": 0.8792676746374104,
       "h_vep": 0.8481469786095868,
       "h_sp_clin": 0.614063226414694,
-      "pareto_dominates_count": 7,
+      "pareto_dominates_count": 8,
       "is_pareto_nondominated": false
     },
     "SaProt_1.3B": {
@@ -4156,7 +4156,7 @@
       "bcv_pp": 0.8806530042643805,
       "h_vep": 0.849071463786988,
       "h_sp_clin": 0.6133985746564079,
-      "pareto_dominates_count": 7,
+      "pareto_dominates_count": 9,
       "is_pareto_nondominated": false
     },
     "VespaG": {
@@ -4166,7 +4166,7 @@
       "bcv_pp": 0.892672816493869,
       "h_vep": 0.8449947430097694,
       "h_sp_clin": 0.6263694826532965,
-      "pareto_dominates_count": 6,
+      "pareto_dominates_count": 7,
       "is_pareto_nondominated": false
     },
     "3D_VESM_35M": {
@@ -4176,7 +4176,7 @@
       "bcv_pp": 0.9169572667782772,
       "h_vep": 0.8750732670606142,
       "h_sp_clin": 0.655242964047375,
-      "pareto_dominates_count": 20,
+      "pareto_dominates_count": 22,
       "is_pareto_nondominated": false
     },
     "3D_VESM_150M": {
@@ -4186,7 +4186,7 @@
       "bcv_pp": 0.9218336530739936,
       "h_vep": 0.8764470411917105,
       "h_sp_clin": 0.6554771514875503,
-      "pareto_dominates_count": 19,
+      "pareto_dominates_count": 21,
       "is_pareto_nondominated": false
     },
     "3D_VESM_650M": {
@@ -4196,7 +4196,7 @@
       "bcv_pp": 0.9228307748847908,
       "h_vep": 0.8789325522986436,
       "h_sp_clin": 0.6608977394372753,
-      "pareto_dominates_count": 22,
+      "pareto_dominates_count": 25,
       "is_pareto_nondominated": true
     },
     "3D_VESM_3B": {
@@ -4206,7 +4206,7 @@
       "bcv_pp": 0.9236614171271462,
       "h_vep": 0.8789297216155821,
       "h_sp_clin": 0.6603569633021202,
-      "pareto_dominates_count": 22,
+      "pareto_dominates_count": 25,
       "is_pareto_nondominated": true
     },
     "ESM1b_650M": {
@@ -4216,7 +4216,7 @@
       "bcv_pp": 0.890975379332956,
       "h_vep": 0.8370586212333622,
       "h_sp_clin": 0.5700277814286279,
-      "pareto_dominates_count": 4,
+      "pareto_dominates_count": 5,
       "is_pareto_nondominated": false
     },
     "ESM1v_Ens5": {
@@ -4226,7 +4226,7 @@
       "bcv_pp": 0.8790790668242243,
       "h_vep": 0.8350684182779423,
       "h_sp_clin": 0.5831477562828585,
-      "pareto_dominates_count": 4,
+      "pareto_dominates_count": 5,
       "is_pareto_nondominated": false
     },
     "DPLM2_650M": {
@@ -4237,6 +4237,36 @@
       "h_vep": 0.7514380995820172,
       "h_sp_clin": 0.46277636299278985,
       "pareto_dominates_count": 0,
+      "is_pareto_nondominated": false
+    },
+    "ESMC_6B": {
+      "dms_sp": 0.4377731036526779,
+      "dms_auc": 0.7451130165697646,
+      "cv_ov": 0.9295541075438539,
+      "bcv_pp": 0.9218876876430867,
+      "h_vep": 0.8565081292620053,
+      "h_sp_clin": 0.5936445866826722,
+      "pareto_dominates_count": 10,
+      "is_pareto_nondominated": false
+    },
+    "Profluent_E1_600M": {
+      "dms_sp": 0.446790277733267,
+      "dms_auc": 0.7498345399985069,
+      "cv_ov": 0.9079962054951671,
+      "bcv_pp": 0.8793220128989261,
+      "h_vep": 0.8398201158185852,
+      "h_sp_clin": 0.5925177364471809,
+      "pareto_dominates_count": 7,
+      "is_pareto_nondominated": false
+    },
+    "AMPLIFY_350M": {
+      "dms_sp": 0.38743058897025134,
+      "dms_auc": 0.717766907165142,
+      "cv_ov": 0.8651641832712273,
+      "bcv_pp": 0.8256138125696416,
+      "h_vep": 0.7978129339572996,
+      "h_sp_clin": 0.5273806057878444,
+      "pareto_dominates_count": 2,
       "is_pareto_nondominated": false
     }
   }

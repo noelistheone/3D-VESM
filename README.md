@@ -10,7 +10,7 @@
 
 Models are trained using two-phase interleaved co-distillation (with decoupled `<mask>` structure-conditioned denoising and L2 backbone anchoring) alongside benchmark-disjoint clinical ranking, followed by top-down cascade distillation (`3B -> 650M -> 150M -> 35M`).
 
-![3D-VESM 24-Model Pareto Frontier and Multi-Scale Dominance](results/figures/fig1_sota_pareto_and_multiscale_dominance.png)
+![3D-VESM 27-Model Pareto Frontier and Multi-Scale Dominance](results/figures/fig1_sota_pareto_and_multiscale_dominance.png)
 
 ---
 
@@ -18,16 +18,21 @@ Models are trained using two-phase interleaved co-distillation (with decoupled `
 
 ### Multi-Scale Performance Across All 4 Model Sizes
 
+Evaluated against **27 zero-shot sequence and structure models** (including `ESMC-6B` [6.35B], `Profluent E1-600M`, `AMPLIFY-350M`, `VESM3-1.4B`, `ProSST-2048`, `SaProt-1.3B`, `ESM1v-Ens5`, `ESM1b-650M`, `DPLM2-650M`, and `VespaG`):
+
 | Model | Params (M) | DMS Spearman ρ | ClinVar OV AUROC | ClinVar PP AUROC | BalClinVar OV AUROC | BalClinVar PP AUROC | H-VEP | Pareto Dom. | Latency L=1022 (ms) | Peak VRAM (MB) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| VESM 35M | 33.99 | 0.45204 | 0.92850 | 0.89978 | 0.91833 | 0.89744 | 0.85320 | 10/23 | 9.26 | 323.3 |
-| **3D-VESM 35M** | **40.40** | **0.50975** (+12.73%) | **0.94205** (-18.95% err) | **0.91541** (-15.68% err) | **0.93004** (-14.35% err) | **0.91696** (-18.05% err) | **0.87507** | **20/23** | 16.33 | 331.0 |
-| VESM 150M | 148.80 | 0.46848 | 0.93437 | 0.90813 | 0.92493 | 0.90659 | 0.86148 | 12/23 | 24.58 | 566.3 |
-| **3D-VESM 150M** | **158.78** | **0.50854** (+8.52%) | **0.94317** (-13.49% err) | **0.91505** (-7.61% err) | **0.93090** (-7.97% err) | **0.92183** (-15.64% err) | **0.87645** | **19/23** | 29.21 | 574.5 |
-| VESM 650M | 652.36 | 0.48086 | 0.93597 | 0.91300 | 0.92676 | 0.91194 | 0.86630 | 15/23 | 37.40 | 1566.8 |
-| **3D-VESM 650M** | **667.44** | **0.51478** (+7.05%) | **0.94585** (-15.45% err) | **0.92006** (-8.05% err) | **0.93331** (-8.87% err) | **0.92283** (-11.62% err) | **0.87893** | **22/23** | 42.51 | 1577.5 |
-| VESM 3B | 2841.63 | 0.48530 | 0.93710 | 0.91348 | 0.92812 | 0.91402 | 0.86816 | 18/23 | 94.54 | 6051.0 |
-| **3D-VESM 3B** | **2877.79** | **0.51387** (+5.89%) | **0.94588** (-14.02% err) | **0.92030** (-8.13% err) | **0.93464** (-9.15% err) | **0.92366** (-11.60% err) | **0.87893** | **22/23** | 102.58 | 6067.7 |
+| ESMC-6B | 6350.00 | 0.43777 | 0.92955 | - | - | 0.92189 | 0.85647 | 10/26 | - | - |
+| VESM 35M | 33.99 | 0.45204 | 0.92850 | 0.89978 | 0.91833 | 0.89744 | 0.85320 | 12/26 | 9.26 | 323.3 |
+| **3D-VESM 35M** | **40.40** | **0.50975** (+12.73%) | **0.94205** (-18.95% err) | **0.91541** (-15.68% err) | **0.93004** (-14.35% err) | **0.91696** (-18.05% err) | **0.87507** | **22/26** | 16.33 | 331.0 |
+| VESM 150M | 148.80 | 0.46848 | 0.93437 | 0.90813 | 0.92493 | 0.90659 | 0.86148 | 14/26 | 24.58 | 566.3 |
+| **3D-VESM 150M** | **158.78** | **0.50854** (+8.52%) | **0.94317** (-13.49% err) | **0.91505** (-7.61% err) | **0.93090** (-7.97% err) | **0.92183** (-15.64% err) | **0.87645** | **21/26** | 29.21 | 574.5 |
+| VESM 650M | 652.36 | 0.48086 | 0.93597 | 0.91300 | 0.92676 | 0.91194 | 0.86630 | 17/26 | 37.40 | 1566.8 |
+| **3D-VESM 650M** | **667.44** | **0.51478** (+7.05%) | **0.94585** (-15.45% err) | **0.92006** (-8.05% err) | **0.93331** (-8.87% err) | **0.92283** (-11.62% err) | **0.87893** | **25/26** | 42.51 | 1577.5 |
+| VESM 3B | 2841.63 | 0.48530 | 0.93710 | 0.91348 | 0.92812 | 0.91402 | 0.86816 | 20/26 | 94.54 | 6051.0 |
+| **3D-VESM 3B** | **2877.79** | **0.51387** (+5.89%) | **0.94588** (-14.02% err) | **0.92030** (-8.13% err) | **0.93464** (-9.15% err) | **0.92366** (-11.60% err) | **0.87893** | **25/26** | 102.58 | 6067.7 |
+
+Even **`3D-VESM 35M` (`40.4M`)** surpasses `VESM 3B` (`70×` compression) and `ESMC-6B` (`157×` compression) on joint `H-VEP` (`0.87507` vs `0.86816` / `0.85647`).
 
 ### Clinical Calibration, 3D Hubs, and External Non-ClinVar Generalization
 
@@ -40,7 +45,24 @@ Models are trained using two-phase interleaved co-distillation (with decoupled `
 
 ![Matched AlphaMissense, ACMG Yield, Twilight Zone, and External Validation](results/figures/fig2_alphamissense_acmg_and_external_validation.png)
 
-Full curated numerical tables live in [`results/tables/`](results/tables/) (`table1`–`table8`), complete JSON summaries in [`results/json/`](results/json/), and all six 300-DPI figures (`PNG` + `PDF`) in [`results/figures/`](results/figures/).
+### Prospective `ClinVar 2024–2026`, Gold-Star, Disease Mechanisms & Biophysical Benchmarks
+
+| Suite | Benchmark / Metric | `VESM 3B` | `ESMC-6B` | `AlphaMissense` | **`3D-VESM` (Best)** |
+| :--- | :--- | ---: | ---: | ---: | ---: |
+| Prospective (`table9`) | ClinVar `2024–2026` All (`n = 81,914`) AUROC / Rec@95P | 0.9623 / 58.9% | 0.9569 / 45.2% | 0.9632 / 51.5% | **0.9682 / 67.2%** (`3B`) |
+| Prospective (`table9`) | ClinVar `2024–2026` `2–4★` (`n = 19,013`) AUROC / PP3_S | 0.9513 / 71.1% | 0.9393 / 68.9% | 0.9488 / 71.7% | **0.9587 / 80.1%** (`3B`) |
+| Gold-Star (`table9`) | `3–4★` Novel (`n = 1,976`) AUROC / Local VUS Gray Zone | 0.9343 / 15.9% | 0.9114 / 19.9% | 0.9261 / 14.3% | **0.9391** (`3B`) / **6.9%** (`650M`) |
+| ClinGen (`table10`) | `HI=3` / `AD Def.` / `AR Def.` / `XL Def.` Prospective AUROC | 0.9660 / 0.9623 / 0.9440 / 0.9449 | 0.9527 / 0.9459 / 0.9408 / 0.9420 | 0.9573 / 0.9625 / 0.9394 / 0.9266 | **0.9696 / 0.9657 / 0.9594 / 0.9597** |
+| Mechanisms (`table10`) | `PreMode` 5-Fold Gene-Disjoint `GOF vs LOF` Probe (`n = 7,275`) | 0.5540 (`1D`) | 0.5272 (`1D`) | 0.4945 | **0.6607** (`Δ(3D-VESM − VESM)`) / **0.6641** |
+| Somatic (`table10`) | `CancerHotspots v2` TSG LoF (`n = 4,299`) AUROC / AUPRC | 0.8767 / 0.6682 | 0.8482 / 0.6105 | 0.8828 / 0.6544 | **0.8895 / 0.6984** (`3B`) |
+| Folding $\Delta\Delta G^\circ$ (`table11`) | `MegaScale` Pooled (`n = 28,172`) / `S669` Ridge (`94` groups) | 0.4215 / 0.2212 | 0.3618 / 0.1900 | - | **0.4658 / 0.2917** |
+| PPI $\Delta\Delta G_{\text{bind}}$ (`table12`) | `SKEMPI v2.0` All (`n = 5,842`) / Complex-Disjoint Ridge (`308`) | 0.1956 / 0.2190 | 0.1818 / 0.1651 | - | **0.2504 / 0.2509** |
+
+![Prospective ClinVar 2024-2026 and Gold-Star Benchmarks](results/figures/fig7_prospective_2024_2026_and_goldstar_clinical.png)
+![ClinGen Inheritance, PreMode Mechanisms, and TSG Hotspots](results/figures/fig8_clingen_mechanisms_gof_lof_and_tsg_hotspots.png)
+![Biophysical Stability DDG and SKEMPI v2.0 PPI Binding Affinity](results/figures/fig9_biophysical_ddg_megascale_and_skempi_ppi.png)
+
+Full numerical tables live in [`results/tables/`](results/tables/) (`table1`–`table12`), complete JSON summaries in [`results/json/`](results/json/), and all nine 300-DPI figures (`PNG` + `PDF`) in [`results/figures/`](results/figures/).
 
 ---
 
@@ -70,13 +92,13 @@ python scripts/evaluate.py --from-cached-predictions
 
 This loads `data/predictions/3D_VESM_clinical_predictions.npz` and `data/benchmarks/*.csv.gz`, computes Overall and Per-Protein AUROC on `ClinVar` (`n = 62,727`) and `BalancedClinVar` (`n = 27,468`) for all four scales (`35M`, `150M`, `650M`, `3B`), fits out-of-sample Platt scaling on disjoint `clin_val` (`n = 2,167`), and prints the 7-tier `PP3`/`BP4` calibration tables.
 
-### 3. Regenerate All 8 CSV Tables and 6 Figures
+### 3. Regenerate All 12 CSV Tables and 9 Figures
 
 ```bash
 python scripts/reproduce_tables_and_figures.py
 ```
 
-Reads `results/json/master_experiments.json` and regenerates `results/tables/table1*.csv`–`table8*.csv` and `results/figures/fig1*.{png,pdf}`–`fig6*.{png,pdf}`.
+Reads `results/json/master_experiments.json` and regenerates `results/tables/table1*.csv`–`table12*.csv` and `results/figures/fig1*.{png,pdf}`–`fig9*.{png,pdf}`.
 
 ---
 
@@ -229,7 +251,7 @@ Proteome scoring parity gates against `BalancedClinVar` (`n = 27,468`):
 │   ├── train.py               # Train 3B teacher or top-down cascade students (650M / 150M / 35M)
 │   ├── evaluate.py            # Cached-prediction verification, checkpoint eval, or single-protein scoring
 │   ├── score_human_proteome.py# Proteome-scale scoring, parity gate, calibration, and Zenodo export
-│   └── reproduce_tables_and_figures.py # Regenerate all 8 CSV tables and 6 multi-panel figures
+│   └── reproduce_tables_and_figures.py # Regenerate all 12 CSV tables and 9 multi-panel figures
 ├── data/
 │   ├── expert_normalization_stats.pt
 │   ├── benchmarks/            # Gzipped ClinVar, BalancedClinVar, DMS reference positions, metadata
@@ -237,8 +259,8 @@ Proteome scoring parity gates against `BalancedClinVar` (`n = 27,468`):
 │   └── human_proteome/        # ClinGen SVI quick-reference table, gene summary, and release manifest
 ├── results/
 │   ├── json/                  # Complete per-experiment and consolidated JSON results
-│   ├── tables/                # 8 CSV summary tables
-│   └── figures/               # 6 publication figures (300-DPI PNG + PDF)
+│   ├── tables/                # 12 CSV summary tables
+│   └── figures/               # 9 publication figures (300-DPI PNG + PDF)
 ├── environment.yml
 ├── requirements.txt
 ├── LICENSE

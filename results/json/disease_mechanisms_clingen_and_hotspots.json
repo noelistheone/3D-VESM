@@ -1,0 +1,4352 @@
+{
+  "clingen_prospective_2024_2026": {
+    "HI_sufficient_3": {
+      "AlphaMissense": {
+        "all": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.9572699862811771,
+          "auprc": 0.9476314436415878,
+          "recall_at_90prec": 0.8537817360095706,
+          "recall_at_95prec": 0.7329522796756613,
+          "fpr_at_90sens": 0.10931291791840295,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.9528234202554782,
+          "per_gene_median_auroc": 0.9913174252001686
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.9572699862811771,
+          "auprc": 0.9476314436415878,
+          "recall_at_90prec": 0.8537817360095706,
+          "recall_at_95prec": 0.7329522796756613,
+          "fpr_at_90sens": 0.10931291791840295,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.9528234202554782,
+          "per_gene_median_auroc": 0.9913174252001686
+        }
+      },
+      "3D_VESM_3B": {
+        "all": {
+          "n": 18116,
+          "n_pos": 7584,
+          "n_neg": 10532,
+          "auroc": 0.9695990925185209,
+          "auprc": 0.9640202227763346,
+          "recall_at_90prec": 0.9084915611814346,
+          "recall_at_95prec": 0.8416402953586498,
+          "fpr_at_90sens": 0.06532472464868971,
+          "n_dual_genes": 328,
+          "per_gene_mean_auroc": 0.9500684150632945,
+          "per_gene_median_auroc": 0.9954656862745097
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.9699203542060767,
+          "auprc": 0.9647461350673863,
+          "recall_at_90prec": 0.9116044131330586,
+          "recall_at_95prec": 0.845540342948292,
+          "fpr_at_90sens": 0.06386277740091094,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.9513293796538982,
+          "per_gene_median_auroc": 0.9959845665587292
+        }
+      },
+      "3D_VESM_35M": {
+        "all": {
+          "n": 18116,
+          "n_pos": 7584,
+          "n_neg": 10532,
+          "auroc": 0.9654400089800663,
+          "auprc": 0.9594667047649381,
+          "recall_at_90prec": 0.8891086497890295,
+          "recall_at_95prec": 0.8167194092827004,
+          "fpr_at_90sens": 0.08289023927079377,
+          "n_dual_genes": 328,
+          "per_gene_mean_auroc": 0.9467623857781905,
+          "per_gene_median_auroc": 0.9943055555555556
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.9658053384808729,
+          "auprc": 0.9602119585574943,
+          "recall_at_90prec": 0.891399707563472,
+          "recall_at_95prec": 0.8196198325136249,
+          "fpr_at_90sens": 0.08101560228704331,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.9479997492111013,
+          "per_gene_median_auroc": 0.995594703010971
+        }
+      },
+      "3D_VESM_650M": {
+        "all": {
+          "n": 18116,
+          "n_pos": 7584,
+          "n_neg": 10532,
+          "auroc": 0.9690182201400274,
+          "auprc": 0.9636092593419803,
+          "recall_at_90prec": 0.9066455696202531,
+          "recall_at_95prec": 0.8411128691983122,
+          "fpr_at_90sens": 0.0651348271933156,
+          "n_dual_genes": 328,
+          "per_gene_mean_auroc": 0.9484229475504743,
+          "per_gene_median_auroc": 0.9970349602820612
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.9693593650080703,
+          "auprc": 0.9643372494043451,
+          "recall_at_90prec": 0.9082812707696398,
+          "recall_at_95prec": 0.8444769373919979,
+          "fpr_at_90sens": 0.06444422909196627,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.949940030659909,
+          "per_gene_median_auroc": 0.9976389037690971
+        }
+      },
+      "3D_VESM_150M": {
+        "all": {
+          "n": 18116,
+          "n_pos": 7584,
+          "n_neg": 10532,
+          "auroc": 0.966681034171927,
+          "auprc": 0.9617166602127892,
+          "recall_at_90prec": 0.8984704641350211,
+          "recall_at_95prec": 0.830168776371308,
+          "fpr_at_90sens": 0.07349031522977592,
+          "n_dual_genes": 328,
+          "per_gene_mean_auroc": 0.9483139227233937,
+          "per_gene_median_auroc": 0.9968229417751353
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.9669464847646144,
+          "auprc": 0.9623815085089839,
+          "recall_at_90prec": 0.9009703575701183,
+          "recall_at_95prec": 0.8346404359962781,
+          "fpr_at_90sens": 0.0721969183060374,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.9496847527761125,
+          "per_gene_median_auroc": 0.9975671750181554
+        }
+      },
+      "VESM_3B": {
+        "all": {
+          "n": 18116,
+          "n_pos": 7584,
+          "n_neg": 10532,
+          "auroc": 0.9660433290205779,
+          "auprc": 0.9599085849053605,
+          "recall_at_90prec": 0.882120253164557,
+          "recall_at_95prec": 0.7946993670886076,
+          "fpr_at_90sens": 0.09153057349031522,
+          "n_dual_genes": 328,
+          "per_gene_mean_auroc": 0.9437991353691577,
+          "per_gene_median_auroc": 0.990950040950041
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.966487157508781,
+          "auprc": 0.9608043071745712,
+          "recall_at_90prec": 0.8844875714475608,
+          "recall_at_95prec": 0.7986175727768178,
+          "fpr_at_90sens": 0.09022192072875279,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.9450158518794038,
+          "per_gene_median_auroc": 0.9910312097812098
+        }
+      },
+      "VESM_650M": {
+        "all": {
+          "n": 18116,
+          "n_pos": 7584,
+          "n_neg": 10532,
+          "auroc": 0.9649724328187672,
+          "auprc": 0.9587564284346097,
+          "recall_at_90prec": 0.8780327004219409,
+          "recall_at_95prec": 0.7896888185654009,
+          "fpr_at_90sens": 0.09238511203949867,
+          "n_dual_genes": 328,
+          "per_gene_mean_auroc": 0.94305860904208,
+          "per_gene_median_auroc": 0.9923361522198731
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.9654538112710452,
+          "auprc": 0.9597135172058657,
+          "recall_at_90prec": 0.8810315033896052,
+          "recall_at_95prec": 0.7921042137445168,
+          "fpr_at_90sens": 0.09090028103498402,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.9446208189334251,
+          "per_gene_median_auroc": 0.9925084175084176
+        }
+      },
+      "VESM_35M": {
+        "all": {
+          "n": 18116,
+          "n_pos": 7584,
+          "n_neg": 10532,
+          "auroc": 0.9612899270417181,
+          "auprc": 0.9539705502173884,
+          "recall_at_90prec": 0.8556170886075949,
+          "recall_at_95prec": 0.7670094936708861,
+          "fpr_at_90sens": 0.10643752373718192,
+          "n_dual_genes": 328,
+          "per_gene_mean_auroc": 0.9358514853648875,
+          "per_gene_median_auroc": 0.9862373737373737
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.9618859885020756,
+          "auprc": 0.9550685635559019,
+          "recall_at_90prec": 0.8593646151801143,
+          "recall_at_95prec": 0.7716336567858567,
+          "fpr_at_90sens": 0.10475821300513616,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.9374921516491471,
+          "per_gene_median_auroc": 0.987143170838823
+        }
+      },
+      "ESM2_3B": {
+        "all": {
+          "n": 18116,
+          "n_pos": 7584,
+          "n_neg": 10532,
+          "auroc": 0.9098925494394419,
+          "auprc": 0.8884346536192137,
+          "recall_at_90prec": 0.6615242616033755,
+          "recall_at_95prec": 0.40704113924050633,
+          "fpr_at_90sens": 0.2501898974553741,
+          "n_dual_genes": 328,
+          "per_gene_mean_auroc": 0.911492571056168,
+          "per_gene_median_auroc": 0.955718954248366
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.9103740034904364,
+          "auprc": 0.8902059167410611,
+          "recall_at_90prec": 0.6680845407417254,
+          "recall_at_95prec": 0.4175196065399442,
+          "fpr_at_90sens": 0.24847368931097974,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.9140296912077264,
+          "per_gene_median_auroc": 0.9559631544925662
+        }
+      },
+      "ESM2_650M": {
+        "all": {
+          "n": 18116,
+          "n_pos": 7584,
+          "n_neg": 10532,
+          "auroc": 0.9075772477508769,
+          "auprc": 0.9024972491764476,
+          "recall_at_90prec": 0.7274525316455697,
+          "recall_at_95prec": 0.5714662447257384,
+          "fpr_at_90sens": 0.30260159513862517,
+          "n_dual_genes": 328,
+          "per_gene_mean_auroc": 0.8938285433110501,
+          "per_gene_median_auroc": 0.9444444444444444
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.9083149627120819,
+          "auprc": 0.9044020973763433,
+          "recall_at_90prec": 0.7329522796756613,
+          "recall_at_95prec": 0.5757011830386813,
+          "fpr_at_90sens": 0.29935071227832155,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.897134839913427,
+          "per_gene_median_auroc": 0.9466571834992888
+        }
+      },
+      "ESM1b_650M": {
+        "all": {
+          "n": 18116,
+          "n_pos": 7584,
+          "n_neg": 10532,
+          "auroc": 0.9395565150752136,
+          "auprc": 0.9251742589686847,
+          "recall_at_90prec": 0.7923259493670886,
+          "recall_at_95prec": 0.5973101265822784,
+          "fpr_at_90sens": 0.14774022028104825,
+          "n_dual_genes": 328,
+          "per_gene_mean_auroc": 0.9157074094479819,
+          "per_gene_median_auroc": 0.9690857208700191
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.9401609783104401,
+          "auprc": 0.9266168802466981,
+          "recall_at_90prec": 0.7958261331915459,
+          "recall_at_95prec": 0.6016216934733484,
+          "fpr_at_90sens": 0.14671964337629614,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.9191626449555701,
+          "per_gene_median_auroc": 0.970479302832244
+        }
+      },
+      "ESMC_600M": {
+        "all": {
+          "n": 18116,
+          "n_pos": 7584,
+          "n_neg": 10532,
+          "auroc": 0.932983187364688,
+          "auprc": 0.929568606414378,
+          "recall_at_90prec": 0.818301687763713,
+          "recall_at_95prec": 0.7100474683544303,
+          "fpr_at_90sens": 0.182206608431447,
+          "n_dual_genes": 328,
+          "per_gene_mean_auroc": 0.9138371450451227,
+          "per_gene_median_auroc": 0.9782170119956379
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.9341007504627377,
+          "auprc": 0.9313588831199101,
+          "recall_at_90prec": 0.8240063804333377,
+          "recall_at_95prec": 0.722849926890868,
+          "fpr_at_90sens": 0.1749200503924799,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.9170517346480825,
+          "per_gene_median_auroc": 0.9794023378582202
+        }
+      },
+      "ESMC_6B": {
+        "all": {
+          "n": 18116,
+          "n_pos": 7584,
+          "n_neg": 10532,
+          "auroc": 0.9526934302391266,
+          "auprc": 0.9357437288560919,
+          "recall_at_90prec": 0.8333333333333334,
+          "recall_at_95prec": 0.6776107594936709,
+          "fpr_at_90sens": 0.12153437143942271,
+          "n_dual_genes": 328,
+          "per_gene_mean_auroc": 0.9380932936708579,
+          "per_gene_median_auroc": 0.9839026915113871
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.953701751299568,
+          "auprc": 0.9379456879819572,
+          "recall_at_90prec": 0.8391599096105277,
+          "recall_at_95prec": 0.6862953608932607,
+          "fpr_at_90sens": 0.11968213974222308,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.9409213638662621,
+          "per_gene_median_auroc": 0.9845829636202307
+        }
+      },
+      "Profluent_E1_600M": {
+        "all": {
+          "n": 18116,
+          "n_pos": 7584,
+          "n_neg": 10532,
+          "auroc": 0.9363964902122686,
+          "auprc": 0.9339808029580043,
+          "recall_at_90prec": 0.8411128691983122,
+          "recall_at_95prec": 0.7336497890295358,
+          "fpr_at_90sens": 0.15685529813900495,
+          "n_dual_genes": 328,
+          "per_gene_mean_auroc": 0.9048363422849311,
+          "per_gene_median_auroc": 0.9776276276276277
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.9379788212102004,
+          "auprc": 0.9358677251807754,
+          "recall_at_90prec": 0.8458061943373654,
+          "recall_at_95prec": 0.7381363817625947,
+          "fpr_at_90sens": 0.1506928965985076,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.9092045246953255,
+          "per_gene_median_auroc": 0.9782548587457424
+        }
+      },
+      "AMPLIFY_350M": {
+        "all": {
+          "n": 18116,
+          "n_pos": 7584,
+          "n_neg": 10532,
+          "auroc": 0.8775842104071818,
+          "auprc": 0.84531183811566,
+          "recall_at_90prec": 0.4438291139240506,
+          "recall_at_95prec": 0.17563291139240506,
+          "fpr_at_90sens": 0.33497911127990887,
+          "n_dual_genes": 328,
+          "per_gene_mean_auroc": 0.8314617375819436,
+          "per_gene_median_auroc": 0.8931394025299056
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.8795226376682976,
+          "auprc": 0.8491664180997404,
+          "recall_at_90prec": 0.4558022065665293,
+          "recall_at_95prec": 0.1838362355443307,
+          "fpr_at_90sens": 0.32978001744355073,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.8336875610870289,
+          "per_gene_median_auroc": 0.8931394025299056
+        }
+      },
+      "ProSST_2048": {
+        "all": {
+          "n": 18116,
+          "n_pos": 7584,
+          "n_neg": 10532,
+          "auroc": 0.8140253455512715,
+          "auprc": 0.8376346039393457,
+          "recall_at_90prec": 0.6119462025316456,
+          "recall_at_95prec": 0.5297995780590717,
+          "fpr_at_90sens": 0.8084884162552222,
+          "n_dual_genes": 328,
+          "per_gene_mean_auroc": 0.8061347769386145,
+          "per_gene_median_auroc": 0.8634878193701723
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.8173180178131766,
+          "auprc": 0.8409956056072712,
+          "recall_at_90prec": 0.6161105941778546,
+          "recall_at_95prec": 0.5336966635650672,
+          "fpr_at_90sens": 0.7960073650547533,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.8092815300880293,
+          "per_gene_median_auroc": 0.8663398692810458
+        }
+      },
+      "SaProt_650M": {
+        "all": {
+          "n": 18116,
+          "n_pos": 7584,
+          "n_neg": 10532,
+          "auroc": 0.9043433509248887,
+          "auprc": 0.9110844562293079,
+          "recall_at_90prec": 0.8084124472573839,
+          "recall_at_95prec": 0.7315400843881856,
+          "fpr_at_90sens": 0.5040827952905431,
+          "n_dual_genes": 328,
+          "per_gene_mean_auroc": 0.9078048047952121,
+          "per_gene_median_auroc": 0.9777777777777777
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.9066397498683398,
+          "auprc": 0.9135104184185551,
+          "recall_at_90prec": 0.8113784394523461,
+          "recall_at_95prec": 0.740130267180646,
+          "fpr_at_90sens": 0.48250799496075203,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.9130683582904918,
+          "per_gene_median_auroc": 0.9791941331575478
+        }
+      },
+      "SaProt_1.3B": {
+        "all": {
+          "n": 18116,
+          "n_pos": 7584,
+          "n_neg": 10532,
+          "auroc": 0.9087045385391678,
+          "auprc": 0.9165463218985765,
+          "recall_at_90prec": 0.817246835443038,
+          "recall_at_95prec": 0.7494725738396625,
+          "fpr_at_90sens": 0.4605962780098747,
+          "n_dual_genes": 328,
+          "per_gene_mean_auroc": 0.906486418130482,
+          "per_gene_median_auroc": 0.9844951923076923
+        },
+        "matched_am": {
+          "n": 17842,
+          "n_pos": 7523,
+          "n_neg": 10319,
+          "auroc": 0.9111001031729593,
+          "auprc": 0.9189378697743813,
+          "recall_at_90prec": 0.8209490894589925,
+          "recall_at_95prec": 0.7528911338561743,
+          "fpr_at_90sens": 0.4244597344703944,
+          "n_dual_genes": 324,
+          "per_gene_mean_auroc": 0.9119857528603534,
+          "per_gene_median_auroc": 0.9853810489713126
+        }
+      }
+    },
+    "AD_definitive_only": {
+      "AlphaMissense": {
+        "all": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.9624819421333508,
+          "auprc": 0.9455698298721084,
+          "recall_at_90prec": 0.853109713487072,
+          "recall_at_95prec": 0.7078965758211041,
+          "fpr_at_90sens": 0.09727492238703,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.9444231295842241,
+          "per_gene_median_auroc": 0.9974426807760142
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.9624819421333508,
+          "auprc": 0.9455698298721084,
+          "recall_at_90prec": 0.853109713487072,
+          "recall_at_95prec": 0.7078965758211041,
+          "fpr_at_90sens": 0.09727492238703,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.9444231295842241,
+          "per_gene_median_auroc": 0.9974426807760142
+        }
+      },
+      "3D_VESM_3B": {
+        "all": {
+          "n": 19042,
+          "n_pos": 7191,
+          "n_neg": 11851,
+          "auroc": 0.9653656035814182,
+          "auprc": 0.9504492249397887,
+          "recall_at_90prec": 0.867056042275066,
+          "recall_at_95prec": 0.7812543457099151,
+          "fpr_at_90sens": 0.0828622057210362,
+          "n_dual_genes": 453,
+          "per_gene_mean_auroc": 0.9321250533679385,
+          "per_gene_median_auroc": 0.9958677685950413
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.9654486148986531,
+          "auprc": 0.9511300710735525,
+          "recall_at_90prec": 0.8694619147449336,
+          "recall_at_95prec": 0.7833682739343116,
+          "fpr_at_90sens": 0.08252845808899621,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.9327166340932729,
+          "per_gene_median_auroc": 0.9960105254222902
+        }
+      },
+      "3D_VESM_35M": {
+        "all": {
+          "n": 19042,
+          "n_pos": 7191,
+          "n_neg": 11851,
+          "auroc": 0.962118628183785,
+          "auprc": 0.9472108036399091,
+          "recall_at_90prec": 0.8467528855513837,
+          "recall_at_95prec": 0.7609511889862328,
+          "fpr_at_90sens": 0.09746012994683993,
+          "n_dual_genes": 453,
+          "per_gene_mean_auroc": 0.930034435168691,
+          "per_gene_median_auroc": 0.9931972789115646
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.9622766676091831,
+          "auprc": 0.9479493651135222,
+          "recall_at_90prec": 0.8494758909853249,
+          "recall_at_95prec": 0.7626834381551363,
+          "fpr_at_90sens": 0.096757502587099,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.9310390666343645,
+          "per_gene_median_auroc": 0.994011949349028
+        }
+      },
+      "3D_VESM_650M": {
+        "all": {
+          "n": 19042,
+          "n_pos": 7191,
+          "n_neg": 11851,
+          "auroc": 0.9656781397339405,
+          "auprc": 0.9517394742367532,
+          "recall_at_90prec": 0.8683076067306356,
+          "recall_at_95prec": 0.7809762202753442,
+          "fpr_at_90sens": 0.08311534891570331,
+          "n_dual_genes": 453,
+          "per_gene_mean_auroc": 0.9350014988534989,
+          "per_gene_median_auroc": 0.9982817869415808
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.9658029986484171,
+          "auprc": 0.952446612385687,
+          "recall_at_90prec": 0.8709993011879804,
+          "recall_at_95prec": 0.7843466107617051,
+          "fpr_at_90sens": 0.08313211452224906,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.935773192711929,
+          "per_gene_median_auroc": 0.998523609520173
+        }
+      },
+      "3D_VESM_150M": {
+        "all": {
+          "n": 19042,
+          "n_pos": 7191,
+          "n_neg": 11851,
+          "auroc": 0.9631473531715786,
+          "auprc": 0.9492900143651206,
+          "recall_at_90prec": 0.8587122792379364,
+          "recall_at_95prec": 0.76999026560979,
+          "fpr_at_90sens": 0.09256602818327567,
+          "n_dual_genes": 453,
+          "per_gene_mean_auroc": 0.9301736212715279,
+          "per_gene_median_auroc": 0.9964285714285714
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.9632474414054921,
+          "auprc": 0.9499579727754867,
+          "recall_at_90prec": 0.8598183088749126,
+          "recall_at_95prec": 0.7728860936408106,
+          "fpr_at_90sens": 0.09201448775439806,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.9312105678121964,
+          "per_gene_median_auroc": 0.9975671750181554
+        }
+      },
+      "VESM_3B": {
+        "all": {
+          "n": 19042,
+          "n_pos": 7191,
+          "n_neg": 11851,
+          "auroc": 0.9623485082076633,
+          "auprc": 0.9464569101066657,
+          "recall_at_90prec": 0.8391044361006814,
+          "recall_at_95prec": 0.724238631622862,
+          "fpr_at_90sens": 0.10589823643574382,
+          "n_dual_genes": 453,
+          "per_gene_mean_auroc": 0.9275039661067209,
+          "per_gene_median_auroc": 0.9930555555555556
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.9624398241857418,
+          "auprc": 0.9472983627929904,
+          "recall_at_90prec": 0.8408106219426974,
+          "recall_at_95prec": 0.7305380852550664,
+          "fpr_at_90sens": 0.10546740255260435,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.9280679470651686,
+          "per_gene_median_auroc": 0.9931264172335601
+        }
+      },
+      "VESM_650M": {
+        "all": {
+          "n": 19042,
+          "n_pos": 7191,
+          "n_neg": 11851,
+          "auroc": 0.9615408273458391,
+          "auprc": 0.9454630895772381,
+          "recall_at_90prec": 0.8307606730635516,
+          "recall_at_95prec": 0.7213183145598665,
+          "fpr_at_90sens": 0.10497004472196439,
+          "n_dual_genes": 453,
+          "per_gene_mean_auroc": 0.9275965169459555,
+          "per_gene_median_auroc": 0.9923076923076923
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.961683605445768,
+          "auprc": 0.9463678620158055,
+          "recall_at_90prec": 0.8339622641509434,
+          "recall_at_95prec": 0.726345213137666,
+          "fpr_at_90sens": 0.10469127285270784,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.9284180084289131,
+          "per_gene_median_auroc": 0.9923076923076923
+        }
+      },
+      "VESM_35M": {
+        "all": {
+          "n": 19042,
+          "n_pos": 7191,
+          "n_neg": 11851,
+          "auroc": 0.9574004347144429,
+          "auprc": 0.9399363169592259,
+          "recall_at_90prec": 0.8078153247114449,
+          "recall_at_95prec": 0.6999026560979001,
+          "fpr_at_90sens": 0.12100244705088178,
+          "n_dual_genes": 453,
+          "per_gene_mean_auroc": 0.9226920847522011,
+          "per_gene_median_auroc": 0.9870967741935485
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.9576312972327863,
+          "auprc": 0.9409914207366102,
+          "recall_at_90prec": 0.8102026554856744,
+          "recall_at_95prec": 0.7017470300489168,
+          "fpr_at_90sens": 0.1193515005174198,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.9243672355729686,
+          "per_gene_median_auroc": 0.989061864061864
+        }
+      },
+      "ESM2_3B": {
+        "all": {
+          "n": 19042,
+          "n_pos": 7191,
+          "n_neg": 11851,
+          "auroc": 0.8997431558196749,
+          "auprc": 0.8617006179518376,
+          "recall_at_90prec": 0.5591711862049784,
+          "recall_at_95prec": 0.32290362953692114,
+          "fpr_at_90sens": 0.30073411526453464,
+          "n_dual_genes": 453,
+          "per_gene_mean_auroc": 0.8918974217101229,
+          "per_gene_median_auroc": 0.9558823529411764
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.8997999683738748,
+          "auprc": 0.8636362114482569,
+          "recall_at_90prec": 0.576659678546471,
+          "recall_at_95prec": 0.34549266247379457,
+          "fpr_at_90sens": 0.30131079682649187,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.8935150356392578,
+          "per_gene_median_auroc": 0.9559631544925662
+        }
+      },
+      "ESM2_650M": {
+        "all": {
+          "n": 19042,
+          "n_pos": 7191,
+          "n_neg": 11851,
+          "auroc": 0.8926379146079347,
+          "auprc": 0.8738178034036164,
+          "recall_at_90prec": 0.6545682102628285,
+          "recall_at_95prec": 0.4857460714782367,
+          "fpr_at_90sens": 0.37802717070289427,
+          "n_dual_genes": 453,
+          "per_gene_mean_auroc": 0.8641850378655994,
+          "per_gene_median_auroc": 0.9375
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.8932138278000872,
+          "auprc": 0.8761028078029722,
+          "recall_at_90prec": 0.6582809224318659,
+          "recall_at_95prec": 0.49671558350803635,
+          "fpr_at_90sens": 0.37607795791652293,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.8673493823054486,
+          "per_gene_median_auroc": 0.937797619047619
+        }
+      },
+      "ESM1b_650M": {
+        "all": {
+          "n": 19042,
+          "n_pos": 7191,
+          "n_neg": 11851,
+          "auroc": 0.9346640852702401,
+          "auprc": 0.9055176665561003,
+          "recall_at_90prec": 0.7288277012932832,
+          "recall_at_95prec": 0.4892226394103741,
+          "fpr_at_90sens": 0.16133659606784237,
+          "n_dual_genes": 453,
+          "per_gene_mean_auroc": 0.8955510932899912,
+          "per_gene_median_auroc": 0.9690992767915845
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.9349360511070469,
+          "auprc": 0.9070280312351993,
+          "recall_at_90prec": 0.7317959468902865,
+          "recall_at_95prec": 0.49000698812019566,
+          "fpr_at_90sens": 0.1618661607450845,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.8968928093609361,
+          "per_gene_median_auroc": 0.9691650230111768
+        }
+      },
+      "ESMC_600M": {
+        "all": {
+          "n": 19042,
+          "n_pos": 7191,
+          "n_neg": 11851,
+          "auroc": 0.9225278797514322,
+          "auprc": 0.908372365405273,
+          "recall_at_90prec": 0.7616465025726603,
+          "recall_at_95prec": 0.6157697121401752,
+          "fpr_at_90sens": 0.22403172728039827,
+          "n_dual_genes": 453,
+          "per_gene_mean_auroc": 0.8936463256895624,
+          "per_gene_median_auroc": 0.9846153846153847
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.9236536840458491,
+          "auprc": 0.910766852138094,
+          "recall_at_90prec": 0.7668763102725367,
+          "recall_at_95prec": 0.623340321453529,
+          "fpr_at_90sens": 0.22404277337012762,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.8966022295503728,
+          "per_gene_median_auroc": 0.9853640220488047
+        }
+      },
+      "ESMC_6B": {
+        "all": {
+          "n": 19042,
+          "n_pos": 7191,
+          "n_neg": 11851,
+          "auroc": 0.9458168424441238,
+          "auprc": 0.9177905769636013,
+          "recall_at_90prec": 0.7779168404950633,
+          "recall_at_95prec": 0.5583368099012654,
+          "fpr_at_90sens": 0.1393131381318032,
+          "n_dual_genes": 453,
+          "per_gene_mean_auroc": 0.933852932817817,
+          "per_gene_median_auroc": 0.9891304347826086
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.9464102660523678,
+          "auprc": 0.9201131376357887,
+          "recall_at_90prec": 0.7819706498951782,
+          "recall_at_95prec": 0.5795946890286513,
+          "fpr_at_90sens": 0.1387547430148327,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.9353926100053245,
+          "per_gene_median_auroc": 0.9892080745341615
+        }
+      },
+      "Profluent_E1_600M": {
+        "all": {
+          "n": 19042,
+          "n_pos": 7191,
+          "n_neg": 11851,
+          "auroc": 0.9332863951192236,
+          "auprc": 0.9179956203440425,
+          "recall_at_90prec": 0.7909887359198998,
+          "recall_at_95prec": 0.6374634960367126,
+          "fpr_at_90sens": 0.17213737237363935,
+          "n_dual_genes": 453,
+          "per_gene_mean_auroc": 0.87750491817697,
+          "per_gene_median_auroc": 0.9715909090909091
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.9348616923496356,
+          "auprc": 0.9204099922564644,
+          "recall_at_90prec": 0.796366177498253,
+          "recall_at_95prec": 0.656743535988819,
+          "fpr_at_90sens": 0.1660055191445326,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.8809685060720068,
+          "per_gene_median_auroc": 0.9730076674877702
+        }
+      },
+      "AMPLIFY_350M": {
+        "all": {
+          "n": 19042,
+          "n_pos": 7191,
+          "n_neg": 11851,
+          "auroc": 0.8766289103937981,
+          "auprc": 0.8120170824919609,
+          "recall_at_90prec": 0.2718676122931442,
+          "recall_at_95prec": 0.07439855374774024,
+          "fpr_at_90sens": 0.3273985317694709,
+          "n_dual_genes": 453,
+          "per_gene_mean_auroc": 0.8393108942628362,
+          "per_gene_median_auroc": 0.8944444444444445
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.8777547512106274,
+          "auprc": 0.815650414646452,
+          "recall_at_90prec": 0.29406009783368275,
+          "recall_at_95prec": 0.04989517819706499,
+          "fpr_at_90sens": 0.32381855812349086,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.8408268940377361,
+          "per_gene_median_auroc": 0.8945906432748538
+        }
+      },
+      "ProSST_2048": {
+        "all": {
+          "n": 19042,
+          "n_pos": 7191,
+          "n_neg": 11851,
+          "auroc": 0.7881317838618274,
+          "auprc": 0.7929577102769296,
+          "recall_at_90prec": 0.5296898901404533,
+          "recall_at_95prec": 0.44416631900987347,
+          "fpr_at_90sens": 0.8461733187072821,
+          "n_dual_genes": 453,
+          "per_gene_mean_auroc": 0.7757480442394459,
+          "per_gene_median_auroc": 0.8461538461538461
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.7889012910546035,
+          "auprc": 0.795271019183988,
+          "recall_at_90prec": 0.5324947589098532,
+          "recall_at_95prec": 0.45031446540880504,
+          "fpr_at_90sens": 0.8453777164539497,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.7784763545217043,
+          "per_gene_median_auroc": 0.8472923681257014
+        }
+      },
+      "SaProt_650M": {
+        "all": {
+          "n": 19042,
+          "n_pos": 7191,
+          "n_neg": 11851,
+          "auroc": 0.8938869796660878,
+          "auprc": 0.8888090979091653,
+          "recall_at_90prec": 0.7578918092059519,
+          "recall_at_95prec": 0.637880684188569,
+          "fpr_at_90sens": 0.5663657075352291,
+          "n_dual_genes": 453,
+          "per_gene_mean_auroc": 0.8697372331934966,
+          "per_gene_median_auroc": 0.9763975155279504
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.8941871868875,
+          "auprc": 0.8900034747877811,
+          "recall_at_90prec": 0.7614255765199162,
+          "recall_at_95prec": 0.6437456324248777,
+          "fpr_at_90sens": 0.5640738185581234,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.8738408706117615,
+          "per_gene_median_auroc": 0.9777848279751833
+        }
+      },
+      "SaProt_1.3B": {
+        "all": {
+          "n": 19042,
+          "n_pos": 7191,
+          "n_neg": 11851,
+          "auroc": 0.8981487162819115,
+          "auprc": 0.8950773428311926,
+          "recall_at_90prec": 0.771937143651787,
+          "recall_at_95prec": 0.6687526074259491,
+          "fpr_at_90sens": 0.5306725170871657,
+          "n_dual_genes": 453,
+          "per_gene_mean_auroc": 0.8748842530071238,
+          "per_gene_median_auroc": 0.9841524216524217
+        },
+        "matched_am": {
+          "n": 18751,
+          "n_pos": 7155,
+          "n_neg": 11596,
+          "auroc": 0.8985600772236697,
+          "auprc": 0.8962420794713988,
+          "recall_at_90prec": 0.7741439552760307,
+          "recall_at_95prec": 0.6714185883997205,
+          "fpr_at_90sens": 0.5238875474301483,
+          "n_dual_genes": 448,
+          "per_gene_mean_auroc": 0.8789229356241638,
+          "per_gene_median_auroc": 0.9846153846153847
+        }
+      }
+    },
+    "AR_definitive_only": {
+      "AlphaMissense": {
+        "all": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.9394137652886511,
+          "auprc": 0.9274549653032298,
+          "recall_at_90prec": 0.7740718681755013,
+          "recall_at_95prec": 0.6081000595592615,
+          "fpr_at_90sens": 0.17743228081423304,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.953423386550793,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.9394137652886511,
+          "auprc": 0.9274549653032298,
+          "recall_at_90prec": 0.7740718681755013,
+          "recall_at_95prec": 0.6081000595592615,
+          "fpr_at_90sens": 0.17743228081423304,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.953423386550793,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "3D_VESM_3B": {
+        "all": {
+          "n": 11430,
+          "n_pos": 5107,
+          "n_neg": 6323,
+          "auroc": 0.9592575905512899,
+          "auprc": 0.9555261636650946,
+          "recall_at_90prec": 0.8807519091443118,
+          "recall_at_95prec": 0.7889171725083219,
+          "fpr_at_90sens": 0.10406452633243714,
+          "n_dual_genes": 513,
+          "per_gene_mean_auroc": 0.9574092591686516,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.9596094049092018,
+          "auprc": 0.9557889549120905,
+          "recall_at_90prec": 0.8810800079412349,
+          "recall_at_95prec": 0.7899543378995434,
+          "fpr_at_90sens": 0.1030613880429556,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.9591696981987484,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "3D_VESM_35M": {
+        "all": {
+          "n": 11430,
+          "n_pos": 5107,
+          "n_neg": 6323,
+          "auroc": 0.9526380901808991,
+          "auprc": 0.9475209955174376,
+          "recall_at_90prec": 0.8531427452516154,
+          "recall_at_95prec": 0.7489719992167613,
+          "fpr_at_90sens": 0.12683852601613158,
+          "n_dual_genes": 513,
+          "per_gene_mean_auroc": 0.958848348989077,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.9528282662138928,
+          "auprc": 0.9476491949886898,
+          "recall_at_90prec": 0.8534842167957117,
+          "recall_at_95prec": 0.7488584474885844,
+          "fpr_at_90sens": 0.12646257413046963,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.9586912137705459,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "3D_VESM_650M": {
+        "all": {
+          "n": 11430,
+          "n_pos": 5107,
+          "n_neg": 6323,
+          "auroc": 0.9594327446728265,
+          "auprc": 0.9549314924362187,
+          "recall_at_90prec": 0.8815351478363032,
+          "recall_at_95prec": 0.7804973565694145,
+          "fpr_at_90sens": 0.09995255416732564,
+          "n_dual_genes": 513,
+          "per_gene_mean_auroc": 0.9555859866172235,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.9597418755003645,
+          "auprc": 0.9551737446599599,
+          "recall_at_90prec": 0.8824697240420886,
+          "recall_at_95prec": 0.7861822513400833,
+          "fpr_at_90sens": 0.09841320724475076,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.9573360665811206,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "3D_VESM_150M": {
+        "all": {
+          "n": 11430,
+          "n_pos": 5107,
+          "n_neg": 6323,
+          "auroc": 0.9548882756086025,
+          "auprc": 0.9510496138543066,
+          "recall_at_90prec": 0.8705698061484237,
+          "recall_at_95prec": 0.7667906794595652,
+          "fpr_at_90sens": 0.1118140123359165,
+          "n_dual_genes": 513,
+          "per_gene_mean_auroc": 0.9530395216244624,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.9551641780938064,
+          "auprc": 0.9512936943317277,
+          "recall_at_90prec": 0.8711534643637086,
+          "recall_at_95prec": 0.7706968433591423,
+          "fpr_at_90sens": 0.11107549286744671,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.9548282816985431,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "VESM_3B": {
+        "all": {
+          "n": 11430,
+          "n_pos": 5107,
+          "n_neg": 6323,
+          "auroc": 0.9439737676354512,
+          "auprc": 0.935718408371011,
+          "recall_at_90prec": 0.8000783238691992,
+          "recall_at_95prec": 0.6487174466418641,
+          "fpr_at_90sens": 0.14059781749169697,
+          "n_dual_genes": 513,
+          "per_gene_mean_auroc": 0.9474091691647615,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.9443298625274745,
+          "auprc": 0.936022868966657,
+          "recall_at_90prec": 0.7996823506055192,
+          "recall_at_95prec": 0.6489974190986698,
+          "fpr_at_90sens": 0.1394454239461452,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.9491149079967917,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "VESM_650M": {
+        "all": {
+          "n": 11430,
+          "n_pos": 5107,
+          "n_neg": 6323,
+          "auroc": 0.9419693120440973,
+          "auprc": 0.934099858132964,
+          "recall_at_90prec": 0.7947914626982573,
+          "recall_at_95prec": 0.6375562952809869,
+          "fpr_at_90sens": 0.14692392851494543,
+          "n_dual_genes": 513,
+          "per_gene_mean_auroc": 0.9437465711131937,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.9423933194091245,
+          "auprc": 0.9344877773914801,
+          "recall_at_90prec": 0.8004764740917213,
+          "recall_at_95prec": 0.642247369465952,
+          "fpr_at_90sens": 0.14601698990222792,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.9454321836490828,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "VESM_35M": {
+        "all": {
+          "n": 11430,
+          "n_pos": 5107,
+          "n_neg": 6323,
+          "auroc": 0.9318135626828323,
+          "auprc": 0.9226332993798714,
+          "recall_at_90prec": 0.75817505384766,
+          "recall_at_95prec": 0.5715684354807128,
+          "fpr_at_90sens": 0.18630396963466708,
+          "n_dual_genes": 513,
+          "per_gene_mean_auroc": 0.9311790368565196,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.9320383386374074,
+          "auprc": 0.9228813246146788,
+          "recall_at_90prec": 0.7581893984514592,
+          "recall_at_95prec": 0.5775263053404804,
+          "fpr_at_90sens": 0.18656836031415291,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.932755735726591,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "ESM2_3B": {
+        "all": {
+          "n": 11430,
+          "n_pos": 5107,
+          "n_neg": 6323,
+          "auroc": 0.9036438653430225,
+          "auprc": 0.8833400563355972,
+          "recall_at_90prec": 0.6007440767573918,
+          "recall_at_95prec": 0.30781280595261407,
+          "fpr_at_90sens": 0.27170646844852125,
+          "n_dual_genes": 513,
+          "per_gene_mean_auroc": 0.925008118685409,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.9038055399182132,
+          "auprc": 0.883384119163739,
+          "recall_at_90prec": 0.600357355568791,
+          "recall_at_95prec": 0.32062735755409966,
+          "fpr_at_90sens": 0.2713575893572688,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.9267544160962677,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "ESM2_650M": {
+        "all": {
+          "n": 11430,
+          "n_pos": 5107,
+          "n_neg": 6323,
+          "auroc": 0.8980098546490212,
+          "auprc": 0.8862837056902854,
+          "recall_at_90prec": 0.6336401018210299,
+          "recall_at_95prec": 0.3959271588016448,
+          "fpr_at_90sens": 0.2981179819705836,
+          "n_dual_genes": 513,
+          "per_gene_mean_auroc": 0.916992657181013,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.8983624401101985,
+          "auprc": 0.8867527851289918,
+          "recall_at_90prec": 0.6410561842366488,
+          "recall_at_95prec": 0.39567202700019855,
+          "fpr_at_90sens": 0.29764385318159964,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.9184866382498964,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "ESM1b_650M": {
+        "all": {
+          "n": 11430,
+          "n_pos": 5107,
+          "n_neg": 6323,
+          "auroc": 0.9038588286270832,
+          "auprc": 0.8895535896503433,
+          "recall_at_90prec": 0.6218915214411592,
+          "recall_at_95prec": 0.42059917759937343,
+          "fpr_at_90sens": 0.259528704728768,
+          "n_dual_genes": 513,
+          "per_gene_mean_auroc": 0.929348764018677,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.9051045185963668,
+          "auprc": 0.8907228530629115,
+          "recall_at_90prec": 0.6261663688703594,
+          "recall_at_95prec": 0.4200913242009132,
+          "fpr_at_90sens": 0.25581022599775605,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.9289107415293724,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "ESMC_600M": {
+        "all": {
+          "n": 11430,
+          "n_pos": 5107,
+          "n_neg": 6323,
+          "auroc": 0.9189392547483226,
+          "auprc": 0.9161363900165821,
+          "recall_at_90prec": 0.7564127667906795,
+          "recall_at_95prec": 0.6269825729391032,
+          "fpr_at_90sens": 0.26190099636248615,
+          "n_dual_genes": 513,
+          "per_gene_mean_auroc": 0.9326340475975469,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.9200120264076924,
+          "auprc": 0.9170714785067038,
+          "recall_at_90prec": 0.7629541393686718,
+          "recall_at_95prec": 0.634703196347032,
+          "fpr_at_90sens": 0.2604584067959609,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.9323545213227504,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "ESMC_6B": {
+        "all": {
+          "n": 11430,
+          "n_pos": 5107,
+          "n_neg": 6323,
+          "auroc": 0.9408439715874992,
+          "auprc": 0.9333699563392402,
+          "recall_at_90prec": 0.8032112786371647,
+          "recall_at_95prec": 0.6543959271588017,
+          "fpr_at_90sens": 0.16416258105329748,
+          "n_dual_genes": 513,
+          "per_gene_mean_auroc": 0.9502505745272841,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.941440393500343,
+          "auprc": 0.9338860597807522,
+          "recall_at_90prec": 0.8062338693666865,
+          "recall_at_95prec": 0.6650784196942625,
+          "fpr_at_90sens": 0.16284661003365924,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.9500345083562964,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "Profluent_E1_600M": {
+        "all": {
+          "n": 11430,
+          "n_pos": 5107,
+          "n_neg": 6323,
+          "auroc": 0.9088370178202287,
+          "auprc": 0.9031871970825255,
+          "recall_at_90prec": 0.6914039553553946,
+          "recall_at_95prec": 0.5116506755433718,
+          "fpr_at_90sens": 0.2649058990985292,
+          "n_dual_genes": 513,
+          "per_gene_mean_auroc": 0.9312692698139756,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.9103385070688478,
+          "auprc": 0.9044480444801188,
+          "recall_at_90prec": 0.7026007544173118,
+          "recall_at_95prec": 0.5159817351598174,
+          "fpr_at_90sens": 0.2596569963135118,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.9309562009547128,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "AMPLIFY_350M": {
+        "all": {
+          "n": 11430,
+          "n_pos": 5107,
+          "n_neg": 6323,
+          "auroc": 0.8630865816613822,
+          "auprc": 0.8476194072869134,
+          "recall_at_90prec": 0.5116506755433718,
+          "recall_at_95prec": 0.16389269629919717,
+          "fpr_at_90sens": 0.4312826190099636,
+          "n_dual_genes": 513,
+          "per_gene_mean_auroc": 0.8519717729401202,
+          "per_gene_median_auroc": 0.9777777777777777
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.863930857797514,
+          "auprc": 0.8491937625631282,
+          "recall_at_90prec": 0.5141949573158626,
+          "recall_at_95prec": 0.18304546356958507,
+          "fpr_at_90sens": 0.43003686488219267,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.8533571588954691,
+          "per_gene_median_auroc": 0.9777777777777777
+        }
+      },
+      "ProSST_2048": {
+        "all": {
+          "n": 11430,
+          "n_pos": 5107,
+          "n_neg": 6323,
+          "auroc": 0.8382051273396167,
+          "auprc": 0.8534803440933469,
+          "recall_at_90prec": 0.5983943606814177,
+          "recall_at_95prec": 0.4805169375367143,
+          "fpr_at_90sens": 0.6580736991934208,
+          "n_dual_genes": 513,
+          "per_gene_mean_auroc": 0.8460540296652425,
+          "per_gene_median_auroc": 0.9777777777777779
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.8377608677036921,
+          "auprc": 0.8534283229189075,
+          "recall_at_90prec": 0.5987691085963868,
+          "recall_at_95prec": 0.48421679571173315,
+          "fpr_at_90sens": 0.6610033659240263,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.8463864145314632,
+          "per_gene_median_auroc": 0.9777777777777779
+        }
+      },
+      "SaProt_650M": {
+        "all": {
+          "n": 11430,
+          "n_pos": 5107,
+          "n_neg": 6323,
+          "auroc": 0.9186153311077156,
+          "auprc": 0.921152659517326,
+          "recall_at_90prec": 0.8149598590170355,
+          "recall_at_95prec": 0.7131388290581555,
+          "fpr_at_90sens": 0.26632927407876006,
+          "n_dual_genes": 513,
+          "per_gene_mean_auroc": 0.9270563652394347,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.918872836601392,
+          "auprc": 0.9213826316117004,
+          "recall_at_90prec": 0.8153662894580107,
+          "recall_at_95prec": 0.7139170140956919,
+          "fpr_at_90sens": 0.2651065875941657,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.9277661146588674,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "SaProt_1.3B": {
+        "all": {
+          "n": 11430,
+          "n_pos": 5107,
+          "n_neg": 6323,
+          "auroc": 0.918728874705066,
+          "auprc": 0.9209976247176143,
+          "recall_at_90prec": 0.8128059526140591,
+          "recall_at_95prec": 0.6994321519483062,
+          "fpr_at_90sens": 0.2500395381938953,
+          "n_dual_genes": 513,
+          "per_gene_mean_auroc": 0.9275348483669174,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 11276,
+          "n_pos": 5037,
+          "n_neg": 6239,
+          "auroc": 0.9188299896998786,
+          "auprc": 0.9210650768699182,
+          "recall_at_90prec": 0.8131824498709549,
+          "recall_at_95prec": 0.7014095691880088,
+          "fpr_at_90sens": 0.2510017631030614,
+          "n_dual_genes": 511,
+          "per_gene_mean_auroc": 0.9282789016554586,
+          "per_gene_median_auroc": 1.0
+        }
+      }
+    },
+    "XL_definitive": {
+      "AlphaMissense": {
+        "all": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.9264623148869143,
+          "auprc": 0.9404871676257307,
+          "recall_at_90prec": 0.8230398598335523,
+          "recall_at_95prec": 0.6408234778799825,
+          "fpr_at_90sens": 0.2037144515380151,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9433476220506035,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.9264623148869143,
+          "auprc": 0.9404871676257307,
+          "recall_at_90prec": 0.8230398598335523,
+          "recall_at_95prec": 0.6408234778799825,
+          "fpr_at_90sens": 0.2037144515380151,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9433476220506035,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "3D_VESM_3B": {
+        "all": {
+          "n": 4007,
+          "n_pos": 2284,
+          "n_neg": 1723,
+          "auroc": 0.9596633778293674,
+          "auprc": 0.970216659894443,
+          "recall_at_90prec": 0.9211908931698775,
+          "recall_at_95prec": 0.852014010507881,
+          "fpr_at_90sens": 0.1004062681369704,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9505105011255532,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.9596474891124156,
+          "auprc": 0.9701944753488475,
+          "recall_at_90prec": 0.9211563731931669,
+          "recall_at_95prec": 0.8519491896627245,
+          "fpr_at_90sens": 0.1004062681369704,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9505105011255532,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "3D_VESM_35M": {
+        "all": {
+          "n": 4007,
+          "n_pos": 2284,
+          "n_neg": 1723,
+          "auroc": 0.9545763864395685,
+          "auprc": 0.9671542028530473,
+          "recall_at_90prec": 0.9128721541155866,
+          "recall_at_95prec": 0.8309982486865148,
+          "fpr_at_90sens": 0.11085316308763785,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9477568884965746,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.9545585237373618,
+          "auprc": 0.9671298679785822,
+          "recall_at_90prec": 0.9128339903635567,
+          "recall_at_95prec": 0.8309242225142357,
+          "fpr_at_90sens": 0.11085316308763785,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9477568884965746,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "3D_VESM_650M": {
+        "all": {
+          "n": 4007,
+          "n_pos": 2284,
+          "n_neg": 1723,
+          "auroc": 0.9570127755421906,
+          "auprc": 0.9688453975485897,
+          "recall_at_90prec": 0.9185639229422067,
+          "recall_at_95prec": 0.8498248686514887,
+          "fpr_at_90sens": 0.10504933255948927,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9429113180115922,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.956995471588559,
+          "auprc": 0.968821509001373,
+          "recall_at_90prec": 0.9185282522996058,
+          "recall_at_95prec": 0.8497590889180903,
+          "fpr_at_90sens": 0.10504933255948927,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9429113180115922,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "3D_VESM_150M": {
+        "all": {
+          "n": 4007,
+          "n_pos": 2284,
+          "n_neg": 1723,
+          "auroc": 0.9551430476513798,
+          "auprc": 0.9679332846264243,
+          "recall_at_90prec": 0.9137478108581436,
+          "recall_at_95prec": 0.8419439579684763,
+          "fpr_at_90sens": 0.11259431224608242,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9542536990461903,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.9551251789387304,
+          "auprc": 0.967909299303187,
+          "recall_at_90prec": 0.9137100306614104,
+          "recall_at_95prec": 0.8418747262374069,
+          "fpr_at_90sens": 0.11259431224608242,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9542536990461903,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "VESM_3B": {
+        "all": {
+          "n": 4007,
+          "n_pos": 2284,
+          "n_neg": 1723,
+          "auroc": 0.944850904574252,
+          "auprc": 0.9601097595954683,
+          "recall_at_90prec": 0.8760945709281961,
+          "recall_at_95prec": 0.771015761821366,
+          "fpr_at_90sens": 0.17237376668601276,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9379542230420799,
+          "per_gene_median_auroc": 0.9973404255319149
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.9448280192566165,
+          "auprc": 0.9600774760430921,
+          "recall_at_90prec": 0.8760402978537013,
+          "recall_at_95prec": 0.7709154621112572,
+          "fpr_at_90sens": 0.17237376668601276,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9379542230420799,
+          "per_gene_median_auroc": 0.9973404255319149
+        }
+      },
+      "VESM_650M": {
+        "all": {
+          "n": 4007,
+          "n_pos": 2284,
+          "n_neg": 1723,
+          "auroc": 0.9416468546999339,
+          "auprc": 0.9586391979311043,
+          "recall_at_90prec": 0.8651488616462347,
+          "recall_at_95prec": 0.7740805604203153,
+          "fpr_at_90sens": 0.17643644805571676,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9334558450649063,
+          "per_gene_median_auroc": 0.9980314960629921
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.9416225659438952,
+          "auprc": 0.9586058627940813,
+          "recall_at_90prec": 0.86508979413053,
+          "recall_at_95prec": 0.7739816031537451,
+          "fpr_at_90sens": 0.17643644805571676,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9334558450649063,
+          "per_gene_median_auroc": 0.9980314960629921
+        }
+      },
+      "VESM_35M": {
+        "all": {
+          "n": 4007,
+          "n_pos": 2284,
+          "n_neg": 1723,
+          "auroc": 0.9375024775546257,
+          "auprc": 0.9551423425510026,
+          "recall_at_90prec": 0.8524518388791593,
+          "recall_at_95prec": 0.7587565674255692,
+          "fpr_at_90sens": 0.2066163668020894,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9347522475496188,
+          "per_gene_median_auroc": 0.9973404255319149
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.9374775174655132,
+          "auprc": 0.955107913029794,
+          "recall_at_90prec": 0.8523872098116513,
+          "recall_at_95prec": 0.7586508979413052,
+          "fpr_at_90sens": 0.2066163668020894,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9347522475496188,
+          "per_gene_median_auroc": 0.9973404255319149
+        }
+      },
+      "ESM2_3B": {
+        "all": {
+          "n": 4007,
+          "n_pos": 2284,
+          "n_neg": 1723,
+          "auroc": 0.8815341373993351,
+          "auprc": 0.9006270188209103,
+          "recall_at_90prec": 0.6466725043782837,
+          "recall_at_95prec": 0.31961471103327493,
+          "fpr_at_90sens": 0.3186302959953569,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.8797447045364267,
+          "per_gene_median_auroc": 0.9565217391304347
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.881483518061912,
+          "auprc": 0.9005298170225078,
+          "recall_at_90prec": 0.6465177398160316,
+          "recall_at_95prec": 0.3193166885676741,
+          "fpr_at_90sens": 0.3186302959953569,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.8797447045364267,
+          "per_gene_median_auroc": 0.9565217391304347
+        }
+      },
+      "ESM2_650M": {
+        "all": {
+          "n": 4007,
+          "n_pos": 2284,
+          "n_neg": 1723,
+          "auroc": 0.9042953682179801,
+          "auprc": 0.9322885396928117,
+          "recall_at_90prec": 0.8042907180385289,
+          "recall_at_95prec": 0.6085814360770578,
+          "fpr_at_90sens": 0.269297736506094,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.8789352703892397,
+          "per_gene_median_auroc": 0.961392405063291
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.904255735636155,
+          "auprc": 0.9322340130797397,
+          "recall_at_90prec": 0.8042049934296978,
+          "recall_at_95prec": 0.6084099868593955,
+          "fpr_at_90sens": 0.269297736506094,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.8789352703892397,
+          "per_gene_median_auroc": 0.961392405063291
+        }
+      },
+      "ESM1b_650M": {
+        "all": {
+          "n": 4007,
+          "n_pos": 2284,
+          "n_neg": 1723,
+          "auroc": 0.9061910151417975,
+          "auprc": 0.9257252469343589,
+          "recall_at_90prec": 0.771015761821366,
+          "recall_at_95prec": 0.542907180385289,
+          "fpr_at_90sens": 0.24956471271038885,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.8988939700143594,
+          "per_gene_median_auroc": 0.9803921568627452
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.9061756010828732,
+          "auprc": 0.9256980673544538,
+          "recall_at_90prec": 0.7709154621112572,
+          "recall_at_95prec": 0.5431449846692948,
+          "fpr_at_90sens": 0.24956471271038885,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.8988939700143594,
+          "per_gene_median_auroc": 0.9803921568627452
+        }
+      },
+      "ESMC_600M": {
+        "all": {
+          "n": 4007,
+          "n_pos": 2284,
+          "n_neg": 1723,
+          "auroc": 0.927001711672611,
+          "auprc": 0.9485776621561168,
+          "recall_at_90prec": 0.8581436077057794,
+          "recall_at_95prec": 0.7469352014010507,
+          "fpr_at_90sens": 0.20429483459082995,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.8973274763947804,
+          "per_gene_median_auroc": 0.9770955165692008
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.9269781261940371,
+          "auprc": 0.9485475019917259,
+          "recall_at_90prec": 0.8580814717477004,
+          "recall_at_95prec": 0.7468243539202803,
+          "fpr_at_90sens": 0.20429483459082995,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.8973274763947804,
+          "per_gene_median_auroc": 0.9770955165692008
+        }
+      },
+      "ESMC_6B": {
+        "all": {
+          "n": 4007,
+          "n_pos": 2284,
+          "n_neg": 1723,
+          "auroc": 0.9419796093442687,
+          "auprc": 0.9538426980312014,
+          "recall_at_90prec": 0.8686514886164624,
+          "recall_at_95prec": 0.7640105078809106,
+          "fpr_at_90sens": 0.17933836331979106,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9332837963709208,
+          "per_gene_median_auroc": 0.9880952380952381
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.9419573729875034,
+          "auprc": 0.9538088938106813,
+          "recall_at_90prec": 0.8685939553219448,
+          "recall_at_95prec": 0.7639071397284275,
+          "fpr_at_90sens": 0.17933836331979106,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9332837963709208,
+          "per_gene_median_auroc": 0.9880952380952381
+        }
+      },
+      "Profluent_E1_600M": {
+        "all": {
+          "n": 4007,
+          "n_pos": 2284,
+          "n_neg": 1723,
+          "auroc": 0.9121351133779819,
+          "auprc": 0.9380211768326554,
+          "recall_at_90prec": 0.8318739054290718,
+          "recall_at_95prec": 0.7005253940455342,
+          "fpr_at_90sens": 0.248984329657574,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.8953033315479318,
+          "per_gene_median_auroc": 0.9753086419753086
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.9121006942987977,
+          "auprc": 0.9379773229931115,
+          "recall_at_90prec": 0.8318002628120894,
+          "recall_at_95prec": 0.7003942181340341,
+          "fpr_at_90sens": 0.248984329657574,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.8953033315479318,
+          "per_gene_median_auroc": 0.9753086419753086
+        }
+      },
+      "AMPLIFY_350M": {
+        "all": {
+          "n": 4007,
+          "n_pos": 2284,
+          "n_neg": 1723,
+          "auroc": 0.8563113607695615,
+          "auprc": 0.8822817207353885,
+          "recall_at_90prec": 0.5529772329246935,
+          "recall_at_95prec": 0.23467600700525393,
+          "fpr_at_90sens": 0.408009286128845,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.8307986252763784,
+          "per_gene_median_auroc": 0.8941219423147133
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.8562552861761299,
+          "auprc": 0.8821892983772051,
+          "recall_at_90prec": 0.5527814279456855,
+          "recall_at_95prec": 0.23434077967586509,
+          "fpr_at_90sens": 0.408009286128845,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.8307986252763784,
+          "per_gene_median_auroc": 0.8941219423147133
+        }
+      },
+      "ProSST_2048": {
+        "all": {
+          "n": 4007,
+          "n_pos": 2284,
+          "n_neg": 1723,
+          "auroc": 0.8398866982506177,
+          "auprc": 0.9009525989979001,
+          "recall_at_90prec": 0.6974605954465849,
+          "recall_at_95prec": 0.589754816112084,
+          "fpr_at_90sens": 0.6564132327336042,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.8135464677818046,
+          "per_gene_median_auroc": 0.8333333333333334
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.8398178364956964,
+          "auprc": 0.9008729087473446,
+          "recall_at_90prec": 0.6964520367936925,
+          "recall_at_95prec": 0.589575120455541,
+          "fpr_at_90sens": 0.6564132327336042,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.8135464677818046,
+          "per_gene_median_auroc": 0.8333333333333334
+        }
+      },
+      "SaProt_650M": {
+        "all": {
+          "n": 4007,
+          "n_pos": 2284,
+          "n_neg": 1723,
+          "auroc": 0.9363892296761748,
+          "auprc": 0.9560708234652701,
+          "recall_at_90prec": 0.8800350262697023,
+          "recall_at_95prec": 0.8047285464098074,
+          "fpr_at_90sens": 0.16192687173534534,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9225404356240697,
+          "per_gene_median_auroc": 0.9863547758284601
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.9363664512665087,
+          "auprc": 0.9560423869717003,
+          "recall_at_90prec": 0.8799824791940429,
+          "recall_at_95prec": 0.8046430135786247,
+          "fpr_at_90sens": 0.16192687173534534,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9225404356240697,
+          "per_gene_median_auroc": 0.9863547758284601
+        }
+      },
+      "SaProt_1.3B": {
+        "all": {
+          "n": 4007,
+          "n_pos": 2284,
+          "n_neg": 1723,
+          "auroc": 0.9377291420393502,
+          "auprc": 0.9573375951017274,
+          "recall_at_90prec": 0.8887915936952715,
+          "recall_at_95prec": 0.8012259194395797,
+          "fpr_at_90sens": 0.16598955310504934,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9094708763820203,
+          "per_gene_median_auroc": 0.9897435897435898
+        },
+        "matched_am": {
+          "n": 4006,
+          "n_pos": 2283,
+          "n_neg": 1723,
+          "auroc": 0.9377041541241136,
+          "auprc": 0.9573066564948821,
+          "recall_at_90prec": 0.8887428821725799,
+          "recall_at_95prec": 0.8011388523872098,
+          "fpr_at_90sens": 0.16598955310504934,
+          "n_dual_genes": 99,
+          "per_gene_mean_auroc": 0.9094708763820203,
+          "per_gene_median_auroc": 0.9897435897435898
+        }
+      }
+    },
+    "AD_non_HI": {
+      "AlphaMissense": {
+        "all": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.9503598955113043,
+          "auprc": 0.9157121758281542,
+          "recall_at_90prec": 0.7361325115562404,
+          "recall_at_95prec": 0.5365947611710323,
+          "fpr_at_90sens": 0.13991507430997877,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.9368346430509334,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.9503598955113043,
+          "auprc": 0.9157121758281542,
+          "recall_at_90prec": 0.7361325115562404,
+          "recall_at_95prec": 0.5365947611710323,
+          "fpr_at_90sens": 0.13991507430997877,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.9368346430509334,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "3D_VESM_3B": {
+        "all": {
+          "n": 7353,
+          "n_pos": 2597,
+          "n_neg": 4756,
+          "auroc": 0.9484580286563425,
+          "auprc": 0.916058046012912,
+          "recall_at_90prec": 0.7558721601848286,
+          "recall_at_95prec": 0.5887562572198691,
+          "fpr_at_90sens": 0.1402439024390244,
+          "n_dual_genes": 240,
+          "per_gene_mean_auroc": 0.9169794611853205,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.9482985828270833,
+          "auprc": 0.9163507426599997,
+          "recall_at_90prec": 0.7561633281972265,
+          "recall_at_95prec": 0.5889830508474576,
+          "fpr_at_90sens": 0.14118895966029724,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.9169658041266863,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "3D_VESM_35M": {
+        "all": {
+          "n": 7353,
+          "n_pos": 2597,
+          "n_neg": 4756,
+          "auroc": 0.9461896498288606,
+          "auprc": 0.914870335323368,
+          "recall_at_90prec": 0.7547169811320755,
+          "recall_at_95prec": 0.5802849441663458,
+          "fpr_at_90sens": 0.14823380992430613,
+          "n_dual_genes": 240,
+          "per_gene_mean_auroc": 0.9177166259967576,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.9460240562812623,
+          "auprc": 0.9151682900290854,
+          "recall_at_90prec": 0.7550077041602465,
+          "recall_at_95prec": 0.5805084745762712,
+          "fpr_at_90sens": 0.14925690021231422,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.9178068771044108,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "3D_VESM_650M": {
+        "all": {
+          "n": 7353,
+          "n_pos": 2597,
+          "n_neg": 4756,
+          "auroc": 0.9504016246992631,
+          "auprc": 0.9208420126131689,
+          "recall_at_90prec": 0.771274547554871,
+          "recall_at_95prec": 0.6218713900654601,
+          "fpr_at_90sens": 0.13351555929352396,
+          "n_dual_genes": 240,
+          "per_gene_mean_auroc": 0.9241080849818766,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.9502395895694504,
+          "auprc": 0.9211082997951292,
+          "recall_at_90prec": 0.7715716486902927,
+          "recall_at_95prec": 0.6221109399075501,
+          "fpr_at_90sens": 0.13418259023354565,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.924056618820888,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "3D_VESM_150M": {
+        "all": {
+          "n": 7353,
+          "n_pos": 2597,
+          "n_neg": 4756,
+          "auroc": 0.9465546711885001,
+          "auprc": 0.9173499801546783,
+          "recall_at_90prec": 0.7639584135541009,
+          "recall_at_95prec": 0.6153253754331921,
+          "fpr_at_90sens": 0.15285954583683767,
+          "n_dual_genes": 240,
+          "per_gene_mean_auroc": 0.9160594269290996,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.9463975690184802,
+          "auprc": 0.9176475825584496,
+          "recall_at_90prec": 0.7654083204930663,
+          "recall_at_95prec": 0.615562403697997,
+          "fpr_at_90sens": 0.15371549893842887,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.9160380384901611,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "VESM_3B": {
+        "all": {
+          "n": 7353,
+          "n_pos": 2597,
+          "n_neg": 4756,
+          "auroc": 0.9411300740681248,
+          "auprc": 0.9045290746581187,
+          "recall_at_90prec": 0.6811705814401232,
+          "recall_at_95prec": 0.5514054678475163,
+          "fpr_at_90sens": 0.16736753574432295,
+          "n_dual_genes": 240,
+          "per_gene_mean_auroc": 0.9119064620728643,
+          "per_gene_median_auroc": 0.9957712041045375
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.9409885042806343,
+          "auprc": 0.9049301604055082,
+          "recall_at_90prec": 0.6814329738058552,
+          "recall_at_95prec": 0.551617873651772,
+          "fpr_at_90sens": 0.1681528662420382,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.9118501747695876,
+          "per_gene_median_auroc": 0.9957712041045375
+        }
+      },
+      "VESM_650M": {
+        "all": {
+          "n": 7353,
+          "n_pos": 2597,
+          "n_neg": 4756,
+          "auroc": 0.9399030808984813,
+          "auprc": 0.9036297770183168,
+          "recall_at_90prec": 0.6807855217558721,
+          "recall_at_95prec": 0.5579514824797843,
+          "fpr_at_90sens": 0.1757779646761985,
+          "n_dual_genes": 240,
+          "per_gene_mean_auroc": 0.9129163926873967,
+          "per_gene_median_auroc": 0.9953703703703705
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.9397305261401667,
+          "auprc": 0.9039731635247664,
+          "recall_at_90prec": 0.6856702619414484,
+          "recall_at_95prec": 0.5581664098613252,
+          "fpr_at_90sens": 0.17685774946921443,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.9128685921960069,
+          "per_gene_median_auroc": 0.9953703703703705
+        }
+      },
+      "VESM_35M": {
+        "all": {
+          "n": 7353,
+          "n_pos": 2597,
+          "n_neg": 4756,
+          "auroc": 0.9336000764937741,
+          "auprc": 0.8954860539040044,
+          "recall_at_90prec": 0.6480554485945321,
+          "recall_at_95prec": 0.4978821717366192,
+          "fpr_at_90sens": 0.19659377628259042,
+          "n_dual_genes": 240,
+          "per_gene_mean_auroc": 0.9116583015379475,
+          "per_gene_median_auroc": 0.9923076923076923
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.9334662341868432,
+          "auprc": 0.8959305165122956,
+          "recall_at_90prec": 0.6483050847457628,
+          "recall_at_95prec": 0.49807395993836673,
+          "fpr_at_90sens": 0.19787685774946923,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.9123816368840745,
+          "per_gene_median_auroc": 0.9923076923076923
+        }
+      },
+      "ESM2_3B": {
+        "all": {
+          "n": 7353,
+          "n_pos": 2597,
+          "n_neg": 4756,
+          "auroc": 0.8644410173736727,
+          "auprc": 0.7872778178736515,
+          "recall_at_90prec": 0.2726222564497497,
+          "recall_at_95prec": 0.06700038505968425,
+          "fpr_at_90sens": 0.39234650967199325,
+          "n_dual_genes": 240,
+          "per_gene_mean_auroc": 0.8768645728996435,
+          "per_gene_median_auroc": 0.9627873563218392
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.8639052731787268,
+          "auprc": 0.7882956366868907,
+          "recall_at_90prec": 0.27465331278890603,
+          "recall_at_95prec": 0.0970724191063174,
+          "fpr_at_90sens": 0.39490445859872614,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.876904669955474,
+          "per_gene_median_auroc": 0.9627873563218392
+        }
+      },
+      "ESM2_650M": {
+        "all": {
+          "n": 7353,
+          "n_pos": 2597,
+          "n_neg": 4756,
+          "auroc": 0.8638970679437652,
+          "auprc": 0.8162158511840328,
+          "recall_at_90prec": 0.45783596457450904,
+          "recall_at_95prec": 0.2144782441278398,
+          "fpr_at_90sens": 0.4716148023549201,
+          "n_dual_genes": 240,
+          "per_gene_mean_auroc": 0.8433949887574244,
+          "per_gene_median_auroc": 0.9472222222222222
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.8638056588774499,
+          "auprc": 0.8172334050821898,
+          "recall_at_90prec": 0.45839753466872113,
+          "recall_at_95prec": 0.23073959938366717,
+          "fpr_at_90sens": 0.4704883227176221,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.8453035258917939,
+          "per_gene_median_auroc": 0.9472222222222222
+        }
+      },
+      "ESM1b_650M": {
+        "all": {
+          "n": 7353,
+          "n_pos": 2597,
+          "n_neg": 4756,
+          "auroc": 0.9106922233164811,
+          "auprc": 0.8529778643571353,
+          "recall_at_90prec": 0.49634193299961493,
+          "recall_at_95prec": 0.16288024643819793,
+          "fpr_at_90sens": 0.2323380992430614,
+          "n_dual_genes": 240,
+          "per_gene_mean_auroc": 0.8791803237384236,
+          "per_gene_median_auroc": 0.9727011494252873
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.9102426892262798,
+          "auprc": 0.8532879138424799,
+          "recall_at_90prec": 0.5007704160246533,
+          "recall_at_95prec": 0.16294298921417566,
+          "fpr_at_90sens": 0.23439490445859873,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.8781650323412674,
+          "per_gene_median_auroc": 0.9714052287581699
+        }
+      },
+      "ESMC_600M": {
+        "all": {
+          "n": 7353,
+          "n_pos": 2597,
+          "n_neg": 4756,
+          "auroc": 0.9073150167123676,
+          "auprc": 0.8784101465454439,
+          "recall_at_90prec": 0.6661532537543319,
+          "recall_at_95prec": 0.5213708124759338,
+          "fpr_at_90sens": 0.3015138772077376,
+          "n_dual_genes": 240,
+          "per_gene_mean_auroc": 0.877646675896433,
+          "per_gene_median_auroc": 0.9961001642036125
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.9074057262684058,
+          "auprc": 0.8795756506147235,
+          "recall_at_90prec": 0.6664098613251156,
+          "recall_at_95prec": 0.5215716486902927,
+          "fpr_at_90sens": 0.3029723991507431,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.8792928728228044,
+          "per_gene_median_auroc": 0.9962661093695576
+        }
+      },
+      "ESMC_6B": {
+        "all": {
+          "n": 7353,
+          "n_pos": 2597,
+          "n_neg": 4756,
+          "auroc": 0.9281113162531782,
+          "auprc": 0.8874882518793206,
+          "recall_at_90prec": 0.673084328070851,
+          "recall_at_95prec": 0.38005390835579517,
+          "fpr_at_90sens": 0.19953742640874686,
+          "n_dual_genes": 240,
+          "per_gene_mean_auroc": 0.9315211621599552,
+          "per_gene_median_auroc": 1.0
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.9279439379218068,
+          "auprc": 0.8881447436573017,
+          "recall_at_90prec": 0.6733436055469953,
+          "recall_at_95prec": 0.3802003081664099,
+          "fpr_at_90sens": 0.2010615711252654,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.9310434232451377,
+          "per_gene_median_auroc": 1.0
+        }
+      },
+      "Profluent_E1_600M": {
+        "all": {
+          "n": 7353,
+          "n_pos": 2597,
+          "n_neg": 4756,
+          "auroc": 0.9134894115063865,
+          "auprc": 0.8755321622837158,
+          "recall_at_90prec": 0.6365036580670004,
+          "recall_at_95prec": 0.42048517520215634,
+          "fpr_at_90sens": 0.25967199327165685,
+          "n_dual_genes": 240,
+          "per_gene_mean_auroc": 0.8571614281367128,
+          "per_gene_median_auroc": 0.9669790758500436
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.9134424510679504,
+          "auprc": 0.8766021859433816,
+          "recall_at_90prec": 0.639060092449923,
+          "recall_at_95prec": 0.4549306625577812,
+          "fpr_at_90sens": 0.26093418259023354,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.8582085145955517,
+          "per_gene_median_auroc": 0.9669790758500436
+        }
+      },
+      "AMPLIFY_350M": {
+        "all": {
+          "n": 7353,
+          "n_pos": 2597,
+          "n_neg": 4756,
+          "auroc": 0.866797281459198,
+          "auprc": 0.756723803062127,
+          "recall_at_90prec": 0.0011551790527531767,
+          "recall_at_95prec": 0.0011551790527531767,
+          "fpr_at_90sens": 0.340201850294365,
+          "n_dual_genes": 240,
+          "per_gene_mean_auroc": 0.8492911029657007,
+          "per_gene_median_auroc": 0.9
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.8666030378272633,
+          "auprc": 0.7577288820343859,
+          "recall_at_90prec": 0.0011556240369799693,
+          "recall_at_95prec": 0.0011556240369799693,
+          "fpr_at_90sens": 0.3411889596602972,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.8497919815446325,
+          "per_gene_median_auroc": 0.9003968253968254
+        }
+      },
+      "ProSST_2048": {
+        "all": {
+          "n": 7353,
+          "n_pos": 2597,
+          "n_neg": 4756,
+          "auroc": 0.7613997826307316,
+          "auprc": 0.7378866278648349,
+          "recall_at_90prec": 0.4143242202541394,
+          "recall_at_95prec": 0.2907200616095495,
+          "fpr_at_90sens": 0.8431455004205215,
+          "n_dual_genes": 240,
+          "per_gene_mean_auroc": 0.74608047078647,
+          "per_gene_median_auroc": 0.8214623917748918
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.7615229129249964,
+          "auprc": 0.7391883433082695,
+          "recall_at_90prec": 0.41448382126348227,
+          "recall_at_95prec": 0.29738058551617874,
+          "fpr_at_90sens": 0.843099787685775,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.7483522977367706,
+          "per_gene_median_auroc": 0.823248106060606
+        }
+      },
+      "SaProt_650M": {
+        "all": {
+          "n": 7353,
+          "n_pos": 2597,
+          "n_neg": 4756,
+          "auroc": 0.8940809379911413,
+          "auprc": 0.870092567808114,
+          "recall_at_90prec": 0.6746245668078552,
+          "recall_at_95prec": 0.4994224104736234,
+          "fpr_at_90sens": 0.415475189234651,
+          "n_dual_genes": 240,
+          "per_gene_mean_auroc": 0.844492470106686,
+          "per_gene_median_auroc": 0.9794179894179894
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.894145778741752,
+          "auprc": 0.8707226073402086,
+          "recall_at_90prec": 0.674884437596302,
+          "recall_at_95prec": 0.49961479198767333,
+          "fpr_at_90sens": 0.41656050955414015,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.8470326223097898,
+          "per_gene_median_auroc": 0.9804761904761905
+        }
+      },
+      "SaProt_1.3B": {
+        "all": {
+          "n": 7353,
+          "n_pos": 2597,
+          "n_neg": 4756,
+          "auroc": 0.8935597391439238,
+          "auprc": 0.8707528025559338,
+          "recall_at_90prec": 0.699653446284174,
+          "recall_at_95prec": 0.5298421255294571,
+          "fpr_at_90sens": 0.4234650967199327,
+          "n_dual_genes": 240,
+          "per_gene_mean_auroc": 0.8531873995672873,
+          "per_gene_median_auroc": 0.9878246753246753
+        },
+        "matched_am": {
+          "n": 7306,
+          "n_pos": 2596,
+          "n_neg": 4710,
+          "auroc": 0.8936053834250963,
+          "auprc": 0.871345506685255,
+          "recall_at_90prec": 0.7006933744221879,
+          "recall_at_95prec": 0.5300462249614792,
+          "fpr_at_90sens": 0.42462845010615713,
+          "n_dual_genes": 238,
+          "per_gene_mean_auroc": 0.8552270826201294,
+          "per_gene_median_auroc": 0.9878246753246753
+        }
+      }
+    }
+  },
+  "premode_zero_shot": {
+    "LOF_vs_Neutral": {
+      "AlphaMissense": {
+        "all": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.8236498471928362,
+          "auprc": 0.9940747219845777,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.5555555555555556
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.8236498471928362,
+          "auprc": 0.9940747219845777,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.5555555555555556
+        }
+      },
+      "3D_VESM_3B": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.8910170781497841,
+          "auprc": 0.9966282129742439,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.34074074074074073
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.8910972907895393,
+          "auprc": 0.9966259745507247,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.34074074074074073
+        }
+      },
+      "3D_VESM_35M": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.8891869207405986,
+          "auprc": 0.9966074204693267,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.37777777777777777
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.8892628924365797,
+          "auprc": 0.9966049581040644,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.37777777777777777
+        }
+      },
+      "3D_VESM_650M": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.8915612174494448,
+          "auprc": 0.9966932975813934,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.35555555555555557
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.8916693381205787,
+          "auprc": 0.9966917907202515,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.35555555555555557
+        }
+      },
+      "3D_VESM_150M": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.8905405117043297,
+          "auprc": 0.9965831422977478,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.37037037037037035
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.8906855306932245,
+          "auprc": 0.996582848765112,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.37037037037037035
+        }
+      },
+      "VESM_3B": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.8637667242814161,
+          "auprc": 0.9956303843375545,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.4222222222222222
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.8638007309097903,
+          "auprc": 0.9956254076809667,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.4222222222222222
+        }
+      },
+      "VESM_650M": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.8690573231191628,
+          "auprc": 0.9958596289787022,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.4222222222222222
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.8690980459205119,
+          "auprc": 0.9958553130619592,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.4222222222222222
+        }
+      },
+      "VESM_35M": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.859799130799707,
+          "auprc": 0.9955636845806124,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.4222222222222222
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.8598298818148788,
+          "auprc": 0.9955587977336837,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.4222222222222222
+        }
+      },
+      "ESM2_3B": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.7939476061427282,
+          "auprc": 0.9921740268345748,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.5259259259259259
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.7938072136379503,
+          "auprc": 0.9921551370683142,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.5259259259259259
+        }
+      },
+      "ESM2_650M": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.8406169757235629,
+          "auprc": 0.9944529600611944,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.4666666666666667
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.8405726172412074,
+          "auprc": 0.9944439595706027,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.4666666666666667
+        }
+      },
+      "ESM1b_650M": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.8118793077694557,
+          "auprc": 0.9932405345091546,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.5481481481481482
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.8121875289407506,
+          "auprc": 0.9932423391662604,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.5407407407407407
+        }
+      },
+      "ESMC_600M": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.8600843593737775,
+          "auprc": 0.9952806681945274,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.4740740740740741
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.8603734336375229,
+          "auprc": 0.995283704749744,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.4740740740740741
+        }
+      },
+      "ESMC_6B": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.8142578722375151,
+          "auprc": 0.9932440118586434,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.5407407407407407
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.8142976213374368,
+          "auprc": 0.9932367331795916,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.5407407407407407
+        }
+      },
+      "Profluent_E1_600M": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.8556508688446464,
+          "auprc": 0.9951876987131419,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.4666666666666667
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.8560456782999579,
+          "auprc": 0.9951936483282937,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.45925925925925926
+        }
+      },
+      "AMPLIFY_350M": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.756976719373493,
+          "auprc": 0.9899177882256465,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.6148148148148148
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.7572538878559267,
+          "auprc": 0.9899137750257858,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.6148148148148148
+        }
+      },
+      "ProSST_2048": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.7799578914424314,
+          "auprc": 0.993134589153892,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.762962962962963
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.7799348877633162,
+          "auprc": 0.9931232430258695,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.762962962962963
+        }
+      },
+      "SaProt_650M": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.8666111857968974,
+          "auprc": 0.9956145287395871,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.4148148148148148
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.8668525998589472,
+          "auprc": 0.9956162240301938,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.4148148148148148
+        }
+      },
+      "SaProt_1.3B": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.8718740441997596,
+          "auprc": 0.9959877256099539,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.4444444444444444
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.8720323708975373,
+          "auprc": 0.9959872874607495,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.4444444444444444
+        }
+      },
+      "EVE": {
+        "all": {
+          "n": 4231,
+          "n_pos": 4156,
+          "n_neg": 75,
+          "auroc": 0.8956288097529677,
+          "auprc": 0.9977914245624637,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.37333333333333335
+        },
+        "matched_core": {
+          "n": 4231,
+          "n_pos": 4156,
+          "n_neg": 75,
+          "auroc": 0.8956288097529677,
+          "auprc": 0.9977914245624637,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.37333333333333335
+        }
+      },
+      "REVEL": {
+        "all": {
+          "n": 4551,
+          "n_pos": 4425,
+          "n_neg": 126,
+          "auroc": 0.9462424894628285,
+          "auprc": 0.9982983229463332,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.18253968253968253
+        },
+        "matched_core": {
+          "n": 4543,
+          "n_pos": 4417,
+          "n_neg": 126,
+          "auroc": 0.9462744950066662,
+          "auprc": 0.99829672154583,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.18253968253968253
+        }
+      },
+      "PrimateAI": {
+        "all": {
+          "n": 4980,
+          "n_pos": 4845,
+          "n_neg": 135,
+          "auroc": 0.676275656461415,
+          "auprc": 0.9852618472062049,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.6888888888888889
+        },
+        "matched_core": {
+          "n": 4972,
+          "n_pos": 4837,
+          "n_neg": 135,
+          "auroc": 0.6763007373716491,
+          "auprc": 0.9852423425736652,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.6888888888888889
+        }
+      },
+      "gMVP": {
+        "all": {
+          "n": 3850,
+          "n_pos": 3741,
+          "n_neg": 109,
+          "auroc": 0.8841770708415795,
+          "auprc": 0.9961082004965834,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.3853211009174312
+        },
+        "matched_core": {
+          "n": 3842,
+          "n_pos": 3733,
+          "n_neg": 109,
+          "auroc": 0.8844326696928214,
+          "auprc": 0.9961102739739129,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.3853211009174312
+        }
+      },
+      "ClinPred": {
+        "all": {
+          "n": 5034,
+          "n_pos": 4899,
+          "n_neg": 135,
+          "auroc": 0.8391977198672442,
+          "auprc": 0.9948778093559258,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.6296296296296297
+        },
+        "matched_core": {
+          "n": 5026,
+          "n_pos": 4891,
+          "n_neg": 135,
+          "auroc": 0.8394466026034212,
+          "auprc": 0.9948794091303177,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.6296296296296297
+        }
+      },
+      "BayesDel": {
+        "all": {
+          "n": 5083,
+          "n_pos": 4948,
+          "n_neg": 135,
+          "auroc": 0.9035674720800024,
+          "auprc": 0.9970815008068609,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.28888888888888886
+        },
+        "matched_core": {
+          "n": 5075,
+          "n_pos": 4940,
+          "n_neg": 135,
+          "auroc": 0.90364522417154,
+          "auprc": 0.9970795164596618,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.28888888888888886
+        }
+      },
+      "MetaRNN": {
+        "all": {
+          "n": 5035,
+          "n_pos": 4900,
+          "n_neg": 135,
+          "auroc": 0.9269402872260015,
+          "auprc": 0.9979032836533089,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.21481481481481482
+        },
+        "matched_core": {
+          "n": 5027,
+          "n_pos": 4892,
+          "n_neg": 135,
+          "auroc": 0.9270767087610914,
+          "auprc": 0.9979040565943698,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.21481481481481482
+        }
+      },
+      "ESM1b_LLR": {
+        "all": {
+          "n": 5302,
+          "n_pos": 5167,
+          "n_neg": 135,
+          "auroc": 0.812160505773821,
+          "auprc": 0.9932382421669446,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.562962962962963
+        },
+        "matched_core": {
+          "n": 5294,
+          "n_pos": 5159,
+          "n_neg": 135,
+          "auroc": 0.8124844751710423,
+          "auprc": 0.9932406607524896,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.562962962962963
+        }
+      },
+      "FoldXddG": {
+        "all": {
+          "n": 4969,
+          "n_pos": 4844,
+          "n_neg": 125,
+          "auroc": 0.7111791907514451,
+          "auprc": 0.9902610926298893,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.824
+        },
+        "matched_core": {
+          "n": 4962,
+          "n_pos": 4837,
+          "n_neg": 125,
+          "auroc": 0.7111217696919578,
+          "auprc": 0.9902446456361835,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.824
+        }
+      },
+      "RosettaddG": {
+        "all": {
+          "n": 5342,
+          "n_pos": 5207,
+          "n_neg": 135,
+          "auroc": 0.6663743251605744,
+          "auprc": 0.9873546976993284,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.762962962962963
+        },
+        "matched_core": {
+          "n": 5334,
+          "n_pos": 5199,
+          "n_neg": 135,
+          "auroc": 0.66626701716142,
+          "auprc": 0.9873307998036451,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 1.0,
+          "fpr_at_90sens": 0.762962962962963
+        }
+      }
+    },
+    "Itan_LOF_vs_Neutral": {
+      "AlphaMissense": {
+        "all": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.8653927655186795,
+          "auprc": 0.9630778190566276,
+          "recall_at_90prec": 0.9176552686671319,
+          "recall_at_95prec": 0.7855315189578972,
+          "fpr_at_90sens": 0.40683229813664595
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.8653927655186795,
+          "auprc": 0.9630778190566276,
+          "recall_at_90prec": 0.9176552686671319,
+          "recall_at_95prec": 0.7855315189578972,
+          "fpr_at_90sens": 0.40683229813664595
+        }
+      },
+      "3D_VESM_3B": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.8836264187386222,
+          "auprc": 0.9613233306191584,
+          "recall_at_90prec": 0.9319712096586952,
+          "recall_at_95prec": 0.8344555374970978,
+          "fpr_at_90sens": 0.35610766045548653
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.8837411993833608,
+          "auprc": 0.9612930885136377,
+          "recall_at_90prec": 0.932077227262154,
+          "recall_at_95prec": 0.834612700628053,
+          "fpr_at_90sens": 0.35403726708074534
+        }
+      },
+      "3D_VESM_35M": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.8802563211412303,
+          "auprc": 0.9614842943067916,
+          "recall_at_90prec": 0.921987462270722,
+          "recall_at_95prec": 0.8186672858137916,
+          "fpr_at_90sens": 0.37060041407867494
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.8803602551895887,
+          "auprc": 0.9614519907606855,
+          "recall_at_90prec": 0.9218422889043963,
+          "recall_at_95prec": 0.8187950686206095,
+          "fpr_at_90sens": 0.36853002070393376
+        }
+      },
+      "3D_VESM_650M": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.8848579831282408,
+          "auprc": 0.9638928443084585,
+          "recall_at_90prec": 0.9324355700023218,
+          "recall_at_95prec": 0.8386347805897376,
+          "fpr_at_90sens": 0.34886128364389235
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.8849997375286371,
+          "auprc": 0.9638705476283755,
+          "recall_at_90prec": 0.932077227262154,
+          "recall_at_95prec": 0.8381018841591068,
+          "fpr_at_90sens": 0.34886128364389235
+        }
+      },
+      "3D_VESM_150M": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.884320916260832,
+          "auprc": 0.9639148382727922,
+          "recall_at_90prec": 0.9373113536104016,
+          "recall_at_95prec": 0.8349198978407244,
+          "fpr_at_90sens": 0.3385093167701863
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.8845073027238749,
+          "auprc": 0.9639075553219256,
+          "recall_at_90prec": 0.9371946964410328,
+          "recall_at_95prec": 0.8341474761572458,
+          "fpr_at_90sens": 0.3385093167701863
+        }
+      },
+      "VESM_3B": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.8640430066899615,
+          "auprc": 0.9621532551032537,
+          "recall_at_90prec": 0.9175760390062688,
+          "recall_at_95prec": 0.7685163687021128,
+          "fpr_at_90sens": 0.40993788819875776
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.8641074986382794,
+          "auprc": 0.9621122658397371,
+          "recall_at_90prec": 0.9176552686671319,
+          "recall_at_95prec": 0.7671551523610142,
+          "fpr_at_90sens": 0.40993788819875776
+        }
+      },
+      "VESM_650M": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.863227131334661,
+          "auprc": 0.9625837961738024,
+          "recall_at_90prec": 0.9110749941954958,
+          "recall_at_95prec": 0.7606222428604598,
+          "fpr_at_90sens": 0.42132505175983437
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.8633055161848512,
+          "auprc": 0.9625480655555305,
+          "recall_at_90prec": 0.9106769016050245,
+          "recall_at_95prec": 0.7606420097697139,
+          "fpr_at_90sens": 0.42132505175983437
+        }
+      },
+      "VESM_35M": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.8539144471347863,
+          "auprc": 0.9594896002571933,
+          "recall_at_90prec": 0.8996981657766426,
+          "recall_at_95prec": 0.724634316229394,
+          "fpr_at_90sens": 0.4503105590062112
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.8539993411727991,
+          "auprc": 0.9594538640570398,
+          "recall_at_90prec": 0.8992789020702489,
+          "recall_at_95prec": 0.7248197255175622,
+          "fpr_at_90sens": 0.4503105590062112
+        }
+      },
+      "ESM2_3B": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.7971403863228093,
+          "auprc": 0.9378615513236838,
+          "recall_at_90prec": 0.8442071047132574,
+          "recall_at_95prec": 0.5029022521476666,
+          "fpr_at_90sens": 0.5424430641821946
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.7969844207594139,
+          "auprc": 0.9377046699122781,
+          "recall_at_90prec": 0.842986741102582,
+          "recall_at_95prec": 0.5019772040009305,
+          "fpr_at_90sens": 0.5424430641821946
+        }
+      },
+      "ESM2_650M": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.8110654281801353,
+          "auprc": 0.9456773582143856,
+          "recall_at_90prec": 0.8437427443696308,
+          "recall_at_95prec": 0.6241003018342234,
+          "fpr_at_90sens": 0.5414078674948241
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.8110345850568552,
+          "auprc": 0.9455889560979044,
+          "recall_at_90prec": 0.8436845778087927,
+          "recall_at_95prec": 0.6240986275878111,
+          "fpr_at_90sens": 0.5414078674948241
+        }
+      },
+      "ESM1b_650M": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.8312545276335265,
+          "auprc": 0.9516600385967015,
+          "recall_at_90prec": 0.8911074994195496,
+          "recall_at_95prec": 0.6189923380543302,
+          "fpr_at_90sens": 0.4751552795031056
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.8316151091038072,
+          "auprc": 0.9516836860064793,
+          "recall_at_90prec": 0.8916026983019307,
+          "recall_at_95prec": 0.619678995115143,
+          "fpr_at_90sens": 0.474120082815735
+        }
+      },
+      "ESMC_600M": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.8461765501872103,
+          "auprc": 0.955395844587403,
+          "recall_at_90prec": 0.8890178778732296,
+          "recall_at_95prec": 0.7322962618992338,
+          "fpr_at_90sens": 0.468944099378882
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.846569836405693,
+          "auprc": 0.955429019161571,
+          "recall_at_90prec": 0.8895091881832985,
+          "recall_at_95prec": 0.7271458478715981,
+          "fpr_at_90sens": 0.468944099378882
+        }
+      },
+      "ESMC_6B": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.8548631170500522,
+          "auprc": 0.9548251051536985,
+          "recall_at_90prec": 0.9094497329928024,
+          "recall_at_95prec": 0.7425121894590202,
+          "fpr_at_90sens": 0.42339544513457555
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.8549039041772438,
+          "auprc": 0.9547703049497096,
+          "recall_at_90prec": 0.9095138404280065,
+          "recall_at_95prec": 0.7424982554082344,
+          "fpr_at_90sens": 0.42339544513457555
+        }
+      },
+      "Profluent_E1_600M": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.8390701784999237,
+          "auprc": 0.9540479383941611,
+          "recall_at_90prec": 0.8918040399349896,
+          "recall_at_95prec": 0.7155792895286742,
+          "fpr_at_90sens": 0.4668737060041408
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.8395610082175209,
+          "auprc": 0.9540982633474058,
+          "recall_at_90prec": 0.892533147243545,
+          "recall_at_95prec": 0.7162130728076297,
+          "fpr_at_90sens": 0.4658385093167702
+        }
+      },
+      "AMPLIFY_350M": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.7778988752000331,
+          "auprc": 0.9283619000850966,
+          "recall_at_90prec": 0.8151845832365916,
+          "recall_at_95prec": 0.4288367773392152,
+          "fpr_at_90sens": 0.5683229813664596
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.7782151899160911,
+          "auprc": 0.9283337124661807,
+          "recall_at_90prec": 0.8148406606187485,
+          "recall_at_95prec": 0.4291695743196092,
+          "fpr_at_90sens": 0.5683229813664596
+        }
+      },
+      "ProSST_2048": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.7692050977728491,
+          "auprc": 0.9352029649077787,
+          "recall_at_90prec": 0.7613187833758996,
+          "recall_at_95prec": 0.5774320872997446,
+          "fpr_at_90sens": 0.7370600414078675
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.7692167565570884,
+          "auprc": 0.935104885417967,
+          "recall_at_90prec": 0.7608746220051175,
+          "recall_at_95prec": 0.5773435682716911,
+          "fpr_at_90sens": 0.7370600414078675
+        }
+      },
+      "SaProt_650M": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.8585403846884146,
+          "auprc": 0.960931102389512,
+          "recall_at_90prec": 0.9115393545391224,
+          "recall_at_95prec": 0.7573717204550732,
+          "fpr_at_90sens": 0.40683229813664595
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.8588715561469589,
+          "auprc": 0.9609514838952339,
+          "recall_at_90prec": 0.9120725750174459,
+          "recall_at_95prec": 0.7580832751802745,
+          "fpr_at_90sens": 0.40683229813664595
+        }
+      },
+      "SaProt_1.3B": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.8650354206955695,
+          "auprc": 0.9612686758045981,
+          "recall_at_90prec": 0.9178082191780822,
+          "recall_at_95prec": 0.7942883677733922,
+          "fpr_at_90sens": 0.40062111801242234
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.8652340787038442,
+          "auprc": 0.961262309103118,
+          "recall_at_90prec": 0.9178878809025355,
+          "recall_at_95prec": 0.7918120493137939,
+          "fpr_at_90sens": 0.40372670807453415
+        }
+      },
+      "EVE": {
+        "all": {
+          "n": 3860,
+          "n_pos": 3506,
+          "n_neg": 354,
+          "auroc": 0.8353931597487438,
+          "auprc": 0.9780595474050631,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 0.9112949229891615,
+          "fpr_at_90sens": 0.4011299435028249
+        },
+        "matched_core": {
+          "n": 3860,
+          "n_pos": 3506,
+          "n_neg": 354,
+          "auroc": 0.8353931597487438,
+          "auprc": 0.9780595474050631,
+          "recall_at_90prec": 1.0,
+          "recall_at_95prec": 0.9112949229891615,
+          "fpr_at_90sens": 0.4011299435028249
+        }
+      },
+      "REVEL": {
+        "all": {
+          "n": 4771,
+          "n_pos": 3888,
+          "n_neg": 883,
+          "auroc": 0.9529136023843147,
+          "auprc": 0.9887004717991463,
+          "recall_at_90prec": 0.9871399176954733,
+          "recall_at_95prec": 0.9292695473251029,
+          "fpr_at_90sens": 0.1506228765571914
+        },
+        "matched_core": {
+          "n": 4763,
+          "n_pos": 3880,
+          "n_neg": 883,
+          "auroc": 0.9529630418792541,
+          "auprc": 0.9886946433200235,
+          "recall_at_90prec": 0.9871134020618557,
+          "recall_at_95prec": 0.9275773195876289,
+          "fpr_at_90sens": 0.1506228765571914
+        }
+      },
+      "PrimateAI": {
+        "all": {
+          "n": 5177,
+          "n_pos": 4254,
+          "n_neg": 923,
+          "auroc": 0.757318457779333,
+          "auprc": 0.9225047873658072,
+          "recall_at_90prec": 0.7919605077574048,
+          "recall_at_95prec": 0.24141984015044665,
+          "fpr_at_90sens": 0.5319609967497292
+        },
+        "matched_core": {
+          "n": 5169,
+          "n_pos": 4246,
+          "n_neg": 923,
+          "auroc": 0.7573077509952646,
+          "auprc": 0.9223848416907943,
+          "recall_at_90prec": 0.7920395666509656,
+          "recall_at_95prec": 0.24163918982571833,
+          "fpr_at_90sens": 0.5319609967497292
+        }
+      },
+      "gMVP": {
+        "all": {
+          "n": 3928,
+          "n_pos": 3216,
+          "n_neg": 712,
+          "auroc": 0.8947919723712896,
+          "auprc": 0.970116515644097,
+          "recall_at_90prec": 0.9474502487562189,
+          "recall_at_95prec": 0.8411069651741293,
+          "fpr_at_90sens": 0.29213483146067415
+        },
+        "matched_core": {
+          "n": 3920,
+          "n_pos": 3208,
+          "n_neg": 712,
+          "auroc": 0.8950160150886828,
+          "auprc": 0.970122923251599,
+          "recall_at_90prec": 0.9476309226932669,
+          "recall_at_95prec": 0.8416458852867831,
+          "fpr_at_90sens": 0.29213483146067415
+        }
+      },
+      "ClinPred": {
+        "all": {
+          "n": 5272,
+          "n_pos": 4306,
+          "n_neg": 966,
+          "auroc": 0.8590162361921686,
+          "auprc": 0.9656589297457228,
+          "recall_at_90prec": 0.8831862517417557,
+          "recall_at_95prec": 0.7621922898281468,
+          "fpr_at_90sens": 0.5
+        },
+        "matched_core": {
+          "n": 5264,
+          "n_pos": 4298,
+          "n_neg": 966,
+          "auroc": 0.8592463681407982,
+          "auprc": 0.9656727814517855,
+          "recall_at_90prec": 0.8829688227082364,
+          "recall_at_95prec": 0.7629129827826896,
+          "fpr_at_90sens": 0.5
+        }
+      },
+      "BayesDel": {
+        "all": {
+          "n": 5272,
+          "n_pos": 4306,
+          "n_neg": 966,
+          "auroc": 0.919863251142659,
+          "auprc": 0.9813176245977139,
+          "recall_at_90prec": 0.9489084997677659,
+          "recall_at_95prec": 0.873664653971203,
+          "fpr_at_90sens": 0.2536231884057971
+        },
+        "matched_core": {
+          "n": 5264,
+          "n_pos": 4298,
+          "n_neg": 966,
+          "auroc": 0.9199188172649034,
+          "auprc": 0.9813009079848497,
+          "recall_at_90prec": 0.9485807352256863,
+          "recall_at_95prec": 0.8731968357375524,
+          "fpr_at_90sens": 0.2536231884057971
+        }
+      },
+      "MetaRNN": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.9290401152536604,
+          "auprc": 0.9838353202475164,
+          "recall_at_90prec": 0.9479916415138148,
+          "recall_at_95prec": 0.910610633851869,
+          "fpr_at_90sens": 0.17908902691511386
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.9291854670810343,
+          "auprc": 0.9838432275763441,
+          "recall_at_90prec": 0.9478948592695976,
+          "recall_at_95prec": 0.9106769016050245,
+          "fpr_at_90sens": 0.17908902691511386
+        }
+      },
+      "ESM1b_LLR": {
+        "all": {
+          "n": 5254,
+          "n_pos": 4288,
+          "n_neg": 966,
+          "auroc": 0.8351462553304905,
+          "auprc": 0.9529046987725278,
+          "recall_at_90prec": 0.898554104477612,
+          "recall_at_95prec": 0.6277985074626866,
+          "fpr_at_90sens": 0.4451345755693582
+        },
+        "matched_core": {
+          "n": 5246,
+          "n_pos": 4280,
+          "n_neg": 966,
+          "auroc": 0.8355142605599736,
+          "auprc": 0.9529321214203554,
+          "recall_at_90prec": 0.8990654205607477,
+          "recall_at_95prec": 0.6285046728971962,
+          "fpr_at_90sens": 0.4451345755693582
+        }
+      },
+      "FoldXddG": {
+        "all": {
+          "n": 4898,
+          "n_pos": 4006,
+          "n_neg": 892,
+          "auroc": 0.7319295720096984,
+          "auprc": 0.9259086611302113,
+          "recall_at_90prec": 0.7081877184223665,
+          "recall_at_95prec": 0.4927608587119321,
+          "fpr_at_90sens": 0.8228699551569507
+        },
+        "matched_core": {
+          "n": 4891,
+          "n_pos": 3999,
+          "n_neg": 892,
+          "auroc": 0.7318996228877847,
+          "auprc": 0.9257914512932195,
+          "recall_at_90prec": 0.7044261065266316,
+          "recall_at_95prec": 0.4926231557889472,
+          "fpr_at_90sens": 0.8228699551569507
+        }
+      },
+      "RosettaddG": {
+        "all": {
+          "n": 5273,
+          "n_pos": 4307,
+          "n_neg": 966,
+          "auroc": 0.6706852343505516,
+          "auprc": 0.8999787767372849,
+          "recall_at_90prec": 0.5210123055491062,
+          "recall_at_95prec": 0.2096586951474344,
+          "fpr_at_90sens": 0.7712215320910973
+        },
+        "matched_core": {
+          "n": 5265,
+          "n_pos": 4299,
+          "n_neg": 966,
+          "auroc": 0.6705898911442163,
+          "auprc": 0.899787520581364,
+          "recall_at_90prec": 0.520586182833217,
+          "recall_at_95prec": 0.20958362409862757,
+          "fpr_at_90sens": 0.772256728778468
+        }
+      }
+    }
+  },
+  "premode_gof_lof_5fold_probe": {
+    "ESM2_3B_1D": {
+      "n": 7275,
+      "n_gof": 1359,
+      "n_lof": 5916,
+      "n_genes": 1150,
+      "auroc": 0.5645498221109764,
+      "auprc": 0.21715041810607402
+    },
+    "VESM_3B_1D": {
+      "n": 7275,
+      "n_gof": 1359,
+      "n_lof": 5916,
+      "n_genes": 1150,
+      "auroc": 0.5539759851061787,
+      "auprc": 0.20437336461450167
+    },
+    "ESMC_6B_1D": {
+      "n": 7275,
+      "n_gof": 1359,
+      "n_lof": 5916,
+      "n_genes": 1150,
+      "auroc": 0.5271684997868118,
+      "auprc": 0.1921606698319962
+    },
+    "AlphaMissense": {
+      "n": 7275,
+      "n_gof": 1359,
+      "n_lof": 5916,
+      "n_genes": 1150,
+      "auroc": 0.4944630766467608,
+      "auprc": 0.18117472527250356
+    },
+    "3D_Experts_only": {
+      "n": 7275,
+      "n_gof": 1359,
+      "n_lof": 5916,
+      "n_genes": 1150,
+      "auroc": 0.627586617352277,
+      "auprc": 0.25538643430962626
+    },
+    "3D_VESM_3B_only": {
+      "n": 7275,
+      "n_gof": 1359,
+      "n_lof": 5916,
+      "n_genes": 1150,
+      "auroc": 0.5908589768657203,
+      "auprc": 0.22095277652044584
+    },
+    "3D_VESM_3B+Experts": {
+      "n": 7275,
+      "n_gof": 1359,
+      "n_lof": 5916,
+      "n_genes": 1150,
+      "auroc": 0.6226795569665282,
+      "auprc": 0.2497318243071571
+    },
+    "3D_VESM_vs_VESM_Delta": {
+      "n": 7275,
+      "n_gof": 1359,
+      "n_lof": 5916,
+      "n_genes": 1150,
+      "auroc": 0.6607264394682284,
+      "auprc": 0.2929692221747032
+    },
+    "All_3D_Struct_Delta": {
+      "n": 6791,
+      "n_gof": 1291,
+      "n_lof": 5500,
+      "n_genes": 1125,
+      "auroc": 0.6641270333075137,
+      "auprc": 0.3026023557818891
+    }
+  },
+  "cancer_hotspots_tsg_lof": {
+    "AlphaMissense": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8828289649158951,
+        "auprc": 0.6543662264918907,
+        "recall_at_90prec": 0.0,
+        "recall_at_95prec": 0.0,
+        "fpr_at_90sens": 0.2809993830968538,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.8088199813318868,
+        "per_gene_median_auroc": 0.8977758466843817
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8828289649158951,
+        "auprc": 0.6543662264918907,
+        "recall_at_90prec": 0.0,
+        "recall_at_95prec": 0.0,
+        "fpr_at_90sens": 0.2809993830968538,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.8088199813318868,
+        "per_gene_median_auroc": 0.8977758466843817
+      }
+    },
+    "3D_VESM_3B": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8894729300915084,
+        "auprc": 0.6983643150041546,
+        "recall_at_90prec": 0.01229895931882687,
+        "recall_at_95prec": 0.002838221381267739,
+        "fpr_at_90sens": 0.27884022208513265,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7832855823261237,
+        "per_gene_median_auroc": 0.8580000000000001
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8894729300915084,
+        "auprc": 0.6983643150041546,
+        "recall_at_90prec": 0.01229895931882687,
+        "recall_at_95prec": 0.002838221381267739,
+        "fpr_at_90sens": 0.27884022208513265,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7832855823261237,
+        "per_gene_median_auroc": 0.8580000000000001
+      }
+    },
+    "3D_VESM_35M": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8862598685535226,
+        "auprc": 0.6918268140553094,
+        "recall_at_90prec": 0.001892147587511826,
+        "recall_at_95prec": 0.001892147587511826,
+        "fpr_at_90sens": 0.2680444170265268,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7788939826072915,
+        "per_gene_median_auroc": 0.8466706302021403
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8862598685535226,
+        "auprc": 0.6918268140553094,
+        "recall_at_90prec": 0.001892147587511826,
+        "recall_at_95prec": 0.001892147587511826,
+        "fpr_at_90sens": 0.2680444170265268,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7788939826072915,
+        "per_gene_median_auroc": 0.8466706302021403
+      }
+    },
+    "3D_VESM_650M": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8874105067301974,
+        "auprc": 0.6991803431380527,
+        "recall_at_90prec": 0.004730368968779565,
+        "recall_at_95prec": 0.004730368968779565,
+        "fpr_at_90sens": 0.2782233189389266,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7817620261014837,
+        "per_gene_median_auroc": 0.8767283950617284
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8874105067301974,
+        "auprc": 0.6991803431380527,
+        "recall_at_90prec": 0.004730368968779565,
+        "recall_at_95prec": 0.004730368968779565,
+        "fpr_at_90sens": 0.2782233189389266,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7817620261014837,
+        "per_gene_median_auroc": 0.8767283950617284
+      }
+    },
+    "3D_VESM_150M": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8846401330222943,
+        "auprc": 0.6801916611725514,
+        "recall_at_90prec": 0.0,
+        "recall_at_95prec": 0.0,
+        "fpr_at_90sens": 0.27483035163479336,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7660884230358841,
+        "per_gene_median_auroc": 0.8383673469387756
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8846401330222943,
+        "auprc": 0.6801916611725514,
+        "recall_at_90prec": 0.0,
+        "recall_at_95prec": 0.0,
+        "fpr_at_90sens": 0.27483035163479336,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7660884230358841,
+        "per_gene_median_auroc": 0.8383673469387756
+      }
+    },
+    "VESM_3B": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8766716061718329,
+        "auprc": 0.6682118920194933,
+        "recall_at_90prec": 0.001892147587511826,
+        "recall_at_95prec": 0.001892147587511826,
+        "fpr_at_90sens": 0.30444170265268355,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7863477006738313,
+        "per_gene_median_auroc": 0.8620000000000001
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8766716061718329,
+        "auprc": 0.6682118920194933,
+        "recall_at_90prec": 0.001892147587511826,
+        "recall_at_95prec": 0.001892147587511826,
+        "fpr_at_90sens": 0.30444170265268355,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7863477006738313,
+        "per_gene_median_auroc": 0.8620000000000001
+      }
+    },
+    "VESM_650M": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.874734810437978,
+        "auprc": 0.6653644852291101,
+        "recall_at_90prec": 0.003784295175023652,
+        "recall_at_95prec": 0.003784295175023652,
+        "fpr_at_90sens": 0.31770512029611353,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7793549550601587,
+        "per_gene_median_auroc": 0.866645783542767
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.874734810437978,
+        "auprc": 0.6653644852291101,
+        "recall_at_90prec": 0.003784295175023652,
+        "recall_at_95prec": 0.003784295175023652,
+        "fpr_at_90sens": 0.31770512029611353,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7793549550601587,
+        "per_gene_median_auroc": 0.866645783542767
+      }
+    },
+    "VESM_35M": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.861352622888916,
+        "auprc": 0.6443246328222078,
+        "recall_at_90prec": 0.000946073793755913,
+        "recall_at_95prec": 0.000946073793755913,
+        "fpr_at_90sens": 0.3556446637877853,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7777152355580151,
+        "per_gene_median_auroc": 0.8516315789473684
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.861352622888916,
+        "auprc": 0.6443246328222078,
+        "recall_at_90prec": 0.000946073793755913,
+        "recall_at_95prec": 0.000946073793755913,
+        "fpr_at_90sens": 0.3556446637877853,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7777152355580151,
+        "per_gene_median_auroc": 0.8516315789473684
+      }
+    },
+    "ESM2_3B": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.7942903775365546,
+        "auprc": 0.5116653604481188,
+        "recall_at_90prec": 0.000946073793755913,
+        "recall_at_95prec": 0.000946073793755913,
+        "fpr_at_90sens": 0.4561998766193708,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.733160878205499,
+        "per_gene_median_auroc": 0.7798368827160493
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.7942903775365546,
+        "auprc": 0.5116653604481188,
+        "recall_at_90prec": 0.000946073793755913,
+        "recall_at_95prec": 0.000946073793755913,
+        "fpr_at_90sens": 0.4561998766193708,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.733160878205499,
+        "per_gene_median_auroc": 0.7798368827160493
+      }
+    },
+    "ESM2_650M": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.774990267871369,
+        "auprc": 0.5352316933983113,
+        "recall_at_90prec": 0.0,
+        "recall_at_95prec": 0.0,
+        "fpr_at_90sens": 0.6462060456508328,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.6847139563511402,
+        "per_gene_median_auroc": 0.7259815585960738
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.774990267871369,
+        "auprc": 0.5352316933983113,
+        "recall_at_90prec": 0.0,
+        "recall_at_95prec": 0.0,
+        "fpr_at_90sens": 0.6462060456508328,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.6847139563511402,
+        "per_gene_median_auroc": 0.7259815585960738
+      }
+    },
+    "ESM1b_650M": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8257387225494149,
+        "auprc": 0.5322196950606608,
+        "recall_at_90prec": 0.0,
+        "recall_at_95prec": 0.0,
+        "fpr_at_90sens": 0.4068476249228871,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7565924631428154,
+        "per_gene_median_auroc": 0.8021997621878716
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8257387225494149,
+        "auprc": 0.5322196950606608,
+        "recall_at_90prec": 0.0,
+        "recall_at_95prec": 0.0,
+        "fpr_at_90sens": 0.4068476249228871,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7565924631428154,
+        "per_gene_median_auroc": 0.8021997621878716
+      }
+    },
+    "ESMC_600M": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.852849631463111,
+        "auprc": 0.6225480084666636,
+        "recall_at_90prec": 0.002838221381267739,
+        "recall_at_95prec": 0.002838221381267739,
+        "fpr_at_90sens": 0.3729179518815546,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7625419560579081,
+        "per_gene_median_auroc": 0.8497446200899412
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.852849631463111,
+        "auprc": 0.6225480084666636,
+        "recall_at_90prec": 0.002838221381267739,
+        "recall_at_95prec": 0.002838221381267739,
+        "fpr_at_90sens": 0.3729179518815546,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7625419560579081,
+        "per_gene_median_auroc": 0.8497446200899412
+      }
+    },
+    "ESMC_6B": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8474839748172782,
+        "auprc": 0.61016133699083,
+        "recall_at_90prec": 0.006622516556291391,
+        "recall_at_95prec": 0.006622516556291391,
+        "fpr_at_90sens": 0.3763109191856878,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7979635032061132,
+        "per_gene_median_auroc": 0.8551229123662977
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8474839748172782,
+        "auprc": 0.61016133699083,
+        "recall_at_90prec": 0.006622516556291391,
+        "recall_at_95prec": 0.006622516556291391,
+        "fpr_at_90sens": 0.3763109191856878,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7979635032061132,
+        "per_gene_median_auroc": 0.8551229123662977
+      }
+    },
+    "Profluent_E1_600M": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8439922271370849,
+        "auprc": 0.5887701341071876,
+        "recall_at_90prec": 0.000946073793755913,
+        "recall_at_95prec": 0.000946073793755913,
+        "fpr_at_90sens": 0.3747686613201727,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7625100042956665,
+        "per_gene_median_auroc": 0.8429268292682928
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8439922271370849,
+        "auprc": 0.5887701341071876,
+        "recall_at_90prec": 0.000946073793755913,
+        "recall_at_95prec": 0.000946073793755913,
+        "fpr_at_90sens": 0.3747686613201727,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7625100042956665,
+        "per_gene_median_auroc": 0.8429268292682928
+      }
+    },
+    "AMPLIFY_350M": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.7567968777813899,
+        "auprc": 0.4652326258702083,
+        "recall_at_90prec": 0.0,
+        "recall_at_95prec": 0.0,
+        "fpr_at_90sens": 0.5928439235040098,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.6873232428475918,
+        "per_gene_median_auroc": 0.7333333333333334
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.7567968777813899,
+        "auprc": 0.4652326258702083,
+        "recall_at_90prec": 0.0,
+        "recall_at_95prec": 0.0,
+        "fpr_at_90sens": 0.5928439235040098,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.6873232428475918,
+        "per_gene_median_auroc": 0.7333333333333334
+      }
+    },
+    "ProSST_2048": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.7696276753140107,
+        "auprc": 0.581410103228883,
+        "recall_at_90prec": 0.003784295175023652,
+        "recall_at_95prec": 0.003784295175023652,
+        "fpr_at_90sens": 0.7439851943244911,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.6732712171355026,
+        "per_gene_median_auroc": 0.7347534722222222
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.7696276753140107,
+        "auprc": 0.581410103228883,
+        "recall_at_90prec": 0.003784295175023652,
+        "recall_at_95prec": 0.003784295175023652,
+        "fpr_at_90sens": 0.7439851943244911,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.6732712171355026,
+        "per_gene_median_auroc": 0.7347534722222222
+      }
+    },
+    "SaProt_650M": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8559043817632458,
+        "auprc": 0.6419755167661386,
+        "recall_at_90prec": 0.008514664143803218,
+        "recall_at_95prec": 0.003784295175023652,
+        "fpr_at_90sens": 0.3429981492905614,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7422791015944527,
+        "per_gene_median_auroc": 0.8030246913580247
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8559043817632458,
+        "auprc": 0.6419755167661386,
+        "recall_at_90prec": 0.008514664143803218,
+        "recall_at_95prec": 0.003784295175023652,
+        "fpr_at_90sens": 0.3429981492905614,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7422791015944527,
+        "per_gene_median_auroc": 0.8030246913580247
+      }
+    },
+    "SaProt_1.3B": {
+      "all": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8554810998268352,
+        "auprc": 0.6286508942201309,
+        "recall_at_90prec": 0.001892147587511826,
+        "recall_at_95prec": 0.001892147587511826,
+        "fpr_at_90sens": 0.3482418260333128,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7181556430131385,
+        "per_gene_median_auroc": 0.7690385830010061
+      },
+      "matched_am": {
+        "n": 4299,
+        "n_pos": 1057,
+        "n_neg": 3242,
+        "auroc": 0.8554810998268352,
+        "auprc": 0.6286508942201309,
+        "recall_at_90prec": 0.001892147587511826,
+        "recall_at_95prec": 0.001892147587511826,
+        "fpr_at_90sens": 0.3482418260333128,
+        "n_dual_genes": 42,
+        "per_gene_mean_auroc": 0.7181556430131385,
+        "per_gene_median_auroc": 0.7690385830010061
+      }
+    }
+  }
+}
