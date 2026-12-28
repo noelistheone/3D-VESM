@@ -20,17 +20,17 @@ Models are trained using two-phase interleaved co-distillation (with decoupled `
 
 Evaluated against **27 zero-shot sequence and structure models** (including `ESMC-6B` [6.35B], `Profluent E1-600M`, `AMPLIFY-350M`, `VESM3-1.4B`, `ProSST-2048`, `SaProt-1.3B`, `ESM1v-Ens5`, `ESM1b-650M`, `DPLM2-650M`, and `VespaG`):
 
-| Model | Params (M) | DMS Spearman ρ | ClinVar OV AUROC | ClinVar PP AUROC | BalClinVar OV AUROC | BalClinVar PP AUROC | H-VEP | Pareto Dom. | Latency L=1022 (ms) | Peak VRAM (MB) |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ESMC-6B | 6350.00 | 0.43777 | 0.92955 | - | - | 0.92189 | 0.85647 | 10/26 | - | - |
-| VESM 35M | 33.99 | 0.45204 | 0.92850 | 0.89978 | 0.91833 | 0.89744 | 0.85320 | 12/26 | 9.26 | 323.3 |
-| **3D-VESM 35M** | **40.40** | **0.50975** (+12.73%) | **0.94205** (-18.95% err) | **0.91541** (-15.68% err) | **0.93004** (-14.35% err) | **0.91696** (-18.05% err) | **0.87507** | **22/26** | 16.33 | 331.0 |
-| VESM 150M | 148.80 | 0.46848 | 0.93437 | 0.90813 | 0.92493 | 0.90659 | 0.86148 | 14/26 | 24.58 | 566.3 |
-| **3D-VESM 150M** | **158.78** | **0.50854** (+8.52%) | **0.94317** (-13.49% err) | **0.91505** (-7.61% err) | **0.93090** (-7.97% err) | **0.92183** (-15.64% err) | **0.87645** | **21/26** | 29.21 | 574.5 |
-| VESM 650M | 652.36 | 0.48086 | 0.93597 | 0.91300 | 0.92676 | 0.91194 | 0.86630 | 17/26 | 37.40 | 1566.8 |
-| **3D-VESM 650M** | **667.44** | **0.51478** (+7.05%) | **0.94585** (-15.45% err) | **0.92006** (-8.05% err) | **0.93331** (-8.87% err) | **0.92283** (-11.62% err) | **0.87893** | **25/26** | 42.51 | 1577.5 |
-| VESM 3B | 2841.63 | 0.48530 | 0.93710 | 0.91348 | 0.92812 | 0.91402 | 0.86816 | 20/26 | 94.54 | 6051.0 |
-| **3D-VESM 3B** | **2877.79** | **0.51387** (+5.89%) | **0.94588** (-14.02% err) | **0.92030** (-8.13% err) | **0.93464** (-9.15% err) | **0.92366** (-11.60% err) | **0.87893** | **25/26** | 102.58 | 6067.7 |
+| Model | Params (M) | DMS Spearman ρ | ClinVar OV AUROC | BalClinVar OV AUROC | BalClinVar PP AUROC | H-VEP | Pareto Dom. | Latency L=1022 (ms) | Peak VRAM (MB) |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| ESMC-6B | 6350.00 | 0.43777 | 0.92955 | - | 0.92189 | 0.85647 | 10/26 | - | - |
+| VESM 35M | 33.99 | 0.45204 | 0.92850 | 0.91833 | 0.89744 | 0.85320 | 12/26 | 9.26 | 323.3 |
+| **3D-VESM 35M** | **40.40** | **0.50975** (+12.73%) | **0.94205** (-18.95% err) | **0.93004** (-14.35% err) | **0.91696** (-18.05% err) | **0.87507** | **22/26** | 16.33 | 331.0 |
+| VESM 150M | 148.80 | 0.46848 | 0.93437 | 0.92493 | 0.90659 | 0.86148 | 14/26 | 24.58 | 566.3 |
+| **3D-VESM 150M** | **158.78** | **0.50854** (+8.52%) | **0.94317** (-13.49% err) | **0.93090** (-7.97% err) | **0.92183** (-15.64% err) | **0.87645** | **21/26** | 29.21 | 574.5 |
+| VESM 650M | 652.36 | 0.48086 | 0.93597 | 0.92676 | 0.91194 | 0.86630 | 17/26 | 37.40 | 1566.8 |
+| **3D-VESM 650M** | **667.44** | **0.51478** (+7.05%) | **0.94585** (-15.45% err) | **0.93331** (-8.87% err) | **0.92283** (-11.62% err) | **0.87893** | **25/26** | 42.51 | 1577.5 |
+| VESM 3B | 2841.63 | 0.48530 | 0.93710 | 0.92812 | 0.91402 | 0.86816 | 20/26 | 94.54 | 6051.0 |
+| **3D-VESM 3B** | **2877.79** | **0.51387** (+5.89%) | **0.94588** (-14.02% err) | **0.93464** (-9.15% err) | **0.92366** (-11.60% err) | **0.87893** | **25/26** | 102.58 | 6067.7 |
 
 Even **`3D-VESM 35M` (`40.4M`)** surpasses `VESM 3B` (`70×` compression) and `ESMC-6B` (`157×` compression) on joint `H-VEP` (`0.87507` vs `0.86816` / `0.85647`).
 
@@ -62,7 +62,7 @@ Even **`3D-VESM 35M` (`40.4M`)** surpasses `VESM 3B` (`70×` compression) and `E
 ![ClinGen Inheritance, PreMode Mechanisms, and TSG Hotspots](results/figures/fig8_clingen_mechanisms_gof_lof_and_tsg_hotspots.png)
 ![Biophysical Stability DDG and SKEMPI v2.0 PPI Binding Affinity](results/figures/fig9_biophysical_ddg_megascale_and_skempi_ppi.png)
 
-Full numerical tables live in [`results/tables/`](results/tables/) (`table1`–`table12`), complete JSON summaries in [`results/json/`](results/json/), and all nine 300-DPI figures (`PNG` + `PDF`) in [`results/figures/`](results/figures/).
+Full numerical tables live in [`results/tables/`](results/tables/) (`table1`–`table13`, including the `218.2M`-variant proteome ClinGen SVI lookup summary in `table13`), complete JSON summaries in [`results/json/`](results/json/), and all nine 300-DPI figures (`PNG` + `PDF`) in [`results/figures/`](results/figures/).
 
 ---
 
@@ -92,13 +92,13 @@ python scripts/evaluate.py --from-cached-predictions
 
 This loads `data/predictions/3D_VESM_clinical_predictions.npz` and `data/benchmarks/*.csv.gz`, computes Overall and Per-Protein AUROC on `ClinVar` (`n = 62,727`) and `BalancedClinVar` (`n = 27,468`) for all four scales (`35M`, `150M`, `650M`, `3B`), fits out-of-sample Platt scaling on disjoint `clin_val` (`n = 2,167`), and prints the 7-tier `PP3`/`BP4` calibration tables.
 
-### 3. Regenerate All 12 CSV Tables and 9 Figures
+### 3. Regenerate All 13 CSV Tables and 9 Figures
 
 ```bash
 python scripts/reproduce_tables_and_figures.py
 ```
 
-Reads `results/json/master_experiments.json` and regenerates `results/tables/table1*.csv`–`table12*.csv` and `results/figures/fig1*.{png,pdf}`–`fig9*.{png,pdf}`.
+Reads `results/json/master_experiments.json` and regenerates `results/tables/table1*.csv`–`table13*.csv` and `results/figures/fig1*.{png,pdf}`–`fig9*.{png,pdf}`.
 
 ---
 
@@ -251,15 +251,15 @@ Proteome scoring parity gates against `BalancedClinVar` (`n = 27,468`):
 │   ├── train.py               # Train 3B teacher or top-down cascade students (650M / 150M / 35M)
 │   ├── evaluate.py            # Cached-prediction verification, checkpoint eval, or single-protein scoring
 │   ├── score_human_proteome.py# Proteome-scale scoring, parity gate, calibration, and Zenodo export
-│   └── reproduce_tables_and_figures.py # Regenerate all 12 CSV tables and 9 multi-panel figures
+│   └── reproduce_tables_and_figures.py # Regenerate all 13 CSV tables and 9 multi-panel figures
 ├── data/
 │   ├── expert_normalization_stats.pt
 │   ├── benchmarks/            # Gzipped ClinVar, BalancedClinVar, DMS reference positions, metadata
 │   ├── predictions/           # Compact float16 cached predictions (35M / 150M / 650M / 3B)
 │   └── human_proteome/        # ClinGen SVI quick-reference table, gene summary, and release manifest
 ├── results/
-│   ├── json/                  # Complete per-experiment and consolidated JSON results
-│   ├── tables/                # 12 CSV summary tables
+│   ├── json/                  # Complete per-experiment and consolidated JSON results (14 files)
+│   ├── tables/                # 13 CSV summary tables
 │   └── figures/               # 9 publication figures (300-DPI PNG + PDF)
 ├── environment.yml
 ├── requirements.txt

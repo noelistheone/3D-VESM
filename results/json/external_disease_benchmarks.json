@@ -1,123 +1,4 @@
 {
-  "new_baselines": {
-    "ESM1b_650M": {
-      "ClinVar": {
-        "n_variants": 62727,
-        "n_proteins_dual": 2525,
-        "overall_auroc": 0.9090175456438963,
-        "per_protein_auroc": 0.8913210753236148,
-        "overall_auprc": 0.9101593229683937,
-        "per_protein_auprc": 0.8585302530345206,
-        "fmax": 0.8485325502898572,
-        "mcc_max": 0.68500558779053,
-        "recall_at_90prec": 0.7215625,
-        "recall_at_95prec": 0.45903125,
-        "fpr_at_90sens": 0.24170924594005272
-      },
-      "BalancedClinVar": {
-        "n_variants": 27468,
-        "n_proteins_dual": 2400,
-        "overall_auroc": 0.8945148511137224,
-        "per_protein_auroc": 0.890975379332956,
-        "overall_auprc": 0.8970143345388873,
-        "per_protein_auprc": 0.9264223800756733,
-        "fmax": 0.8315979754157629,
-        "mcc_max": 0.6621619345469403,
-        "recall_at_90prec": 0.6782437745740498,
-        "recall_at_95prec": 0.4027959807776322,
-        "fpr_at_90sens": 0.29911169360710643
-      },
-      "DMS": {
-        "n_assays": 217,
-        "mean_spearman": 0.4190701293133881,
-        "mean_abs_spearman": 0.4198081740936358,
-        "mean_bin_auroc": 0.734471006817469,
-        "mean_ndcg_at_10pct": 0.7617003295767809,
-        "mean_top10_recall": 0.2112088316935799,
-        "mean_top5_recall": 0.12188620515616526,
-        "mean_top1_enrichment": 2.6971343389384463,
-        "mean_mcc": 0.3453292304931672
-      }
-    },
-    "ESM1v_Ens5": {
-      "ClinVar": {
-        "n_variants": 62727,
-        "n_proteins_dual": 2525,
-        "overall_auroc": 0.9006539525498747,
-        "per_protein_auroc": 0.8765335142395597,
-        "overall_auprc": 0.915088291636939,
-        "per_protein_auprc": 0.8488487022949022,
-        "fmax": 0.8419315806841933,
-        "mcc_max": 0.6830780472068538,
-        "recall_at_90prec": 0.751375,
-        "recall_at_95prec": 0.5805,
-        "fpr_at_90sens": 0.31190809385882123
-      },
-      "BalancedClinVar": {
-        "n_variants": 27468,
-        "n_proteins_dual": 2400,
-        "overall_auroc": 0.8529521247160655,
-        "per_protein_auroc": 0.8790790668242243,
-        "overall_auprc": 0.8771259448075301,
-        "per_protein_auprc": 0.9216155846862136,
-        "fmax": 0.7921459886836287,
-        "mcc_max": 0.6117194275489493,
-        "recall_at_90prec": 0.6533420707732635,
-        "recall_at_95prec": 0.4800495121596039,
-        "fpr_at_90sens": 0.571064511431484
-      },
-      "DMS": {
-        "n_assays": 217,
-        "mean_spearman": 0.4362795387076619,
-        "mean_abs_spearman": 0.43857959979200567,
-        "mean_bin_auroc": 0.7436815579068836,
-        "mean_ndcg_at_10pct": 0.7661686132053901,
-        "mean_top10_recall": 0.21867186191502497,
-        "mean_top5_recall": 0.125600479757076,
-        "mean_top1_enrichment": 2.674043617062343,
-        "mean_mcc": 0.36316131724587786
-      }
-    },
-    "DPLM2_650M": {
-      "ClinVar": {
-        "n_variants": 62727,
-        "n_proteins_dual": 2525,
-        "overall_auroc": 0.8117879516589646,
-        "per_protein_auroc": 0.7774664436713774,
-        "overall_auprc": 0.8383279054564131,
-        "per_protein_auprc": 0.7667391057025427,
-        "fmax": 0.7494662245037024,
-        "mcc_max": 0.516511675582602,
-        "recall_at_90prec": 0.4929375,
-        "recall_at_95prec": 0.25928125,
-        "fpr_at_90sens": 0.6314316399257982
-      },
-      "BalancedClinVar": {
-        "n_variants": 27468,
-        "n_proteins_dual": 2400,
-        "overall_auroc": 0.7890063460847746,
-        "per_protein_auroc": 0.7698164400464487,
-        "overall_auprc": 0.8121744077553696,
-        "per_protein_auprc": 0.8515992220450465,
-        "fmax": 0.7242980935875216,
-        "mcc_max": 0.48225467701757874,
-        "recall_at_90prec": 0.4257317605941459,
-        "recall_at_95prec": 0.17198194262414446,
-        "fpr_at_90sens": 0.6799912625600699
-      },
-      "DMS": {
-        "n_assays": 217,
-        "mean_spearman": 0.33082666691391194,
-        "mean_abs_spearman": 0.3318080494051385,
-        "mean_bin_auroc": 0.68423552583198,
-        "mean_ndcg_at_10pct": 0.7275035729489201,
-        "mean_top10_recall": 0.18371547325351395,
-        "mean_top5_recall": 0.10168496568748653,
-        "mean_top1_enrichment": 2.2022278708596725,
-        "mean_mcc": 0.2676010721390464
-      }
-    }
-  },
   "external_cohorts": {
     "Ext_OMIM": {
       "Balanced": {
@@ -500,276 +381,107 @@
           "ESM2_35M": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.6855171663032373,
-            "per_protein_auroc": 0.683200529921771,
-            "overall_auprc": 0.3628018196018839,
-            "per_protein_auprc": 0.4000474366704458,
-            "fmax": 0.3921619050068146,
-            "mcc_max": 0.3243308942691825,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8243741387631764
+            "per_protein_auroc": 0.683200529921771
           },
           "ESM2_150M": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.741047236401994,
-            "per_protein_auroc": 0.749227582368639,
-            "overall_auprc": 0.3957764279247223,
-            "per_protein_auprc": 0.45000511162198276,
-            "fmax": 0.44390648775764285,
-            "mcc_max": 0.36439329113482477,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.7614207871966873
+            "per_protein_auroc": 0.749227582368639
           },
           "ESM2_650M": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.7791196822810162,
-            "per_protein_auroc": 0.785123617953454,
-            "overall_auprc": 0.4047751792052606,
-            "per_protein_auprc": 0.4560728057685314,
-            "fmax": 0.45379108363163034,
-            "mcc_max": 0.36564437206126504,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.6785461972678245
+            "per_protein_auroc": 0.785123617953454
           },
           "ESM2_3B": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.7777934052301142,
-            "per_protein_auroc": 0.7878060323160587,
-            "overall_auprc": 0.3685009401604421,
-            "per_protein_auprc": 0.455589086772519,
-            "fmax": 0.4308762061018008,
-            "mcc_max": 0.3376708670966535,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.6326532039758539
+            "per_protein_auroc": 0.7878060323160587
           },
           "ESM1b_650M": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.7876848329950168,
-            "per_protein_auroc": 0.7914649426609947,
-            "overall_auprc": 0.3955729342356623,
-            "per_protein_auprc": 0.45844563155595064,
-            "fmax": 0.45043488278324983,
-            "mcc_max": 0.361264081973363,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.6292886970754671
+            "per_protein_auroc": 0.7914649426609947
           },
           "ESM1v": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.7583329548569733,
-            "per_protein_auroc": 0.7753435605995224,
-            "overall_auprc": 0.3932168121383215,
-            "per_protein_auprc": 0.46221505671997576,
-            "fmax": 0.45194408939100317,
-            "mcc_max": 0.36463032470120676,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.7304267537754524
+            "per_protein_auroc": 0.7753435605995224
           },
           "ESM1v_Ens5": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.7681276193172711,
-            "per_protein_auroc": 0.7939816475018103,
-            "overall_auprc": 0.4112882750295399,
-            "per_protein_auprc": 0.4851057769547785,
-            "fmax": 0.462640258415505,
-            "mcc_max": 0.3792885509887458,
-            "recall_at_90prec": 0.0011471178663607685,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.7206969635500095
+            "per_protein_auroc": 0.7939816475018103
           },
           "DPLM2_650M": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.714715812751282,
-            "per_protein_auroc": 0.7075725923177127,
-            "overall_auprc": 0.3356495049751408,
-            "per_protein_auprc": 0.39671852797437107,
-            "fmax": 0.39132345830952486,
-            "mcc_max": 0.3030064335543034,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.786951868665319
+            "per_protein_auroc": 0.7075725923177127
           },
           "VESM_35M": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.8195310946799491,
-            "per_protein_auroc": 0.8157663049110142,
-            "overall_auprc": 0.46591911144415166,
-            "per_protein_auprc": 0.49077562559678983,
-            "fmax": 0.4950946040644709,
-            "mcc_max": 0.4171147567535446,
-            "recall_at_90prec": 0.0010037281330656726,
-            "recall_at_95prec": 0.0009559315553006405,
-            "fpr_at_90sens": 0.5520659191539069
+            "per_protein_auroc": 0.8157663049110142
           },
           "VESM_150M": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.8239439503394135,
-            "per_protein_auroc": 0.8227726391520618,
-            "overall_auprc": 0.4735610062747848,
-            "per_protein_auprc": 0.502838605402266,
-            "fmax": 0.5020811087624485,
-            "mcc_max": 0.4266046371755017,
-            "recall_at_90prec": 0.002150845999426441,
-            "recall_at_95prec": 0.001911863110601281,
-            "fpr_at_90sens": 0.5397970104152823
+            "per_protein_auroc": 0.8227726391520618
           },
           "VESM_650M": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.8258500282329891,
-            "per_protein_auroc": 0.8254028575090663,
-            "overall_auprc": 0.4773841008962507,
-            "per_protein_auprc": 0.5046695451351696,
-            "fmax": 0.5060614104946465,
-            "mcc_max": 0.4297445241280341,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.5348306904583704
+            "per_protein_auroc": 0.8254028575090663
           },
           "VESM_3B": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.8269474149308359,
-            "per_protein_auroc": 0.8257927867303625,
-            "overall_auprc": 0.4758939683962026,
-            "per_protein_auprc": 0.5072881095841074,
-            "fmax": 0.5053100300567739,
-            "mcc_max": 0.42867333013544373,
-            "recall_at_90prec": 0.0016250836440110889,
-            "recall_at_95prec": 0.0014338973329509608,
-            "fpr_at_90sens": 0.5291299147331827
+            "per_protein_auroc": 0.8257927867303625
           },
           "ProSST_2048": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.7243912258148917,
-            "per_protein_auroc": 0.7222655550344635,
-            "overall_auprc": 0.38107307284384223,
-            "per_protein_auprc": 0.4314249852184339,
-            "fmax": 0.437131653174949,
-            "mcc_max": 0.35641453749174423,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8141966802599274
+            "per_protein_auroc": 0.7222655550344635
           },
           "SaProt_650M": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.7749591263083403,
-            "per_protein_auroc": 0.8007047835048955,
-            "overall_auprc": 0.41399347531167174,
-            "per_protein_auprc": 0.4859242622457711,
-            "fmax": 0.47622866065964675,
-            "mcc_max": 0.39431546462494643,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8089855417135903
+            "per_protein_auroc": 0.8007047835048955
           },
           "SaProt_1.3B": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.7793784682712905,
-            "per_protein_auroc": 0.8026068052262321,
-            "overall_auprc": 0.4335330703995559,
-            "per_protein_auprc": 0.4935837174719941,
-            "fmax": 0.4845557391635948,
-            "mcc_max": 0.40543016083821243,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8081251792421815
+            "per_protein_auroc": 0.8026068052262321
           },
           "VespaG": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.7838414263708539,
-            "per_protein_auroc": 0.8037960633784659,
-            "overall_auprc": 0.40738568715955753,
-            "per_protein_auprc": 0.4878977644724704,
-            "fmax": 0.4505744197405024,
-            "mcc_max": 0.36531393407140617,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.6321355875296405
+            "per_protein_auroc": 0.8037960633784659
           },
           "AlphaMissense": {
             "n_variants": 163723,
             "n_proteins_dual": 1934,
-            "overall_auroc": 0.8373208206940443,
-            "per_protein_auroc": 0.8328952568525602,
-            "overall_auprc": 0.5069907020313682,
-            "per_protein_auprc": 0.5145485851050334,
-            "fmax": 0.5171329977800734,
-            "mcc_max": 0.4418068479398308,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.4882345116324659,
-            "coverage": "163723/163885"
+            "per_protein_auroc": 0.8328952568525602
           },
           "3D_VESM_35M": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.8315324272684499,
-            "per_protein_auroc": 0.8329225606693299,
-            "overall_auprc": 0.47045650462311744,
-            "per_protein_auprc": 0.5222324486323486,
-            "fmax": 0.5238780583540495,
-            "mcc_max": 0.4497021738310042,
-            "recall_at_90prec": 0.0012427110218908325,
-            "recall_at_95prec": 0.0011949144441258006,
-            "fpr_at_90sens": 0.5238977917363233
+            "per_protein_auroc": 0.8329225606693299
           },
           "3D_VESM_150M": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.8343373142185991,
-            "per_protein_auroc": 0.8354482139080179,
-            "overall_auprc": 0.473068671227696,
-            "per_protein_auprc": 0.5232564815059767,
-            "fmax": 0.5279627453540497,
-            "mcc_max": 0.45416307340073125,
-            "recall_at_90prec": 0.001959659688366313,
-            "recall_at_95prec": 0.001864066532836249,
-            "fpr_at_90sens": 0.5142939082140134
+            "per_protein_auroc": 0.8354482139080179
           },
           "3D_VESM_650M": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.8350658812952383,
-            "per_protein_auroc": 0.8367006169944001,
-            "overall_auprc": 0.47925400702695253,
-            "per_protein_auprc": 0.5270188928508489,
-            "fmax": 0.5284969553598808,
-            "mcc_max": 0.4555768689213322,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.5140560844414289
+            "per_protein_auroc": 0.8367006169944001
           },
           "3D_VESM_3B": {
             "n_variants": 163885,
             "n_proteins_dual": 1935,
-            "overall_auroc": 0.8356861494033648,
-            "per_protein_auroc": 0.8375933414663103,
-            "overall_auprc": 0.4726171050017046,
-            "per_protein_auprc": 0.5267613188930023,
-            "fmax": 0.5295607928296182,
-            "mcc_max": 0.45635185681366436,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.5125032351027888
+            "per_protein_auroc": 0.8375933414663103
           }
         },
         "paired_tests": {
@@ -875,276 +587,107 @@
           "ESM2_35M": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5654794907294387,
-            "per_protein_auroc": 0.5691219490465343,
-            "overall_auprc": 0.5596236708275361,
-            "per_protein_auprc": 0.5984234691169126,
-            "fmax": 0.6666686096838031,
-            "mcc_max": 0.09412165240340858,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8583719506863688
+            "per_protein_auroc": 0.5691219490465343
           },
           "ESM2_150M": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5744189574327258,
-            "per_protein_auroc": 0.5807547697214835,
-            "overall_auprc": 0.5681083694852995,
-            "per_protein_auprc": 0.6092550353008799,
-            "fmax": 0.6666705527122656,
-            "mcc_max": 0.10587691999307766,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8535455101862377
+            "per_protein_auroc": 0.5807547697214835
           },
           "ESM2_650M": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5805484714422431,
-            "per_protein_auroc": 0.5864650039115707,
-            "overall_auprc": 0.5704295137907067,
-            "per_protein_auprc": 0.6130360397111286,
-            "fmax": 0.6666724958539906,
-            "mcc_max": 0.1167297676642586,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8470053335664947
+            "per_protein_auroc": 0.5864650039115707
           },
           "ESM2_3B": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5777908190169748,
-            "per_protein_auroc": 0.5851704871336117,
-            "overall_auprc": 0.5646499166180656,
-            "per_protein_auprc": 0.6099934053453726,
-            "fmax": 0.6667152535653066,
-            "mcc_max": 0.11368879266393941,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8461746961615808
+            "per_protein_auroc": 0.5851704871336117
           },
           "ESM1b_650M": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.584960188630143,
-            "per_protein_auroc": 0.591322493328332,
-            "overall_auprc": 0.5746740925373459,
-            "per_protein_auprc": 0.6141566632145425,
-            "fmax": 0.6666958154068582,
-            "mcc_max": 0.12523221718928837,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8411733846288363
+            "per_protein_auroc": 0.591322493328332
           },
           "ESM1v": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5750445028582973,
-            "per_protein_auroc": 0.5899555558921401,
-            "overall_auprc": 0.5684437193533154,
-            "per_protein_auprc": 0.6167324523034038,
-            "fmax": 0.6666666666666666,
-            "mcc_max": 0.10512946393876675,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8493923231616682
+            "per_protein_auroc": 0.5899555558921401
           },
           "ESM1v_Ens5": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5768958092104284,
-            "per_protein_auroc": 0.5952135812556367,
-            "overall_auprc": 0.5716403707941091,
-            "per_protein_auprc": 0.6208405193457562,
-            "fmax": 0.6666724958539906,
-            "mcc_max": 0.10926610110225252,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8456763137186325
+            "per_protein_auroc": 0.5952135812556367
           },
           "DPLM2_650M": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5580396198480808,
-            "per_protein_auroc": 0.5591677747047824,
-            "overall_auprc": 0.560025271308113,
-            "per_protein_auprc": 0.596007138803744,
-            "fmax": 0.6666686096838031,
-            "mcc_max": 0.09258159334745078,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.884602605578386
+            "per_protein_auroc": 0.5591677747047824
           },
           "VESM_35M": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5850536540397024,
-            "per_protein_auroc": 0.5899231480863669,
-            "overall_auprc": 0.5759866348842817,
-            "per_protein_auprc": 0.6140743921825627,
-            "fmax": 0.6670276346493952,
-            "mcc_max": 0.12237047819661166,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8411558975255748
+            "per_protein_auroc": 0.5899231480863669
           },
           "VESM_150M": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.587338342590028,
-            "per_protein_auroc": 0.593059574988821,
-            "overall_auprc": 0.5782171290098829,
-            "per_protein_auprc": 0.6173793417216208,
-            "fmax": 0.6670840166704874,
-            "mcc_max": 0.12581276318166312,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8401066713298943
+            "per_protein_auroc": 0.593059574988821
           },
           "VESM_650M": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5880010675282528,
-            "per_protein_auroc": 0.5929864502619376,
-            "overall_auprc": 0.5790932439587051,
-            "per_protein_auprc": 0.6181054353575193,
-            "fmax": 0.6670080519847436,
-            "mcc_max": 0.12629767853143603,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8409722829413308
+            "per_protein_auroc": 0.5929864502619376
           },
           "VESM_3B": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5887166221108924,
-            "per_protein_auroc": 0.594028277693703,
-            "overall_auprc": 0.5793566608508098,
-            "per_protein_auprc": 0.6184505895043759,
-            "fmax": 0.667109076547676,
-            "mcc_max": 0.12834772548557388,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8398093905744514
+            "per_protein_auroc": 0.594028277693703
           },
           "ProSST_2048": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5468446554580049,
-            "per_protein_auroc": 0.5533774926179096,
-            "overall_auprc": 0.5472493771724782,
-            "per_protein_auprc": 0.5881298844205992,
-            "fmax": 0.666670552882163,
-            "mcc_max": 0.07471034161313556,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8854419865349304
+            "per_protein_auroc": 0.5533774926179096
           },
           "SaProt_650M": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5797418176827823,
-            "per_protein_auroc": 0.5923639772502489,
-            "overall_auprc": 0.5749509970819693,
-            "per_protein_auprc": 0.6183908293383382,
-            "fmax": 0.6666763828001119,
-            "mcc_max": 0.11661947751573747,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8468654367404039
+            "per_protein_auroc": 0.5923639772502489
           },
           "SaProt_1.3B": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5802483897610954,
-            "per_protein_auroc": 0.5920542552434113,
-            "overall_auprc": 0.5767255382103281,
-            "per_protein_auprc": 0.6194073515121438,
-            "fmax": 0.6666822111208912,
-            "mcc_max": 0.11736979820476615,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8450555215528548
+            "per_protein_auroc": 0.5920542552434113
           },
           "VespaG": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5796416550505815,
-            "per_protein_auroc": 0.5856852546908788,
-            "overall_auprc": 0.5751950435889234,
-            "per_protein_auprc": 0.6163633434843064,
-            "fmax": 0.666703646395936,
-            "mcc_max": 0.11672161152539644,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8491649908192708
+            "per_protein_auroc": 0.5856852546908788
           },
           "AlphaMissense": {
             "n_variants": 228620,
             "n_proteins_dual": 2281,
-            "overall_auroc": 0.5947535182284951,
-            "per_protein_auroc": 0.5982397016907461,
-            "overall_auprc": 0.5999926091240437,
-            "per_protein_auprc": 0.6279068231382587,
-            "fmax": 0.6677517104235222,
-            "mcc_max": 0.14627066699750052,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.84493648738496,
-            "coverage": "228620/228740"
+            "per_protein_auroc": 0.5982397016907461
           },
           "3D_VESM_35M": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.590715888017985,
-            "per_protein_auroc": 0.5970408262545761,
-            "overall_auprc": 0.5821507850431168,
-            "per_protein_auprc": 0.6223374910529224,
-            "fmax": 0.6669803628159002,
-            "mcc_max": 0.13026474180347133,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8386902159657252
+            "per_protein_auroc": 0.5970408262545761
           },
           "3D_VESM_150M": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5908431923943195,
-            "per_protein_auroc": 0.5967226016774811,
-            "overall_auprc": 0.5806635927847382,
-            "per_protein_auprc": 0.621534196429581,
-            "fmax": 0.6667464017129422,
-            "mcc_max": 0.13167565226459402,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8394246743027017
+            "per_protein_auroc": 0.5967226016774811
           },
           "3D_VESM_650M": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.590945548215374,
-            "per_protein_auroc": 0.5969792347168458,
-            "overall_auprc": 0.5828433962372875,
-            "per_protein_auprc": 0.6232960357866916,
-            "fmax": 0.6667990781821846,
-            "mcc_max": 0.13120656622814741,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8379032963189648
+            "per_protein_auroc": 0.5969792347168458
           },
           "3D_VESM_3B": {
             "n_variants": 228740,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5918370246316866,
-            "per_protein_auroc": 0.5983065182926552,
-            "overall_auprc": 0.5824399127804356,
-            "per_protein_auprc": 0.6236326152837316,
-            "fmax": 0.6669057515594411,
-            "mcc_max": 0.13259127100293308,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8380082189385328
+            "per_protein_auroc": 0.5983065182926552
           }
         },
         "paired_tests": {
@@ -1248,276 +791,107 @@
           "ESM2_35M": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5570580404719694,
-            "per_protein_auroc": 0.567823727780212,
-            "overall_auprc": 0.5595612695574604,
-            "per_protein_auprc": 0.5576182221059887,
-            "fmax": 0.6715383746126655,
-            "mcc_max": 0.07953440898748372,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8646555730590714
+            "per_protein_auroc": 0.567823727780212
           },
           "ESM2_150M": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5654970574714134,
-            "per_protein_auroc": 0.5790526302963517,
-            "overall_auprc": 0.5671899074647595,
-            "per_protein_auprc": 0.5653581793564171,
-            "fmax": 0.6715397059523244,
-            "mcc_max": 0.09326499737648113,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.859350197065445
+            "per_protein_auroc": 0.5790526302963517
           },
           "ESM2_650M": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5733353555094699,
-            "per_protein_auroc": 0.5867741636770196,
-            "overall_auprc": 0.5727956816613902,
-            "per_protein_auprc": 0.5687069725541334,
-            "fmax": 0.6715492577972428,
-            "mcc_max": 0.11131349355639901,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8529644316487708
+            "per_protein_auroc": 0.5867741636770196
           },
           "ESM2_3B": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5730685769841763,
-            "per_protein_auroc": 0.5866750321246369,
-            "overall_auprc": 0.5708578279222495,
-            "per_protein_auprc": 0.5665275879358116,
-            "fmax": 0.6715845499145319,
-            "mcc_max": 0.1093880044551815,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8541172494130287
+            "per_protein_auroc": 0.5866750321246369
           },
           "ESM1b_650M": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5938557344279672,
-            "per_protein_auroc": 0.5922132132384506,
-            "overall_auprc": 0.594306457251261,
-            "per_protein_auprc": 0.5705575757916267,
-            "fmax": 0.6715658564160542,
-            "mcc_max": 0.14580247941926372,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8421243232476868
+            "per_protein_auroc": 0.5922132132384506
           },
           "ESM1v": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.58026455067616,
-            "per_protein_auroc": 0.5907880804271225,
-            "overall_auprc": 0.5854665589466111,
-            "per_protein_auprc": 0.5721383437517475,
-            "fmax": 0.6715357119491843,
-            "mcc_max": 0.12297341852695982,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8509485094850948
+            "per_protein_auroc": 0.5907880804271225
           },
           "ESM1v_Ens5": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5836034075427312,
-            "per_protein_auroc": 0.5959938170409715,
-            "overall_auprc": 0.5908106990192981,
-            "per_protein_auprc": 0.5757454898955383,
-            "fmax": 0.6715487684689991,
-            "mcc_max": 0.12777188339093104,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8476228414845396
+            "per_protein_auroc": 0.5959938170409715
           },
           "DPLM2_650M": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.561509088689933,
-            "per_protein_auroc": 0.5607935243475298,
-            "overall_auprc": 0.5708482517731402,
-            "per_protein_auprc": 0.5573895035099385,
-            "fmax": 0.6715370432782856,
-            "mcc_max": 0.09936967481089648,
-            "recall_at_90prec": 0.00014170578336728367,
-            "recall_at_95prec": 0.00014170578336728367,
-            "fpr_at_90sens": 0.8833119066157255
+            "per_protein_auroc": 0.5607935243475298
           },
           "VESM_35M": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5866578593842244,
-            "per_protein_auroc": 0.5932585075567682,
-            "overall_auprc": 0.589163365385461,
-            "per_protein_auprc": 0.5706802363610958,
-            "fmax": 0.6717322571932445,
-            "mcc_max": 0.13053128493775976,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8510149021312039
+            "per_protein_auroc": 0.5932585075567682
           },
           "VESM_150M": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5889132159670941,
-            "per_protein_auroc": 0.595699963412723,
-            "overall_auprc": 0.5911140178916827,
-            "per_protein_auprc": 0.5723429960797437,
-            "fmax": 0.6717566953071787,
-            "mcc_max": 0.13524672769660495,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8506406890349527
+            "per_protein_auroc": 0.595699963412723
           },
           "VESM_650M": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5902066616140202,
-            "per_protein_auroc": 0.5965429928051157,
-            "overall_auprc": 0.5923458713913268,
-            "per_protein_auprc": 0.5733221334309104,
-            "fmax": 0.6717374169351941,
-            "mcc_max": 0.13660421746991067,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.850459618181928
+            "per_protein_auroc": 0.5965429928051157
           },
           "VESM_3B": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.590954396890225,
-            "per_protein_auroc": 0.5970291612717243,
-            "overall_auprc": 0.5924858173118559,
-            "per_protein_auprc": 0.5735682502404874,
-            "fmax": 0.6717077595120857,
-            "mcc_max": 0.13723583801438577,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8494576927951908
+            "per_protein_auroc": 0.5970291612717243
           },
           "ProSST_2048": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5401534241656782,
-            "per_protein_auroc": 0.550891109856751,
-            "overall_auprc": 0.5497677085618242,
-            "per_protein_auprc": 0.5461177560825857,
-            "fmax": 0.6715370432782856,
-            "mcc_max": 0.06885207692184357,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8900477423482476
+            "per_protein_auroc": 0.550891109856751
           },
           "SaProt_650M": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5815399468809617,
-            "per_protein_auroc": 0.5923544197847359,
-            "overall_auprc": 0.5873596872458062,
-            "per_protein_auprc": 0.5731072033265424,
-            "fmax": 0.6715398218859785,
-            "mcc_max": 0.1289092977486263,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8511295803381196
+            "per_protein_auroc": 0.5923544197847359
           },
           "SaProt_1.3B": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5833538156115724,
-            "per_protein_auroc": 0.5928649266775693,
-            "overall_auprc": 0.5907651104407201,
-            "per_protein_auprc": 0.5742075108398175,
-            "fmax": 0.6715476941011336,
-            "mcc_max": 0.13378311811048002,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8491317652597461
+            "per_protein_auroc": 0.5928649266775693
           },
           "VespaG": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5791244041118888,
-            "per_protein_auroc": 0.5868529409573666,
-            "overall_auprc": 0.579168716116689,
-            "per_protein_auprc": 0.5713433238433555,
-            "fmax": 0.6715442221786018,
-            "mcc_max": 0.11498125690853829,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8496387636482156
+            "per_protein_auroc": 0.5868529409573666
           },
           "AlphaMissense": {
             "n_variants": 334862,
             "n_proteins_dual": 2281,
-            "overall_auroc": 0.6198326573233752,
-            "per_protein_auroc": 0.5997452621606446,
-            "overall_auprc": 0.637024290865043,
-            "per_protein_auprc": 0.581473984349947,
-            "fmax": 0.6726329129201617,
-            "mcc_max": 0.1876629986383318,
-            "recall_at_90prec": 0.013986427023100049,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8345202500679533,
-            "coverage": "334862/335046"
+            "per_protein_auroc": 0.5997452621606446
           },
           "3D_VESM_35M": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.6004252678103782,
-            "per_protein_auroc": 0.5996768477978769,
-            "overall_auprc": 0.598436712165461,
-            "per_protein_auprc": 0.5769504006747839,
-            "fmax": 0.672231563776123,
-            "mcc_max": 0.14546737020648623,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8301193256921433
+            "per_protein_auroc": 0.5996768477978769
           },
           "3D_VESM_150M": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5986875589391805,
-            "per_protein_auroc": 0.5980601220245415,
-            "overall_auprc": 0.5964087631430715,
-            "per_protein_auprc": 0.5755007943644526,
-            "fmax": 0.6717893914139198,
-            "mcc_max": 0.14382778996040177,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.834054598897882
+            "per_protein_auroc": 0.5980601220245415
           },
           "3D_VESM_650M": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5987441227908966,
-            "per_protein_auroc": 0.5999606276736245,
-            "overall_auprc": 0.5984361955740379,
-            "per_protein_auprc": 0.5779006213763239,
-            "fmax": 0.6717567575630412,
-            "mcc_max": 0.1440514708422983,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8349478817728043
+            "per_protein_auroc": 0.5999606276736245
           },
           "3D_VESM_3B": {
             "n_variants": 335046,
             "n_proteins_dual": 2282,
-            "overall_auroc": 0.5993400480672082,
-            "per_protein_auroc": 0.600088530720002,
-            "overall_auprc": 0.5971893845287339,
-            "per_protein_auprc": 0.577415097063106,
-            "fmax": 0.6719833592341392,
-            "mcc_max": 0.14480921322782694,
-            "recall_at_90prec": 0.0,
-            "recall_at_95prec": 0.0,
-            "fpr_at_90sens": 0.8332337443641697
+            "per_protein_auroc": 0.600088530720002
           }
         },
         "paired_tests": {

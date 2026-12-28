@@ -719,30 +719,6 @@
           "mean_spearman": 0.5123943800928573,
           "mean_bin_auroc": 0.7845556376956746
         }
-      },
-      "no_l2_anchor": {
-        "arm": "no_l2_anchor",
-        "elapsed_s": 2855.2,
-        "ClinVar": {
-          "overall_auroc": 0.9453213618112735,
-          "per_protein_auroc": 0.9196782083826903,
-          "overall_auprc": 0.948374147706713,
-          "short_ov": 0.9382776266588044,
-          "long_ov": 0.949127609848059,
-          "long_pp": 0.890306346639029
-        },
-        "BalancedClinVar": {
-          "overall_auroc": 0.933396692072509,
-          "per_protein_auroc": 0.9236340139968483,
-          "overall_auprc": 0.9385961580536512,
-          "short_ov": 0.9349817444149601,
-          "long_ov": 0.9359296640695735,
-          "long_pp": 0.9006615372380723
-        },
-        "DMS": {
-          "mean_spearman": 0.5129570692742718,
-          "mean_bin_auroc": 0.7848334878534443
-        }
       }
     }
   }

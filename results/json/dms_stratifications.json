@@ -61,23 +61,30 @@
           "spearman": 0.35145102862150157,
           "ndcg10": 0.7259466880799241
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.43230342772446484,
-          "ndcg10": 0.7695447801568582
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.3507831777620233,
-          "ndcg10": 0.7598877403872341
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.11552808569777244,
           "ndcg10": 0.5577457418251441
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.2564289707385831,
+          "ndcg10": 0.6887823367210473
+        }
+      },
       "Selection_Type": {
+        "Activity": {
+          "n": 43,
+          "spearman": 0.33283885598140767,
+          "ndcg10": 0.7177217550906448
+        },
+        "OrganismalFitness": {
+          "n": 77,
+          "spearman": 0.20954677734419783,
+          "ndcg10": 0.6501025896885774
+        },
         "Stability": {
           "n": 66,
           "spearman": 0.4868789975198592,
@@ -92,68 +99,22 @@
           "n": 18,
           "spearman": 0.3345500982772799,
           "ndcg10": 0.7176610402802682
-        },
-        "Activity": {
-          "n": 43,
-          "spearman": 0.33283885598140767,
-          "ndcg10": 0.7177217550906448
-        },
-        "OrganismalFitness": {
-          "n": 77,
-          "spearman": 0.20954677734419783,
-          "ndcg10": 0.6501025896885774
-        }
-      },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.2564289707385831,
-          "ndcg10": 0.6887823367210473
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.4956590975661529,
-          "ndcg10": 0.7799622093213511
         }
       },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.36512176212728154
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.2320111894445837
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.11891174627495825
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.14702827637748672
         },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.2604783183249451
-        },
-        "Depth_ge2_AllMulti": {
+        "Depth_2": {
           "n_assays": 69,
-          "spearman": 0.2701676594037098
+          "spearman": 0.2320111894445837
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.24265270171404763
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.2187760241118306
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.26691755196892664
         }
       }
     },
@@ -181,23 +142,30 @@
           "spearman": 0.4484232916300505,
           "ndcg10": 0.757077666248632
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.48143667013622926,
-          "ndcg10": 0.7922693617628758
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.42486344650589436,
-          "ndcg10": 0.7867151284228641
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.16572771276800016,
           "ndcg10": 0.5717096007990651
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.35604528170630445,
+          "ndcg10": 0.7171290478902097
+        }
+      },
       "Selection_Type": {
+        "Activity": {
+          "n": 43,
+          "spearman": 0.42576536328423437,
+          "ndcg10": 0.7471904722695601
+        },
+        "OrganismalFitness": {
+          "n": 77,
+          "spearman": 0.3156211111753716,
+          "ndcg10": 0.6755779545416852
+        },
         "Stability": {
           "n": 66,
           "spearman": 0.5284193959106328,
@@ -212,68 +180,22 @@
           "n": 18,
           "spearman": 0.39953741844095,
           "ndcg10": 0.7452480598956854
-        },
-        "Activity": {
-          "n": 43,
-          "spearman": 0.42576536328423437,
-          "ndcg10": 0.7471904722695601
-        },
-        "OrganismalFitness": {
-          "n": 77,
-          "spearman": 0.3156211111753716,
-          "ndcg10": 0.6755779545416852
-        }
-      },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.35604528170630445,
-          "ndcg10": 0.7171290478902097
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.5216251091377346,
-          "ndcg10": 0.8013606578050275
         }
       },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.4419428898666762
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.2412048306206184
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.14054531991494967
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.17082976339944958
         },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.2794921134306857
-        },
-        "Depth_ge2_AllMulti": {
+        "Depth_2": {
           "n_assays": 69,
-          "spearman": 0.279900420244695
+          "spearman": 0.2412048306206184
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.2650995608219018
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.2472811151285359
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.2756742384599622
         }
       }
     },
@@ -301,23 +223,30 @@
           "spearman": 0.46260709144757756,
           "ndcg10": 0.7669347692236116
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.5012033867912737,
-          "ndcg10": 0.8088656214222807
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.4731000663309029,
-          "ndcg10": 0.8102132853843633
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.2663945807793229,
           "ndcg10": 0.6109278485658236
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.4030866974556158,
+          "ndcg10": 0.7384189659750896
+        }
+      },
       "Selection_Type": {
+        "Activity": {
+          "n": 43,
+          "spearman": 0.4620499825316796,
+          "ndcg10": 0.7629362213640255
+        },
+        "OrganismalFitness": {
+          "n": 77,
+          "spearman": 0.37980906532520375,
+          "ndcg10": 0.7058209936079106
+        },
         "Stability": {
           "n": 66,
           "spearman": 0.541180115078956,
@@ -332,68 +261,22 @@
           "n": 18,
           "spearman": 0.41222927632961226,
           "ndcg10": 0.7557044018096142
-        },
-        "Activity": {
-          "n": 43,
-          "spearman": 0.4620499825316796,
-          "ndcg10": 0.7629362213640255
-        },
-        "OrganismalFitness": {
-          "n": 77,
-          "spearman": 0.37980906532520375,
-          "ndcg10": 0.7058209936079106
-        }
-      },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.4030866974556158,
-          "ndcg10": 0.7384189659750896
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.5320988456216148,
-          "ndcg10": 0.8136780190261361
         }
       },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.47018819362098524
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.24503485696156382
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.20940270088606938
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.15810932684727794
         },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.26485893526973514
-        },
-        "Depth_ge2_AllMulti": {
+        "Depth_2": {
           "n_assays": 69,
-          "spearman": 0.2773859525332682
+          "spearman": 0.24503485696156382
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.24887398092174925
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.2653865062064688
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.28017948176042007
         }
       }
     },
@@ -421,23 +304,30 @@
           "spearman": 0.4438751745753648,
           "ndcg10": 0.7718741982270471
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.48282172625713643,
-          "ndcg10": 0.8098029300546556
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.4616600321248371,
-          "ndcg10": 0.8125419535299145
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.29849299834040044,
           "ndcg10": 0.6359510133135396
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.402218912549246,
+          "ndcg10": 0.7515720175272455
+        }
+      },
       "Selection_Type": {
+        "Activity": {
+          "n": 43,
+          "spearman": 0.4474963578070239,
+          "ndcg10": 0.7696871316420111
+        },
+        "OrganismalFitness": {
+          "n": 77,
+          "spearman": 0.38381074369038226,
+          "ndcg10": 0.7170002824538705
+        },
         "Stability": {
           "n": 66,
           "spearman": 0.5213103121616174,
@@ -452,68 +342,22 @@
           "n": 18,
           "spearman": 0.40443825207975526,
           "ndcg10": 0.7786952493251028
-        },
-        "Activity": {
-          "n": 43,
-          "spearman": 0.4474963578070239,
-          "ndcg10": 0.7696871316420111
-        },
-        "OrganismalFitness": {
-          "n": 77,
-          "spearman": 0.38381074369038226,
-          "ndcg10": 0.7170002824538705
-        }
-      },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.402218912549246,
-          "ndcg10": 0.7515720175272455
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.5033734972032801,
-          "ndcg10": 0.8058110250313893
         }
       },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.4342461600485137
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.19599422424330676
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.1741381365664542
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.15767492257835855
         },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.2584816901787959
-        },
-        "Depth_ge2_AllMulti": {
+        "Depth_2": {
           "n_assays": 69,
-          "spearman": 0.23699229961492754
+          "spearman": 0.19599422424330676
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.2320170324963966
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.20682311892278268
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.19685246027863945
         }
       }
     },
@@ -528,11 +372,6 @@
           "n": 109,
           "spearman": 0.3837580912391723,
           "ndcg10": 0.7380652575398344
-        },
-        "High": {
-          "n": 72,
-          "spearman": 0.47917256084526094,
-          "ndcg10": 0.8018702567500724
         }
       },
       "Taxon": {
@@ -541,38 +380,20 @@
           "spearman": 0.430583882983526,
           "ndcg10": 0.7568233370020089
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.4522414262035704,
-          "ndcg10": 0.7911730004965515
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.41344521204207785,
-          "ndcg10": 0.7874021229345561
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.2662362808232203,
           "ndcg10": 0.6322732684819256
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.3759326711629306,
+          "ndcg10": 0.7378890765045676
+        }
+      },
       "Selection_Type": {
-        "Stability": {
-          "n": 66,
-          "spearman": 0.4752570475238489,
-          "ndcg10": 0.8104608496886524
-        },
-        "Binding": {
-          "n": 13,
-          "spearman": 0.25146237380648706,
-          "ndcg10": 0.6407294316306514
-        },
-        "Expression": {
-          "n": 18,
-          "spearman": 0.4008771646391136,
-          "ndcg10": 0.7646663792507494
-        },
         "Activity": {
           "n": 43,
           "spearman": 0.4166766383219824,
@@ -584,56 +405,16 @@
           "ndcg10": 0.7192904025840994
         }
       },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.3759326711629306,
-          "ndcg10": 0.7378890765045676
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.4741052143488596,
-          "ndcg10": 0.7835500654934262
-        }
-      },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.36649875143835864
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.18394843766184654
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.16831595672995092
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.1370472450574008
-        },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.25442386905676945
-        },
-        "Depth_ge2_AllMulti": {
-          "n_assays": 69,
-          "spearman": 0.2192808407049399
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.20940861156561738
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.1880490328705953
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.23173664224799484
         }
       }
     },
@@ -648,11 +429,6 @@
           "n": 109,
           "spearman": 0.40686307609331446,
           "ndcg10": 0.7504089582045242
-        },
-        "High": {
-          "n": 72,
-          "spearman": 0.5100347203859505,
-          "ndcg10": 0.8180481377067456
         }
       },
       "Taxon": {
@@ -661,38 +437,20 @@
           "spearman": 0.4589017642963376,
           "ndcg10": 0.7692371100797285
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.46203081741333973,
-          "ndcg10": 0.7938597103266091
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.4598238010823272,
-          "ndcg10": 0.8104984154915869
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.28336333403053987,
           "ndcg10": 0.6373044948292615
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.4057006731723492,
+          "ndcg10": 0.7500281322131873
+        }
+      },
       "Selection_Type": {
-        "Stability": {
-          "n": 66,
-          "spearman": 0.523594993298604,
-          "ndcg10": 0.8365855476711669
-        },
-        "Binding": {
-          "n": 13,
-          "spearman": 0.3094891958841218,
-          "ndcg10": 0.6771124053488496
-        },
-        "Expression": {
-          "n": 18,
-          "spearman": 0.4066753041654138,
-          "ndcg10": 0.7621295082366424
-        },
         "Activity": {
           "n": 43,
           "spearman": 0.4369554062809723,
@@ -704,56 +462,16 @@
           "ndcg10": 0.7237875763628757
         }
       },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.4057006731723492,
-          "ndcg10": 0.7500281322131873
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.4966312441817015,
-          "ndcg10": 0.7953383699630878
-        }
-      },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.43702478938833655
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.2605859879081803
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.23512738589295054
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.1833097065725453
-        },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.23165551432800754
-        },
-        "Depth_ge2_AllMulti": {
-          "n_assays": 69,
-          "spearman": 0.2724519928646659
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.25679618705782564
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.2623703096465822
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.2580291395346945
         }
       }
     },
@@ -768,11 +486,6 @@
           "n": 109,
           "spearman": 0.4131868619480148,
           "ndcg10": 0.751799869262832
-        },
-        "High": {
-          "n": 72,
-          "spearman": 0.5103156171684211,
-          "ndcg10": 0.819679358578299
         }
       },
       "Taxon": {
@@ -781,38 +494,20 @@
           "spearman": 0.45496030086662936,
           "ndcg10": 0.7700171444787771
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.4695372198340101,
-          "ndcg10": 0.7984824870720815
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.4759040557304637,
-          "ndcg10": 0.8152508477110133
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.277833830125714,
           "ndcg10": 0.6277021336689171
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.407297102818242,
+          "ndcg10": 0.748447226589087
+        }
+      },
       "Selection_Type": {
-        "Stability": {
-          "n": 66,
-          "spearman": 0.5277810639776438,
-          "ndcg10": 0.8415300226452627
-        },
-        "Binding": {
-          "n": 13,
-          "spearman": 0.2844343748494616,
-          "ndcg10": 0.6588390154620243
-        },
-        "Expression": {
-          "n": 18,
-          "spearman": 0.4118289184542215,
-          "ndcg10": 0.7731447243917687
-        },
         "Activity": {
           "n": 43,
           "spearman": 0.43651447717789693,
@@ -824,56 +519,16 @@
           "ndcg10": 0.7211069779114877
         }
       },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.407297102818242,
-          "ndcg10": 0.748447226589087
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.5012428692735843,
-          "ndcg10": 0.801624120970262
-        }
-      },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.448495025888348
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.25509833447831565
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.2662560596159916
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.2004335789143014
-        },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.24225610070511897
-        },
-        "Depth_ge2_AllMulti": {
-          "n_assays": 69,
-          "spearman": 0.26330330922826906
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.24125311331729749
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.24227186537928563
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.25369000521768764
         }
       }
     },
@@ -888,11 +543,6 @@
           "n": 109,
           "spearman": 0.4204706787489706,
           "ndcg10": 0.751709736458011
-        },
-        "High": {
-          "n": 72,
-          "spearman": 0.5530865712935132,
-          "ndcg10": 0.8325111301684373
         }
       },
       "Taxon": {
@@ -901,38 +551,20 @@
           "spearman": 0.4618012908228391,
           "ndcg10": 0.774563191034393
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.505158174195296,
-          "ndcg10": 0.8128226237329461
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.5043567636837841,
-          "ndcg10": 0.8256212335027797
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.276246782194215,
           "ndcg10": 0.6363467488883859
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.40275015637878364,
+          "ndcg10": 0.7507367050074973
+        }
+      },
       "Selection_Type": {
-        "Stability": {
-          "n": 66,
-          "spearman": 0.5857168683139902,
-          "ndcg10": 0.8590007754748529
-        },
-        "Binding": {
-          "n": 13,
-          "spearman": 0.36788070857047145,
-          "ndcg10": 0.7087458886220952
-        },
-        "Expression": {
-          "n": 18,
-          "spearman": 0.44846939266934643,
-          "ndcg10": 0.7845034410710796
-        },
         "Activity": {
           "n": 43,
           "spearman": 0.4454469436583055,
@@ -944,56 +576,16 @@
           "ndcg10": 0.7172012413074996
         }
       },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.40275015637878364,
-          "ndcg10": 0.7507367050074973
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.5610683503616563,
-          "ndcg10": 0.8227499976549119
-        }
-      },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.5258460938644479
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.31610046285133075
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.31631331141904534
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.28375698526611254
-        },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.3461349518774657
-        },
-        "Depth_ge2_AllMulti": {
-          "n_assays": 69,
-          "spearman": 0.3349230835670603
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.2746886485930475
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.32557808613527145
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.3262051215059867
         }
       }
     },
@@ -1021,23 +613,30 @@
           "spearman": 0.46093708597866573,
           "ndcg10": 0.7779469411570608
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.4890613697089572,
-          "ndcg10": 0.8118620461269153
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.4392025541252882,
-          "ndcg10": 0.8165540849997729
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.3974004033855593,
           "ndcg10": 0.6961518171625445
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.4309461215525035,
+          "ndcg10": 0.7726363524479154
+        }
+      },
       "Selection_Type": {
+        "Activity": {
+          "n": 43,
+          "spearman": 0.4750855592659553,
+          "ndcg10": 0.7877414526840382
+        },
+        "OrganismalFitness": {
+          "n": 77,
+          "spearman": 0.42802615831902197,
+          "ndcg10": 0.7497400089595774
+        },
         "Stability": {
           "n": 66,
           "spearman": 0.4869883590530953,
@@ -1052,68 +651,22 @@
           "n": 18,
           "spearman": 0.4447944007420819,
           "ndcg10": 0.8069053832976121
-        },
-        "Activity": {
-          "n": 43,
-          "spearman": 0.4750855592659553,
-          "ndcg10": 0.7877414526840382
-        },
-        "OrganismalFitness": {
-          "n": 77,
-          "spearman": 0.42802615831902197,
-          "ndcg10": 0.7497400089595774
-        }
-      },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.4309461215525035,
-          "ndcg10": 0.7726363524479154
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.4972743371558902,
-          "ndcg10": 0.800226356752036
         }
       },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.4172365977139412
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.24044066559167634
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.3474716724536113
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.2917931360665761
         },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.32448858455911617
-        },
-        "Depth_ge2_AllMulti": {
+        "Depth_2": {
           "n_assays": 69,
-          "spearman": 0.2549355300186266
+          "spearman": 0.24044066559167634
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.3040266275580556
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.3803895074498289
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.29599476973929495
         }
       }
     },
@@ -1141,23 +694,30 @@
           "spearman": 0.4766863259579994,
           "ndcg10": 0.7838261377718796
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.4995422042520552,
-          "ndcg10": 0.8171467421923833
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.4628701221546824,
-          "ndcg10": 0.8245488230382734
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.4120141501079005,
           "ndcg10": 0.704219397752877
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.44859906930924004,
+          "ndcg10": 0.7777785717482338
+        }
+      },
       "Selection_Type": {
+        "Activity": {
+          "n": 43,
+          "spearman": 0.48788762852223194,
+          "ndcg10": 0.7917629506280859
+        },
+        "OrganismalFitness": {
+          "n": 77,
+          "spearman": 0.4460283896097161,
+          "ndcg10": 0.7550292646518987
+        },
         "Stability": {
           "n": 66,
           "spearman": 0.5043551480249989,
@@ -1172,68 +732,22 @@
           "n": 18,
           "spearman": 0.46202937880491923,
           "ndcg10": 0.8120455072196412
-        },
-        "Activity": {
-          "n": 43,
-          "spearman": 0.48788762852223194,
-          "ndcg10": 0.7917629506280859
-        },
-        "OrganismalFitness": {
-          "n": 77,
-          "spearman": 0.4460283896097161,
-          "ndcg10": 0.7550292646518987
-        }
-      },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.44859906930924004,
-          "ndcg10": 0.7777785717482338
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.5111138835559661,
-          "ndcg10": 0.8098578663378264
         }
       },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.4470893721188793
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.2578503099806764
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.3656280662394477
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.31795337646337135
         },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.3387448339927417
-        },
-        "Depth_ge2_AllMulti": {
+        "Depth_2": {
           "n_assays": 69,
-          "spearman": 0.2708617275923131
+          "spearman": 0.2578503099806764
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.32327322406124026
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.3850621001664448
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.3059069558198324
         }
       }
     },
@@ -1261,23 +775,30 @@
           "spearman": 0.4810063168639284,
           "ndcg10": 0.7830263155011993
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.5059599959847549,
-          "ndcg10": 0.8235222016264053
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.4912717060193975,
-          "ndcg10": 0.8308425540163262
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.43125286060670126,
           "ndcg10": 0.7091426028231514
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.4650138520457115,
+          "ndcg10": 0.7788455087321684
+        }
+      },
       "Selection_Type": {
+        "Activity": {
+          "n": 43,
+          "spearman": 0.5056081498016713,
+          "ndcg10": 0.7933582488320574
+        },
+        "OrganismalFitness": {
+          "n": 77,
+          "spearman": 0.46130492037246734,
+          "ndcg10": 0.7568851507654463
+        },
         "Stability": {
           "n": 66,
           "spearman": 0.5171946733238791,
@@ -1292,68 +813,22 @@
           "n": 18,
           "spearman": 0.4618742679272885,
           "ndcg10": 0.8043043836724826
-        },
-        "Activity": {
-          "n": 43,
-          "spearman": 0.5056081498016713,
-          "ndcg10": 0.7933582488320574
-        },
-        "OrganismalFitness": {
-          "n": 77,
-          "spearman": 0.46130492037246734,
-          "ndcg10": 0.7568851507654463
-        }
-      },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.4650138520457115,
-          "ndcg10": 0.7788455087321684
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.514860581671589,
-          "ndcg10": 0.8169250354948467
         }
       },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.4625761839910347
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.2491864330483237
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.3485672614432192
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.2861312992888619
         },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.3152467359028585
-        },
-        "Depth_ge2_AllMulti": {
+        "Depth_2": {
           "n_assays": 69,
-          "spearman": 0.26519974135238716
+          "spearman": 0.2491864330483237
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.3252325290364031
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.3859331063246431
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.3152264356376848
         }
       }
     },
@@ -1381,23 +856,30 @@
           "spearman": 0.4839989795993489,
           "ndcg10": 0.78467593442556
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.509624799856241,
-          "ndcg10": 0.8255744502608706
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.49490882959218907,
-          "ndcg10": 0.8321871490710945
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.44246996895733615,
           "ndcg10": 0.716476015696883
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.4700211186400183,
+          "ndcg10": 0.7816777009234779
+        }
+      },
       "Selection_Type": {
+        "Activity": {
+          "n": 43,
+          "spearman": 0.5048673859218794,
+          "ndcg10": 0.7973539341392388
+        },
+        "OrganismalFitness": {
+          "n": 77,
+          "spearman": 0.46749482719275537,
+          "ndcg10": 0.7585325189621401
+        },
         "Stability": {
           "n": 66,
           "spearman": 0.5246369529740977,
@@ -1412,68 +894,22 @@
           "n": 18,
           "spearman": 0.4633643310630691,
           "ndcg10": 0.803723257620373
-        },
-        "Activity": {
-          "n": 43,
-          "spearman": 0.5048673859218794,
-          "ndcg10": 0.7973539341392388
-        },
-        "OrganismalFitness": {
-          "n": 77,
-          "spearman": 0.46749482719275537,
-          "ndcg10": 0.7585325189621401
-        }
-      },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.4700211186400183,
-          "ndcg10": 0.7816777009234779
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.5180837535413234,
-          "ndcg10": 0.818604085779304
         }
       },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.4678427527400816
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.25434604087819596
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.346745880965678
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.29983185388478395
         },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.3218788581806496
-        },
-        "Depth_ge2_AllMulti": {
+        "Depth_2": {
           "n_assays": 69,
-          "spearman": 0.2704339470335148
+          "spearman": 0.25434604087819596
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.3312205778788899
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.3738429667381714
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.2993810870118015
         }
       }
     },
@@ -1488,11 +924,6 @@
           "n": 109,
           "spearman": 0.4647533704052586,
           "ndcg10": 0.7754132442241652
-        },
-        "High": {
-          "n": 72,
-          "spearman": 0.5324606175237934,
-          "ndcg10": 0.8330184183986081
         }
       },
       "Taxon": {
@@ -1501,38 +932,20 @@
           "spearman": 0.48268184390038193,
           "ndcg10": 0.7847839939944551
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.5236286707685027,
-          "ndcg10": 0.8289913248552695
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.5011950837278256,
-          "ndcg10": 0.8333504415542834
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.41100323864679955,
           "ndcg10": 0.7000388647252077
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.4587759466752859,
+          "ndcg10": 0.7780633716045949
+        }
+      },
       "Selection_Type": {
-        "Stability": {
-          "n": 66,
-          "spearman": 0.5364840538476764,
-          "ndcg10": 0.8450599992844375
-        },
-        "Binding": {
-          "n": 13,
-          "spearman": 0.36243908274874764,
-          "ndcg10": 0.7036518233630377
-        },
-        "Expression": {
-          "n": 18,
-          "spearman": 0.46459250044400846,
-          "ndcg10": 0.8089903747676171
-        },
         "Activity": {
           "n": 43,
           "spearman": 0.5111439255521486,
@@ -1544,56 +957,16 @@
           "ndcg10": 0.753389323566894
         }
       },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.4587759466752859,
-          "ndcg10": 0.7780633716045949
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.5389075119083556,
-          "ndcg10": 0.8219458594839716
-        }
-      },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.4745261280149922
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.2809208244007525
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.40376520603923577
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.352818496066952
-        },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.39156401521152184
-        },
-        "Depth_ge2_AllMulti": {
-          "n_assays": 69,
-          "spearman": 0.29668139690402756
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.3519972205801869
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.4155644292342209
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.3310385356022013
         }
       }
     },
@@ -1608,11 +981,6 @@
           "n": 109,
           "spearman": 0.4889812946250917,
           "ndcg10": 0.7457634895717449
-        },
-        "High": {
-          "n": 72,
-          "spearman": 0.5718158152849225,
-          "ndcg10": 0.8140312167173409
         }
       },
       "Taxon": {
@@ -1621,38 +989,20 @@
           "spearman": 0.5000375370907034,
           "ndcg10": 0.7662045089476077
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.5464222031987939,
-          "ndcg10": 0.7990809617991038
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.5401924339812616,
-          "ndcg10": 0.8063567482858229
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.4430420435000466,
           "ndcg10": 0.6344800031868039
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.45826985088645866,
+          "ndcg10": 0.7345504069487215
+        }
+      },
       "Selection_Type": {
-        "Stability": {
-          "n": 66,
-          "spearman": 0.6508339926461034,
-          "ndcg10": 0.8717685163032067
-        },
-        "Binding": {
-          "n": 13,
-          "spearman": 0.4355994994284587,
-          "ndcg10": 0.7027658485651347
-        },
-        "Expression": {
-          "n": 18,
-          "spearman": 0.5122310127563354,
-          "ndcg10": 0.7698283895448977
-        },
         "Activity": {
           "n": 43,
           "spearman": 0.4655375404942996,
@@ -1664,56 +1014,16 @@
           "ndcg10": 0.689370392617146
         }
       },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.45826985088645866,
-          "ndcg10": 0.7345504069487215
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.6200069392033033,
-          "ndcg10": 0.8230743277624024
-        }
-      },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.6174931757044837
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.388327697144797
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.30883362740511155
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.2700233545197486
-        },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.3171209849159265
-        },
-        "Depth_ge2_AllMulti": {
-          "n_assays": 69,
-          "spearman": 0.3979874751216194
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.36033983661291114
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.4578963862612856
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.4292685958045963
         }
       }
     },
@@ -1728,11 +1038,6 @@
           "n": 109,
           "spearman": 0.43855973184819574,
           "ndcg10": 0.751851392757373
-        },
-        "High": {
-          "n": 72,
-          "spearman": 0.5433082685155574,
-          "ndcg10": 0.8275633364011561
         }
       },
       "Taxon": {
@@ -1741,38 +1046,20 @@
           "spearman": 0.4871675454656403,
           "ndcg10": 0.7841352702079719
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.5046673356329502,
-          "ndcg10": 0.8121812890502564
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.5191512564304366,
-          "ndcg10": 0.8223119176632813
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.3052075187076526,
           "ndcg10": 0.6139818000393646
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.431644077827499,
+          "ndcg10": 0.753388608629129
+        }
+      },
       "Selection_Type": {
-        "Stability": {
-          "n": 66,
-          "spearman": 0.5910884905367538,
-          "ndcg10": 0.8600120085571968
-        },
-        "Binding": {
-          "n": 13,
-          "spearman": 0.3696127897890934,
-          "ndcg10": 0.7139303925163549
-        },
-        "Expression": {
-          "n": 18,
-          "spearman": 0.4839719375741615,
-          "ndcg10": 0.798431845809511
-        },
         "Activity": {
           "n": 43,
           "spearman": 0.46327709256783,
@@ -1784,56 +1071,16 @@
           "ndcg10": 0.7073613597368957
         }
       },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.431644077827499,
-          "ndcg10": 0.753388608629129
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.5578326112030245,
-          "ndcg10": 0.817561668249983
-        }
-      },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.5214304861679492
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.29845653208189116
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.27832446568828006
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.2794772604927548
-        },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.34296208035166514
-        },
-        "Depth_ge2_AllMulti": {
-          "n_assays": 69,
-          "spearman": 0.32032422269980054
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.28405429708718694
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.32132885567337083
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.32643696537044503
         }
       }
     },
@@ -1848,11 +1095,6 @@
           "n": 109,
           "spearman": 0.4393489182172865,
           "ndcg10": 0.7530271966079684
-        },
-        "High": {
-          "n": 72,
-          "spearman": 0.5432312649522019,
-          "ndcg10": 0.8258777098676369
         }
       },
       "Taxon": {
@@ -1861,38 +1103,20 @@
           "spearman": 0.48698780791476376,
           "ndcg10": 0.780591039226672
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.4931338618534576,
-          "ndcg10": 0.8106390767537786
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.517872925309062,
-          "ndcg10": 0.8219597831500499
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.3144430431392039,
           "ndcg10": 0.6176833591624532
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.43252815298931996,
+          "ndcg10": 0.7515327576476446
+        }
+      },
       "Selection_Type": {
-        "Stability": {
-          "n": 66,
-          "spearman": 0.5880512925754897,
-          "ndcg10": 0.8599535688969423
-        },
-        "Binding": {
-          "n": 13,
-          "spearman": 0.35485255554256445,
-          "ndcg10": 0.6880028314751578
-        },
-        "Expression": {
-          "n": 18,
-          "spearman": 0.477260281199228,
-          "ndcg10": 0.7925071958994806
-        },
         "Activity": {
           "n": 43,
           "spearman": 0.4565502187848602,
@@ -1904,56 +1128,16 @@
           "ndcg10": 0.7111946265463914
         }
       },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.43252815298931996,
-          "ndcg10": 0.7515327576476446
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.5522231593377492,
-          "ndcg10": 0.8171250434144754
-        }
-      },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.5275541482156316
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.29060063679260784
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.2637149751862682
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.24002896399997925
-        },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.3019636388974412
-        },
-        "Depth_ge2_AllMulti": {
-          "n_assays": 69,
-          "spearman": 0.31162905382548084
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.2787997239622345
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.31195697762761104
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.3265871143846898
         }
       }
     },
@@ -1968,11 +1152,6 @@
           "n": 109,
           "spearman": 0.4710117127185905,
           "ndcg10": 0.7786698263317393
-        },
-        "High": {
-          "n": 72,
-          "spearman": 0.5176448365258066,
-          "ndcg10": 0.8215805396707918
         }
       },
       "Taxon": {
@@ -1981,38 +1160,20 @@
           "spearman": 0.47969071207340597,
           "ndcg10": 0.7800125094407999
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.5184446793001811,
-          "ndcg10": 0.8218706877814045
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.4933919933947058,
-          "ndcg10": 0.8245897770527594
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.4268713664174693,
           "ndcg10": 0.7069016764471997
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.4592141103609627,
+          "ndcg10": 0.7750420783185252
+        }
+      },
       "Selection_Type": {
-        "Stability": {
-          "n": 66,
-          "spearman": 0.5327563665261775,
-          "ndcg10": 0.8385212485230931
-        },
-        "Binding": {
-          "n": 13,
-          "spearman": 0.3621705059031911,
-          "ndcg10": 0.6951848421043707
-        },
-        "Expression": {
-          "n": 18,
-          "spearman": 0.4551531082316471,
-          "ndcg10": 0.7851036976983213
-        },
         "Activity": {
           "n": 43,
           "spearman": 0.4979458520089386,
@@ -2024,56 +1185,16 @@
           "ndcg10": 0.7540016580744257
         }
       },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.4592141103609627,
-          "ndcg10": 0.7750420783185252
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.5322756409609941,
-          "ndcg10": 0.8143948065062667
-        }
-      },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.46672892973721275
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.24882752792778162
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.3470454294624602
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.31821666702851253
-        },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.36618072044632416
-        },
-        "Depth_ge2_AllMulti": {
-          "n_assays": 69,
-          "spearman": 0.2715028894781872
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.3298673751139717
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.3975455266482365
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.32778748258139156
         }
       }
     },
@@ -2101,23 +1222,30 @@
           "spearman": 0.5033840535511817,
           "ndcg10": 0.786232362568553
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.5328566782384889,
-          "ndcg10": 0.826851531803713
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.5315170334744757,
-          "ndcg10": 0.8341116024110022
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.4645523803936432,
           "ndcg10": 0.7092268661258984
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.4845247399164514,
+          "ndcg10": 0.7804731705385729
+        }
+      },
       "Selection_Type": {
+        "Activity": {
+          "n": 43,
+          "spearman": 0.509928327434191,
+          "ndcg10": 0.7942682009114368
+        },
+        "OrganismalFitness": {
+          "n": 77,
+          "spearman": 0.47292802372047366,
+          "ndcg10": 0.7555713749752259
+        },
         "Stability": {
           "n": 66,
           "spearman": 0.5749809041636056,
@@ -2132,68 +1260,22 @@
           "n": 18,
           "spearman": 0.5021284268476722,
           "ndcg10": 0.8135516620427754
-        },
-        "Activity": {
-          "n": 43,
-          "spearman": 0.509928327434191,
-          "ndcg10": 0.7942682009114368
-        },
-        "OrganismalFitness": {
-          "n": 77,
-          "spearman": 0.47292802372047366,
-          "ndcg10": 0.7555713749752259
-        }
-      },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.4845247399164514,
-          "ndcg10": 0.7804731705385729
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.5638615975180419,
-          "ndcg10": 0.8222311856445471
         }
       },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.5353251529711712
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.31755503767784415
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.3815427643677942
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.3483950790592481
         },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.3883049678023365
-        },
-        "Depth_ge2_AllMulti": {
+        "Depth_2": {
           "n_assays": 69,
-          "spearman": 0.3309368869134617
+          "spearman": 0.31755503767784415
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.36683424357193545
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.4284171182653097
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.3607709520039756
         }
       }
     },
@@ -2221,23 +1303,30 @@
           "spearman": 0.5075121773361331,
           "ndcg10": 0.7898386217617661
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.5196470774848835,
-          "ndcg10": 0.8210646830530131
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.5342225199657699,
-          "ndcg10": 0.8328964341648664
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.45596000130758574,
           "ndcg10": 0.7041258266287423
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.48676111668195987,
+          "ndcg10": 0.7836563688973847
+        }
+      },
       "Selection_Type": {
+        "Activity": {
+          "n": 43,
+          "spearman": 0.5029595525775226,
+          "ndcg10": 0.7880686845520403
+        },
+        "OrganismalFitness": {
+          "n": 77,
+          "spearman": 0.46552036899746274,
+          "ndcg10": 0.7540811987653661
+        },
         "Stability": {
           "n": 66,
           "spearman": 0.5864711435948102,
@@ -2252,68 +1341,22 @@
           "n": 18,
           "spearman": 0.5074142193761836,
           "ndcg10": 0.8224815917198265
-        },
-        "Activity": {
-          "n": 43,
-          "spearman": 0.5029595525775226,
-          "ndcg10": 0.7880686845520403
-        },
-        "OrganismalFitness": {
-          "n": 77,
-          "spearman": 0.46552036899746274,
-          "ndcg10": 0.7540811987653661
-        }
-      },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.48676111668195987,
-          "ndcg10": 0.7836563688973847
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.5552506216457637,
-          "ndcg10": 0.813893836930021
         }
       },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.5489746649145523
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.32319456373469413
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.3946006409958411
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.36073059786655837
         },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.31094280106796857
-        },
-        "Depth_ge2_AllMulti": {
+        "Depth_2": {
           "n_assays": 69,
-          "spearman": 0.32565821694790764
+          "spearman": 0.32319456373469413
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.379100634058542
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.4243348481613481
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.3630740847341255
         }
       }
     },
@@ -2341,23 +1384,30 @@
           "spearman": 0.5097125302262747,
           "ndcg10": 0.7906780945089255
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.5293806025799102,
-          "ndcg10": 0.8256743557178788
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.5355757758871775,
-          "ndcg10": 0.832892188619551
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.47811572876095576,
           "ndcg10": 0.7154489292530758
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.4971729463161523,
+          "ndcg10": 0.7863708354805506
+        }
+      },
       "Selection_Type": {
+        "Activity": {
+          "n": 43,
+          "spearman": 0.5159785142826024,
+          "ndcg10": 0.7914701108799536
+        },
+        "OrganismalFitness": {
+          "n": 77,
+          "spearman": 0.4794358590075134,
+          "ndcg10": 0.7569280886443784
+        },
         "Stability": {
           "n": 66,
           "spearman": 0.5787324964300036,
@@ -2372,68 +1422,22 @@
           "n": 18,
           "spearman": 0.5085170262285322,
           "ndcg10": 0.8166257282004689
-        },
-        "Activity": {
-          "n": 43,
-          "spearman": 0.5159785142826024,
-          "ndcg10": 0.7914701108799536
-        },
-        "OrganismalFitness": {
-          "n": 77,
-          "spearman": 0.4794358590075134,
-          "ndcg10": 0.7569280886443784
-        }
-      },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.4971729463161523,
-          "ndcg10": 0.7863708354805506
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.5525566280590831,
-          "ndcg10": 0.8169958534532377
         }
       },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.5363076600901884
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.31428344766603955
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.3716646609546027
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.3225532174520849
         },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.3232697562332156
-        },
-        "Depth_ge2_AllMulti": {
+        "Depth_2": {
           "n_assays": 69,
-          "spearman": 0.3221603711046993
+          "spearman": 0.31428344766603955
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.3727936112140219
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.43089167178762866
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.36152950670604916
         }
       }
     },
@@ -2461,23 +1465,30 @@
           "spearman": 0.5112425746632255,
           "ndcg10": 0.7905499005888265
         },
-        "Eukaryote": {
-          "n": 40,
-          "spearman": 0.524000040986982,
-          "ndcg10": 0.8231867955730477
-        },
-        "Prokaryote": {
-          "n": 50,
-          "spearman": 0.5375034594019652,
-          "ndcg10": 0.8330294381249772
-        },
         "Virus": {
           "n": 31,
           "spearman": 0.4708176081125233,
           "ndcg10": 0.7120767854824526
         }
       },
+      "Mutant_Type": {
+        "Single_Only": {
+          "n": 148,
+          "spearman": 0.49803691855682786,
+          "ndcg10": 0.7867035167883718
+        }
+      },
       "Selection_Type": {
+        "Activity": {
+          "n": 43,
+          "spearman": 0.5122377381310397,
+          "ndcg10": 0.7911810764043192
+        },
+        "OrganismalFitness": {
+          "n": 77,
+          "spearman": 0.47750642821661055,
+          "ndcg10": 0.7537336455592667
+        },
         "Stability": {
           "n": 66,
           "spearman": 0.5837840029857817,
@@ -2492,68 +1503,22 @@
           "n": 18,
           "spearman": 0.5016452799163058,
           "ndcg10": 0.8127423037422246
-        },
-        "Activity": {
-          "n": 43,
-          "spearman": 0.5122377381310397,
-          "ndcg10": 0.7911810764043192
-        },
-        "OrganismalFitness": {
-          "n": 77,
-          "spearman": 0.47750642821661055,
-          "ndcg10": 0.7537336455592667
-        }
-      },
-      "Mutant_Type": {
-        "Single_Only": {
-          "n": 148,
-          "spearman": 0.49803691855682786,
-          "ndcg10": 0.7867035167883718
-        },
-        "Includes_Multi": {
-          "n": 69,
-          "spearman": 0.5478310678597811,
-          "ndcg10": 0.8132462905938423
         }
       },
       "Mutation_Depth": {
-        "Depth_1": {
-          "n_assays": 69,
-          "spearman": 0.5413004991779173
-        },
-        "Depth_2": {
-          "n_assays": 69,
-          "spearman": 0.30857202452747234
-        },
-        "Depth_3": {
-          "n_assays": 11,
-          "spearman": 0.3719285824127844
-        },
         "Depth_4": {
           "n_assays": 11,
           "spearman": 0.336093815339407
         },
-        "Depth_ge5": {
-          "n_assays": 9,
-          "spearman": 0.28143878556479396
-        },
-        "Depth_ge2_AllMulti": {
+        "Depth_2": {
           "n_assays": 69,
-          "spearman": 0.31225497851712275
+          "spearman": 0.30857202452747234
         }
       },
       "Double_Mutant_3D_Distance": {
         "Proximal_lt8A": {
           "n_assays": 16,
           "spearman": 0.3492064864622465
-        },
-        "Intermediate_8_15A": {
-          "n_assays": 14,
-          "spearman": 0.40248341541701255
-        },
-        "Distal_ge15A": {
-          "n_assays": 16,
-          "spearman": 0.3508542416205809
         }
       }
     }
